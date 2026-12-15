@@ -1,122 +1,139 @@
 {
   "data": "2026-12-15",
-  "atualizado": "2026-12-15T16:45:55.4499078+00:00",
-  "curadoria": "regras",
+  "atualizado": "2026-12-15T17:00:52+00:00",
+  "curadoria": "claude",
   "destaques": [
     {
-      "id": "136a9e5f10ea",
-      "chamada": "",
-      "por_que_importa": "",
-      "formato": "Debate",
-      "gancho": ""
+      "id": "0bc85b608ef9",
+      "chamada": "São Paulo confirma a primeira morte por mpox em 2026: homem de 30 anos com histórico de viagem",
+      "por_que_importa": "Um óbito por mpox em paciente jovem lembra que a doença segue circulando e exige suspeita clínica diante de lesões compatíveis e história de viagem. Vale revisar critérios de notificação e isolamento.",
+      "formato": "Reels",
+      "gancho": "Um homem de 30 anos morreu de mpox em São Paulo, a primeira morte do estado em 2026: você reconheceria o caso na sua porta de entrada?"
     },
     {
       "id": "fd0b552ae69d",
-      "chamada": "",
-      "por_que_importa": "",
-      "formato": null,
-      "gancho": ""
+      "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+      "por_que_importa": "A pressão arterial após o AVC isquêmico é alvo de decisão diária no pronto-socorro e na alta. O estudo reforça a importância do controle rigoroso na prevenção de novos eventos.",
+      "formato": "Carrossel",
+      "gancho": "Pós-AVC isquêmico: quanto mais intenso o controle da pressão, menos eventos cardiovasculares"
     },
     {
-      "id": "0bc85b608ef9",
-      "chamada": "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segund...",
-      "por_que_importa": "",
-      "formato": "Reels",
-      "gancho": ""
+      "id": "49d4c4bd2647",
+      "chamada": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
+      "por_que_importa": "Queimadas geram demanda de emergência com sintomas respiratórios e intoxicação em grande escala. O emergencista precisa reconhecer e manejar a exposição à fumaça em adultos e crianças.",
+      "formato": "Notícia rápida",
+      "gancho": "860 casos de intoxicação por fumaça em Santarém e três mortes sob investigação: o que o plantonista precisa saber."
+    },
+    {
+      "id": "136a9e5f10ea",
+      "chamada": "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
+      "por_que_importa": "A aprovação amplia as opções de profilaxia da hemofilia A com menos aplicações. O clínico deve conhecer a novidade para orientar pacientes e encaminhamentos.",
+      "formato": "Carrossel",
+      "gancho": "Hemofilia A: a Anvisa aprovou um medicamento preventivo com aplicação mensal."
     },
     {
       "id": "39c09e4e150e",
-      "chamada": "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições...",
-      "por_que_importa": "",
-      "formato": null,
-      "gancho": ""
-    },
-    {
-      "id": "23abd529f9b3",
-      "chamada": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
-      "por_que_importa": "",
-      "formato": null,
-      "gancho": ""
+      "chamada": "Trissomia 18 é mesmo incompatível com a vida? A visão atual da pediatria",
+      "por_que_importa": "O relatório da AAP de 2025, comentado pela SBP, afirma que a descrição de T13 e T18 como condições uniformemente letais não reflete a evolução clínica documentada. Isso muda a conversa do pediatra com as famílias.",
+      "formato": "Debate",
+      "gancho": "Durante anos se disse que a Síndrome de Edwards era incompatível com a vida: a literatura recente diz outra coisa?"
     }
   ],
   "temas_semana": [
     {
-      "tema": "Medicina de emergência",
-      "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+      "tema": "Mpox volta ao radar",
+      "resumo": "São Paulo confirmou a primeira morte por mpox em 2026, o Rio de Janeiro soma três óbitos e a família do cineasta Caio Vieira atribui a morte a uma reação imune rara após a infecção. O Ministério da Saúde recebeu 25 mil doses da vacina para o SUS.",
       "ids": [
-        "fd0b552ae69d",
-        "5ac25e8e1f0d",
-        "31f4819897ea",
-        "5d64b9f3b1e5"
-      ],
-      "ideias": [
-        {
-          "formato": null,
-          "ideia": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico"
-        },
-        {
-          "formato": null,
-          "ideia": "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste"
-        }
-      ]
-    },
-    {
-      "tema": "Pediatria",
-      "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
-      "ids": [
-        "39c09e4e150e",
-        "23abd529f9b3",
-        "7a3d69698642",
-        "d3d357c16c68"
-      ],
-      "ideias": [
-        {
-          "formato": null,
-          "ideia": "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?"
-        },
-        {
-          "formato": null,
-          "ideia": "Farmácia Popular terá remédio manipulado em versões pediátricas"
-        }
-      ]
-    },
-    {
-      "tema": "Clínica médica",
-      "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
-      "ids": [
-        "136a9e5f10ea",
         "0bc85b608ef9",
-        "1062c5966339",
-        "5f875009c2ab"
+        "c9f320d817e1",
+        "6a23f7fbce62",
+        "7cbe11c17f54"
       ],
       "ideias": [
-        {
-          "formato": "Debate",
-          "ideia": "Anvisa aprova medicamento para hemofilia A com aplicação mensal"
-        },
         {
           "formato": "Reels",
-          "ideia": "São Paulo tem primeira morte por Mpox em 2026"
+          "ideia": "Em 60 segundos: o que o médico precisa lembrar sobre mpox agora que os óbitos voltaram ao noticiário."
+        },
+        {
+          "formato": "Carrossel",
+          "ideia": "Mpox: vacina chegando ao SUS, quem é o público e o que se sabe sobre complicações graves."
         }
       ]
     },
     {
-      "tema": "Medicina e saúde no Brasil",
-      "resumo": "As notícias de medicina e saúde no brasil que mais apareceram nas fontes nesta semana.",
+      "tema": "Queimadas e intoxicação por fumaça em Santarém",
+      "resumo": "Santarém, no Pará, registra centenas de casos de intoxicação por fumaça, com mortes em investigação. A Força Nacional do SUS ampliou o efetivo na região para apoiar o atendimento.",
       "ids": [
-        "3132185d0e9a",
-        "030dbbaf70bb",
-        "56a595876841",
-        "956d2af43443"
+        "49d4c4bd2647",
+        "7c8944185151",
+        "31f4819897ea",
+        "ebcd9c43f5ab"
       ],
       "ideias": [
         {
-          "formato": null,
-          "ideia": "Norte concentra médicos nas capitais, enquanto Sul e Sudeste têm maioria no interior"
+          "formato": "Reels",
+          "ideia": "Intoxicação por fumaça no pronto-socorro: o que avaliar e quando preocupar."
         },
         {
-          "formato": null,
-          "ideia": "Equipes da Força Nacional do SUS percorrem comunidades de Santarém para atender população afetada pelas queimadas"
+          "formato": "Debate",
+          "ideia": "Como o SUS deve se preparar para emergências de saúde causadas por queimadas?"
+        }
+      ]
+    },
+    {
+      "tema": "Onde estão os médicos do Brasil",
+      "resumo": "Estudo do CFM mostra que 53% dos médicos são especialistas e que mais da metade deles atua nas capitais. O Norte concentra apenas 4% dos especialistas do país.",
+      "ids": [
+        "956d2af43443",
+        "3132185d0e9a",
+        "192a91c947f8",
+        "a9d21e3026c0"
+      ],
+      "ideias": [
+        {
+          "formato": "Opinião",
+          "ideia": "A má distribuição de médicos é um problema de formação, de salário ou de infraestrutura?"
+        },
+        {
+          "formato": "Carrossel",
+          "ideia": "Os números da demografia médica brasileira: capitais, interior e a distância do Norte."
+        }
+      ]
+    },
+    {
+      "tema": "AVC isquêmico: pressão e trombectomia",
+      "resumo": "Dois estudos divulgados esta semana tratam do AVC isquêmico: o controle pressórico intensivo reduz eventos cardiovasculares e a solução salina resfriada na trombectomia melhora desfechos.",
+      "ids": [
+        "fd0b552ae69d",
+        "9234e0514d88"
+      ],
+      "ideias": [
+        {
+          "formato": "Reels",
+          "ideia": "Pós-AVC: por que o alvo de pressão importa depois da fase aguda."
+        },
+        {
+          "formato": "Debate",
+          "ideia": "Resfriar durante a trombectomia: promessa ou mudança de prática?"
+        }
+      ]
+    },
+    {
+      "tema": "Pediatria: infecções respiratórias e neonatologia",
+      "resumo": "Crianças hospitalizadas por VSR têm mais episódios de sibilância no ano seguinte, a broncoaspiração eleva o risco de pneumonia, e um ensaio não encontrou benefício de antibiótico precoce em prematuros estáveis.",
+      "ids": [
+        "817ad6da963a",
+        "7a3d69698642",
+        "a1aa9b1c51e8"
+      ],
+      "ideias": [
+        {
+          "formato": "Reels",
+          "ideia": "Criança que internou por VSR e sibila depois: o que esperar no seguimento."
+        },
+        {
+          "formato": "Carrossel",
+          "ideia": "Antibiótico logo após o nascimento em prematuros estáveis: o que o ensaio mostrou."
         }
       ]
     }
