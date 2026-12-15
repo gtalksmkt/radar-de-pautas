@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar de Pautas — Grupo Talks</title>
+<meta name="description" content="As 5 notícias de medicina do dia e os temas da semana para a equipe de conteúdo do Grupo Talks.">
+<meta name="theme-color" content="#1A1A1A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Radar Talks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ===== Tema (mesmo do Portal do Aluno · Brandbook 2025 Grupo Talks) ===== */
+.theme-light{--bg:#F1F1F1;--card:rgba(255,255,255,.62);--card-strong:rgba(255,255,255,.88);--card2:rgba(255,255,255,.5);--chip:rgba(255,255,255,.62);--ink:#333333;--muted:#5E5E5E;--soft:#474747;--line:rgba(51,51,51,.12);--inv:#333333;--inv-fg:#FFFFFF;--link:#A50216;--shadow:rgba(51,51,51,.14);--glass-border:rgba(255,255,255,.85);--glass-hi:#FFFFFF;--glass-shadow:rgba(51,51,51,.08);--glass-spec:rgba(255,255,255,.8);--solid:#FFFFFF}
+.theme-dark{--bg:#1A1A1A;--card:rgba(54,54,54,.55);--card-strong:rgba(42,42,42,.92);--card2:rgba(255,255,255,.05);--chip:rgba(255,255,255,.08);--ink:#F1F1F1;--muted:#ABABAB;--soft:#D0D0D0;--line:rgba(241,241,241,.12);--inv:#F1F1F1;--inv-fg:#333333;--link:#F1F1F1;--shadow:rgba(0,0,0,.55);--glass-border:rgba(255,255,255,.12);--glass-hi:rgba(255,255,255,.2);--glass-shadow:rgba(0,0,0,.35);--glass-spec:rgba(255,255,255,.16);--solid:#262626}
+
+.glass{position:relative;isolation:isolate;-webkit-backdrop-filter:blur(24px) saturate(185%);backdrop-filter:blur(24px) saturate(185%);box-shadow:inset 0 0 0 1px var(--glass-border),inset 0 1.5px 0 var(--glass-hi),inset 0 -8px 16px -12px var(--glass-hi),0 10px 30px var(--glass-shadow)}
+.glass::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:radial-gradient(220px circle at var(--mx,50%) var(--my,0%),var(--glass-spec),transparent 70%),linear-gradient(180deg,var(--glass-spec) 0%,transparent 38%);opacity:.55;transition:opacity .35s}
+.glass:hover::before{opacity:1}
+html{scroll-behavior:smooth}
+body{margin:0;background:#1A1A1A}
+body.light{background:#F1F1F1}
+a{color:var(--ink)}
+button{-webkit-tap-highlight-color:transparent}
+.theme{transition:background-color .4s,color .4s}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+.rise{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.card{transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 48px var(--shadow)}
+.press{transition:transform .15s cubic-bezier(.2,.8,.2,1),background-color .25s,color .25s,box-shadow .25s}
+.press:hover{box-shadow:0 8px 20px var(--shadow)}
+.press:active{transform:scale(.95)}
+.navbtn{transition:background-color .3s,color .3s,transform .15s}
+.navbtn:hover{color:var(--ink) !important}
+.navbtn:active{transform:scale(.95)}
+.nudge svg{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.nudge:hover svg{transform:translateX(3px)}
+.spin{display:grid;animation:spin .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes spin{from{opacity:0;transform:rotate(-120deg) scale(.4)}}
+.fade{animation:fade .25s ease both}
+@keyframes fade{from{opacity:0}}
+.drop{animation:drop .22s cubic-bezier(.2,.8,.2,1) both;transform-origin:top center}
+@keyframes drop{from{opacity:0;transform:translateY(-8px) scale(.96)}}
+.toast{animation:toast .4s cubic-bezier(.2,.9,.25,1.2) both}
+@keyframes toast{from{opacity:0;transform:translate(-50%,24px) scale(.9)}}
+.pop{animation:pop .35s cubic-bezier(.2,.9,.25,1.15) both}
+@keyframes pop{from{transform:scale(.6)}}
+.skel{background:linear-gradient(100deg,var(--card) 30%,var(--card-strong) 50%,var(--card) 70%);background-size:300% 100%;animation:skel 1.2s linear infinite;box-shadow:inset 0 0 0 1px var(--line)}
+@keyframes skel{from{background-position:100% 0}to{background-position:-50% 0}}
+.newdot{position:relative;width:8px;height:8px;border-radius:50%;background:#F51627;flex:none}
+.newdot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#F51627;animation:newping 1.6s cubic-bezier(0,0,.2,1) infinite}
+@keyframes newping{75%,100%{transform:scale(2.6);opacity:0}}
+.field{width:100%;box-sizing:border-box;min-height:48px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font:inherit;font-size:15px;outline:none;transition:border-color .2s,box-shadow .2s}
+.field:focus{border-color:#F51627;box-shadow:0 0 0 3px rgba(245,22,39,.18)}
+textarea.field{padding:12px 14px;min-height:76px;resize:vertical;line-height:1.5}
+button:focus:not(:focus-visible){outline:none}
+button:focus-visible,a:focus-visible{outline:3px solid rgba(245,22,39,.6);outline-offset:3px}
+.rail{scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
+.titlelink{text-decoration:none;color:var(--ink)}
+.titlelink:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:#F51627}
+
+.grid-news{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.grid-temas{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:18px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.bottom-nav{display:none}
+.only-mobile{display:none}
+@media (max-width:720px){
+  .top-nav,.only-desk{display:none !important}
+  .only-mobile{display:flex}
+  .bottom-nav{display:flex}
+  .theme{padding-bottom:112px !important}
+  .grid-news,.grid-temas{grid-template-columns:1fr}
+  .h1{font-size:28px !important}
+  .pauta{padding:18px !important;grid-template-columns:1fr !important}
+  .pauta-num{font-size:44px !important}
+  .hero{padding:22px !important}
+  .hero-actions>*{flex:1 1 150px}
+  .toast-box{bottom:104px !important}
+  .brand-sub{display:none}
+  .brand-logo{height:28px !important}
+  header{padding:10px 10px 10px 16px !important}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .rise,.spin,.fade,.drop,.toast,.pop,.newdot::after{animation:none !important;opacity:1}
+  .card,.press,.navbtn,.theme{transition:none !important}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript>Ative o JavaScript para ver o Radar de Pautas.</noscript>
+<script type="module">
+import { html, render, useState, useEffect, useMemo } from 'https://unpkg.com/htm@3.1.1/preact/standalone.module.js';
+
+/* ===================== Constantes ===================== */
+const TAGS = {
+  emergencia: { label: 'Emergência', cor: '#F51627', fg: '#FFFFFF' },
+  pediatria:  { label: 'Pediatria',  cor: '#0074F2', fg: '#FFFFFF' },
+  clinica:    { label: 'Clínica',    cor: '#92FF29', fg: '#1A1A1A' },
+  geral:      { label: 'Geral',      cor: '#6B6B6B', fg: '#FFFFFF' }
+};
+const FORMATOS = {
+  'Reels':          { cor: '#F51627', fg: '#FFFFFF', dica: 'Vídeo curto, direto ao ponto' },
+  'Carrossel':      { cor: '#0074F2', fg: '#FFFFFF', dica: 'Explicar o estudo em cards' },
+  'Debate':         { cor: '#FF6700', fg: '#FFFFFF', dica: 'Abrir discussão com o público' },
+  'Opinião':        { cor: '#F5EE16', fg: '#1A1A1A', dica: 'Posicionamento de um professor' },
+  'Notícia rápida': { cor: '#00E9F4', fg: '#1A1A1A', dica: 'Stories ou post informativo' }
+};
+const VIEWS = [
+  { id: 'hoje', label: 'Pautas do dia', curto: 'Hoje' },
+  { id: 'semana', label: 'Temas da semana', curto: 'Semana' },
+  { id: 'explorar', label: 'Notícias', curto: 'Notícias' },
+  { id: 'salvos', label: 'Salvos', curto: 'Salvos' },
+  { id: 'app', label: 'Instalar app', curto: 'App' }
+];
+const S = {
+  pill: 'display: flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 999px; font: inherit; cursor: pointer;',
+  round: 'border: 0; border-radius: 50%; display: grid; place-items: center; cursor: pointer;',
+  h1: 'margin: 0; font-size: 34px; font-weight: 700; letter-spacing: -0.04em; line-height: 1.1',
+  h2: 'margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em'
+};
+
+/* ===================== Ícones ===================== */
+const ic = (d, s = 18, fill = 'none') => html`<svg aria-hidden="true" width=${s} height=${s} viewBox="0 0 24 24" fill=${fill} stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const I = {
+  sun: ic(html`<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>`),
+  moon: ic(html`<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>`),
+  bookmark: (on) => ic(html`<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>`, 18, on ? 'currentColor' : 'none'),
+  copy: ic(html`<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>`),
+  chat: ic(html`<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>`),
+  ext: ic(html`<path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>`, 16),
+  check: ic(html`<path d="M20 6 9 17l-5-5"/>`),
+  flame: ic(html`<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>`),
+  layers: ic(html`<path d="m12 2 10 5-10 5L2 7Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/>`),
+  news: ic(html`<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/>`),
+  phone: ic(html`<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/>`),
+  search: ic(html`<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>`),
+  share: ic(html`<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8M16 6l-4-4-4 4M12 2v13"/>`),
+  plusSq: ic(html`<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 8v8M8 12h8"/>`),
+  dots: html`<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>`,
+  arrow: ic(html`<path d="M5 12h14M12 5l7 7-7 7"/>`, 16),
+  trash: ic(html`<path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>`, 16),
+  pen: ic(html`<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>`, 16),
+  shield: ic(html`<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>`, 14),
+  spark: ic(html`<path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/>`, 14),
+  globe: ic(html`<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>`, 14)
+};
+
+/* ===================== Utilidades ===================== */
+const ls = {
+  get: (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+const fmtDia = (iso, opts = { weekday: 'long', day: 'numeric', month: 'long' }) => new Date(iso.length === 10 ? iso + 'T12:00:00-03:00' : iso).toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo', ...opts });
+const fmtCurto = (iso) => fmtDia(iso, { day: '2-digit', month: '2-digit' });
+const haQuanto = (iso) => {
+  const min = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  if (min < 2) return 'agora';
+  if (min < 60) return `há ${min} min`;
+  const h = Math.round(min / 60);
+  if (h < 24) return `há ${h} h`;
+  const d = Math.round(h / 24);
+  return d === 1 ? 'ontem' : `há ${d} dias`;
+};
+const semAcento = (s) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+async function copiar(texto) {
+  try { await navigator.clipboard.writeText(texto); return true; }
+  catch {
+    const t = document.createElement('textarea'); t.value = texto; t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch {}
+    t.remove(); return ok;
+  }
+}
+const abrirWhats = (texto) => window.open('https://wa.me/?text=' + encodeURIComponent(texto), '_blank', 'noopener');
+const linkPortal = () => location.origin + location.pathname;
+
+/* ===================== Textos para WhatsApp e roteiros ===================== */
+function textoNoticia(n, d, comLink = true) {
+  const linhas = [`*${n.titulo}*`];
+  const ch = d && d.chamada ? d.chamada : n.resumo;
+  if (ch) linhas.push(ch);
+  if (d && d.por_que_importa) linhas.push(`_Por que importa:_ ${d.por_que_importa}`);
+  const fmt = (d && d.formato) || n.formato;
+  if (fmt) linhas.push(`🎬 Formato: ${fmt}`);
+  if (d && d.gancho) linhas.push(`🎙️ Gancho: "${d.gancho}"`);
+  linhas.push(`📰 Fonte: ${n.fonte}${n.fontes && n.fontes.length > 1 ? ` (+${n.fontes.length - 1})` : ''}`);
+  if (comLink) linhas.push(`🔗 ${n.link}`);
+  return linhas.join('\n');
+}
+function textoDia(pauta, mapa) {
+  const cab = [`🩺 *PAUTAS DO DIA · Grupo Talks*`, `_${fmtDia(pauta.data)}_`, ''];
+  const corpo = pauta.destaques.map((d, i) => { const n = mapa[d.id]; return n ? `*${i + 1}.* ${textoNoticia(n, d, false)}` : ''; }).filter(Boolean);
+  return cab.concat(corpo.join('\n\n'), '', `🔗 Links, fontes e mais notícias: ${linkPortal()}`).join('\n');
+}
+function textoTema(t, i, mapa) {
+  const l = [`*${i + 1}. ${t.tema}*`, t.resumo];
+  if (t.ideias && t.ideias.length) { l.push('_Ideias de conteúdo:_'); t.ideias.forEach((x) => l.push(`• [${x.formato}] ${x.ideia}`)); }
+  const fontes = (t.ids || []).map((id) => mapa[id]).filter(Boolean);
+  if (fontes.length) { l.push('_Fontes:_'); fontes.forEach((n) => l.push(`- ${n.titulo} (${n.fonte})`)); }
+  return l.join('\n');
+}
+function textoSemana(pauta, mapa) {
+  return [`🧭 *TEMAS DA SEMANA · Grupo Talks*`, `_semana até ${fmtDia(pauta.data, { day: 'numeric', month: 'long' })}_`, '',
+    pauta.temas_semana.map((t, i) => textoTema(t, i, mapa)).join('\n\n'), '', `Portal: ${linkPortal()}`].join('\n');
+}
+function textoRoteiro(t, mapa) {
+  const fontes = (t.ids || []).map((id) => mapa[id]).filter(Boolean);
+  return [
+    `BRIEFING DE ROTEIRO — ${t.tema}`, '',
+    `Contexto: ${t.resumo}`, '',
+    'Ideias de formato:', ...(t.ideias || []).map((x) => `- ${x.formato}: ${x.ideia}`), '',
+    'Notícias de referência (confira os dados na fonte antes de gravar):',
+    ...fontes.map((n) => `- ${n.titulo} — ${n.fonte}, ${fmtCurto(n.data)}\n  ${n.resumo ? n.resumo + '\n  ' : ''}${n.link}`), '',
+    'Estrutura sugerida: gancho (3 s) → o que aconteceu → o que muda na prática do médico → posição do Grupo Talks → chamada para comentar.'
+  ].join('\n');
+}
+
+/* ===================== Componentes pequenos ===================== */
+const Chip = ({ tag, small }) => { const t = TAGS[tag]; if (!t) return null;
+  return html`<span style=${`display: inline-flex; align-items: center; height: ${small ? 22 : 26}px; padding: 0 ${small ? 8 : 10}px; border-radius: 999px; background: ${t.cor}; color: ${t.fg}; font-size: ${small ? 10 : 11}px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap`}>${t.label}</span>`; };
+const FormatoBadge = ({ f }) => { const x = FORMATOS[f]; if (!x) return null;
+  return html`<span title=${x.dica} style=${`display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; background: ${x.cor}; color: ${x.fg}; font-size: 12px; font-weight: 800; white-space: nowrap`}>🎬 ${f}</span>`; };
+const Selo = ({ n }) => html`
+  ${n.nivel === 1 && html`<span title="Órgão oficial, sociedade médica ou revista científica" style="display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px; border-radius: 999px; background: var(--chip); box-shadow: inset 0 0 0 1px var(--line); font-size: 11px; font-weight: 700; color: var(--ink)">${I.shield} Fonte oficial</span>`}
+  ${n.pais !== 'BR' && html`<span style="display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px; border-radius: 999px; background: var(--chip); box-shadow: inset 0 0 0 1px var(--line); font-size: 11px; font-weight: 700; color: var(--ink)">${I.globe} Internacional</span>`}`;
+const Fonte = ({ n }) => html`<span style="font-size: 13px; color: var(--muted); line-height: 1.4">
+  <strong style="color: var(--ink); font-weight: 700">${n.fonte}</strong>${n.fontes && n.fontes.length > 1 ? html` <span title=${n.fontes.slice(1).join(', ')}>+${n.fontes.length - 1} ${n.fontes.length === 2 ? 'fonte' : 'fontes'}</span>` : ''} · ${haQuanto(n.data)}</span>`;
+
+function Acoes({ n, d, salvo, onSalvar, toast, compacto }) {
+  const b = (label, icon, onClick, extra = '') => html`<button type="button" onClick=${onClick} aria-label=${label} title=${label} class="press"
+    style=${S.pill + ` min-height: 40px; padding: 0 ${compacto ? 11 : 14}px; background: var(--chip); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); font-size: 13px; font-weight: 700; ${extra}`}>${icon}${compacto ? '' : html`<span>${label}</span>`}</button>`;
+  return html`<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+    ${b(salvo ? 'Salvo' : 'Salvar', I.bookmark(salvo), () => onSalvar(n, d), salvo ? 'color: #F51627' : '')}
+    ${b('Copiar', I.copy, async () => toast((await copiar(textoNoticia(n, d))) ? 'Texto copiado' : 'Não deu para copiar'))}
+    ${b('WhatsApp', I.chat, () => abrirWhats(textoNoticia(n, d)))}
+    <a href=${n.link} target="_blank" rel="noopener" class="press nudge" style=${S.pill + ' min-height: 40px; padding: 0 14px; background: var(--inv); color: var(--inv-fg); font-size: 13px; font-weight: 700; text-decoration: none; margin-left: auto'}>Ler na fonte ${I.ext}</a>
+  </div>`;
+}
+
+/* ===================== Cartões ===================== */
+function PautaCard({ i, n, d, salvo, onSalvar, toast }) {
+  return html`<article class="card rise glass pauta" style=${`animation-delay: ${80 + i * 70}ms; display: grid; grid-template-columns: 84px 1fr; gap: 6px 18px; padding: 24px; border-radius: 28px; background: var(--card)`}>
+    <div class="pauta-num" aria-hidden="true" style="font-size: 56px; font-weight: 800; letter-spacing: -0.06em; line-height: .9; color: #F51627">${String(i + 1).padStart(2, '0')}</div>
+    <div style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
+      <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center">
+        <${FormatoBadge} f=${d.formato || n.formato} />
+        ${(n.tags || []).filter((t) => t !== 'geral').slice(0, 2).map((t) => html`<${Chip} tag=${t} />`)}
+        <${Selo} n=${n} />
+      </div>
+      <h3 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.25"><a class="titlelink" href=${n.link} target="_blank" rel="noopener">${n.titulo}</a></h3>
+      ${(d.chamada || n.resumo) && html`<p style="margin: 0; font-size: 16px; line-height: 1.55; color: var(--soft)">${d.chamada || n.resumo}</p>`}
+      ${d.por_que_importa && html`<div style="padding: 12px 14px; border-radius: 16px; background: var(--card2); box-shadow: inset 3px 0 0 #F51627; font-size: 14px; line-height: 1.5"><strong>Por que importa: </strong>${d.por_que_importa}</div>`}
+      ${d.gancho && html`<div style="font-size: 14px; line-height: 1.5; color: var(--muted)"><strong style="color: var(--ink)">🎙️ Gancho: </strong>“${d.gancho}”</div>`}
+      <${Fonte} n=${n} />
+      <${Acoes} n=${n} d=${d} salvo=${salvo} onSalvar=${onSalvar} toast=${toast} />
+    </div>
+  </article>`;
+}
+
+function NoticiaCard({ n, salvo, onSalvar, toast, delay = 0 }) {
+  return html`<article class="card rise glass" style=${`animation-delay: ${delay}ms; display: flex; flex-direction: column; gap: 10px; padding: 18px; border-radius: 24px; background: var(--card)`}>
+    <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center">
+      ${(n.tags || []).filter((t) => t !== 'geral').slice(0, 2).map((t) => html`<${Chip} tag=${t} small />`)}
+      ${(n.tags || []).length === 1 && html`<${Chip} tag="geral" small />`}
+      <${Selo} n=${n} />
+    </div>
+    <h3 style="margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3"><a class="titlelink" href=${n.link} target="_blank" rel="noopener">${n.titulo}</a></h3>
+    ${n.resumo && html`<p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden">${n.resumo}</p>`}
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; justify-content: space-between; gap: 8px; align-items: center; flex-wrap: wrap"><${Fonte} n=${n} /><span style="font-size: 12px; color: var(--muted)">Sugestão: <strong style="color: var(--ink)">${n.formato}</strong></span></div>
+      <${Acoes} n=${n} salvo=${salvo} onSalvar=${onSalvar} toast=${toast} compacto />
+    </div>
+  </article>`;
+}
+
+/* ===================== App ===================== */
+function App() {
+  const [dark, setDark] = useState(ls.get('rp-tema', 'dark') === 'dark');
+  const [view, setView] = useState((location.hash || '#hoje').slice(1));
+  const [hoje, setHoje] = useState(null);
+  const [base, setBase] = useState(null);
+  const [erro, setErro] = useState('');
+  const [indice, setIndice] = useState([]);
+  const [dia, setDia] = useState(null);        // data de um dia anterior escolhida
+  const [diaPauta, setDiaPauta] = useState(null);
+  const [salvos, setSalvos] = useState(ls.get('rp-salvos', []));
+  const [tags, setTags] = useState(ls.get('rp-tags', ['emergencia', 'pediatria', 'clinica', 'geral']));
+  const [origem, setOrigem] = useState(ls.get('rp-origem', 'todas'));
+  const [periodo, setPeriodo] = useState(3);
+  const [soOficiais, setSoOficiais] = useState(false);
+  const [busca, setBusca] = useState('');
+  const [limite, setLimite] = useState(30);
+  const [filtroSalvos, setFiltroSalvos] = useState('pendentes');
+  const [msg, setMsg] = useState(null);
+  const [instalar, setInstalar] = useState(null);
+  const [abertos, setAbertos] = useState({});
+
+  useEffect(() => { document.body.classList.toggle('light', !dark); document.querySelector('meta[name=theme-color]').content = dark ? '#1A1A1A' : '#F1F1F1'; ls.set('rp-tema', dark ? 'dark' : 'light'); }, [dark]);
+  useEffect(() => { ls.set('rp-salvos', salvos); }, [salvos]);
+  useEffect(() => { ls.set('rp-tags', tags); }, [tags]);
+  useEffect(() => { ls.set('rp-origem', origem); }, [origem]);
+  useEffect(() => {
+    const onHash = () => { setView((location.hash || '#hoje').slice(1)); window.scrollTo(0, 0); };
+    const onPrompt = (e) => { e.preventDefault(); setInstalar(e); };
+    addEventListener('hashchange', onHash); addEventListener('beforeinstallprompt', onPrompt);
+    return () => { removeEventListener('hashchange', onHash); removeEventListener('beforeinstallprompt', onPrompt); };
+  }, []);
+  useEffect(() => {
+    const sem = (u) => u + (u.includes('?') ? '&' : '?') + 't=' + Math.floor(Date.now() / 300000);
+    Promise.all([fetch(sem('dados/hoje.json')).then((r) => r.json()), fetch(sem('dados/noticias.json')).then((r) => r.json())])
+      .then(([h, b]) => { setHoje(h); setBase(b); })
+      .catch(() => setErro('Não foi possível carregar as notícias. Confira a conexão e tente de novo.'));
+    fetch(sem('dados/arquivo/indice.json')).then((r) => r.json()).then(setIndice).catch(() => {});
+  }, []);
+  useEffect(() => {
+    if (!dia) { setDiaPauta(null); return; }
+    fetch('dados/arquivo/' + dia + '.json').then((r) => r.json()).then(setDiaPauta).catch(() => toast('Esse dia não está disponível'));
+  }, [dia]);
+
+  const toast = (t) => { setMsg({ t, k: Date.now() }); };
+  useEffect(() => { if (!msg) return; const id = setTimeout(() => setMsg(null), 2600); return () => clearTimeout(id); }, [msg]);
+
+  const mapa = useMemo(() => {
+    const m = {};
+    (base ? base.noticias : []).forEach((n) => { m[n.id] = n; });
+    (diaPauta ? diaPauta.noticias : []).forEach((n) => { if (!m[n.id]) m[n.id] = n; });
+    salvos.forEach((s) => { if (!m[s.n.id]) m[s.n.id] = s.n; });
+    return m;
+  }, [base, diaPauta, salvos]);
+  const pauta = diaPauta ? diaPauta.pauta : hoje;
+  const ehSalvo = (id) => salvos.some((s) => s.n.id === id);
+  const onSalvar = (n, d) => {
+    if (ehSalvo(n.id)) { setSalvos(salvos.filter((s) => s.n.id !== n.id)); toast('Removido dos salvos'); }
+    else { setSalvos([{ n, d: d || null, salvoEm: new Date().toISOString(), nota: '', usado: false }, ...salvos]); toast('Salvo! Está na aba Salvos'); }
+  };
+  const go = (v) => { location.hash = v; };
+  const spec = (e) => {
+    const g = e.target && e.target.closest ? e.target.closest('.glass') : null;
+    if (!g) return;
+    const r = g.getBoundingClientRect();
+    g.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
+    g.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
+  };
+
+  const filtradas = useMemo(() => {
+    if (!base) return [];
+    const q = semAcento(busca.trim());
+    const desde = Date.now() - periodo * 864e5;
+    return base.noticias.filter((n) =>
+      new Date(n.data).getTime() >= desde &&
+      (origem === 'todas' || (origem === 'br' ? n.pais === 'BR' : n.pais !== 'BR')) &&
+      (!soOficiais || n.nivel === 1) &&
+      (tags.length === 4 || n.tags.some((t) => tags.includes(t) && (t !== 'geral' || n.tags.length === 1))) &&
+      (!q || semAcento(n.titulo + ' ' + n.resumo + ' ' + n.fonte).includes(q))
+    );
+  }, [base, busca, periodo, origem, soOficiais, tags]);
+
+  /* ---------- Cabeçalho ---------- */
+  const header = html`<header class="rise glass" style="position: relative; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; padding: 12px 12px 12px 22px; background: var(--card); border-radius: 26px">
+    <button type="button" onClick=${() => go('hoje')} aria-label="Radar de Pautas — início" class="press" style="display: flex; align-items: center; gap: 14px; border: 0; padding: 4px; margin: -4px; background: transparent; border-radius: 12px; cursor: pointer; color: var(--ink); font: inherit">
+      <img src=${dark ? 'logo-dark.png' : 'logo-light.png'} alt="Grupo Talks" class="brand-logo" style="height: 34px; width: auto; display: block" />
+      <span class="brand-sep" style="width: 1px; height: 28px; background: var(--line)"></span>
+      <span style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1.05"><strong style="font-size: 15px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap">Radar de Pautas</strong><span class="brand-sub" style="font-size: 11px; color: var(--muted); font-weight: 600; white-space: nowrap">conteúdo médico do dia</span></span>
+    </button>
+    <nav aria-label="Menu principal" class="rail top-nav" style="flex: 1 1 auto; min-width: 0; display: flex; justify-content: safe center; gap: 2px; overflow-x: auto">
+      ${VIEWS.map((v) => html`<button type="button" onClick=${() => go(v.id)} aria-current=${v.id === view ? 'page' : 'false'} class=${'navbtn' + (v.id === view ? ' glass' : '')}
+        style=${`display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: ${v.id === view ? 'var(--chip)' : 'transparent'}; color: ${v.id === view ? 'var(--ink)' : 'var(--muted)'}; font: inherit; font-size: 15px; font-weight: ${v.id === view ? 700 : 500}; cursor: pointer; white-space: nowrap`}>${v.label}${v.id === 'salvos' && salvos.length ? html`<span style="min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 999px; background: #F51627; color: #fff; font-size: 11px; font-weight: 800; display: grid; place-items: center">${salvos.length}</span>` : ''}</button>`)}
+    </nav>
+    <button type="button" onClick=${() => setDark(!dark)} aria-label=${dark ? 'Ativar modo claro' : 'Ativar modo escuro'} title=${dark ? 'Ativar modo claro' : 'Ativar modo escuro'} class="press glass" style=${S.round + ' flex: none; width: 46px; height: 46px; background: var(--chip); color: var(--ink)'}>
+      <span class="spin" key=${dark ? 'sun' : 'moon'}>${dark ? I.sun : I.moon}</span>
+    </button>
+  </header>`;
+
+  const carregando = html`<div style="display: flex; flex-direction: column; gap: 16px">${[0, 1, 2].map(() => html`<div class="skel" style="height: 190px; border-radius: 28px"></div>`)}</div>`;
+  const erroBox = html`<div class="glass" style="padding: 28px; border-radius: 28px; background: var(--card); font-size: 16px">${erro}</div>`;
+
+  const btnPrim = (label, icon, onClick) => html`<button type="button" onClick=${onClick} class="press" style=${S.pill + ' min-height: 50px; padding: 0 20px; background: #F51627; color: #FFFFFF; font-size: 15px; font-weight: 700'}>${icon}${label}</button>`;
+  const btnSec = (label, icon, onClick) => html`<button type="button" onClick=${onClick} class="press" style=${S.pill + ' min-height: 50px; padding: 0 20px; background: var(--chip); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); font-size: 15px; font-weight: 700'}>${icon}${label}</button>`;
+  const seloCuradoria = (p) => html`<span style="display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px; border-radius: 999px; background: var(--chip); box-shadow: inset 0 0 0 1px var(--line); font-size: 12px; font-weight: 700">
+    ${p.curadoria === 'claude' ? html`${I.spark} Curadoria com IA` : html`<span class="newdot"></span> Seleção automática`} · atualizado ${haQuanto(p.atualizado)}</span>`;
+
+  /* ---------- Pautas do dia ---------- */
+  const viewHoje = () => {
+    if (erro) return erroBox;
+    if (!pauta || !base) return carregando;
+    const itens = pauta.destaques.map((d) => ({ d, n: mapa[d.id] })).filter((x) => x.n);
+    const usados = new Set(pauta.destaques.map((d) => d.id));
+    const mais = diaPauta ? [] : base.noticias.filter((n) => !usados.has(n.id) && Date.now() - new Date(n.data) < 864e5 * 1.5).slice(0, 6);
+    return html`
+      <section class="rise glass hero" style="display: flex; flex-direction: column; gap: 16px; padding: 30px; border-radius: 30px; background: linear-gradient(135deg, rgba(245,22,39,.22), transparent 60%), var(--card)">
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">${seloCuradoria(pauta)}</div>
+        <div>
+          <p style="margin: 0 0 6px; font-size: 14px; font-weight: 700; color: #F51627; text-transform: uppercase; letter-spacing: .08em">${fmtDia(pauta.data)}</p>
+          <h1 class="h1" style=${S.h1}>${diaPauta ? 'Pautas desse dia' : 'As 5 pautas de hoje'}</h1>
+          <p style="margin: 10px 0 0; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--muted)">As notícias de medicina mais relevantes, com prioridade para o Brasil e fontes confiáveis. Escolha o que vira vídeo, carrossel ou debate.</p>
+        </div>
+        <div class="hero-actions">
+          ${btnPrim('Enviar no WhatsApp', I.chat, () => abrirWhats(textoDia(pauta, mapa)))}
+          ${btnSec('Copiar texto', I.copy, async () => toast((await copiar(textoDia(pauta, mapa))) ? 'Pautas copiadas. É só colar no grupo.' : 'Não deu para copiar'))}
+          ${navigator.share && btnSec('Compartilhar', I.share, () => navigator.share({ title: 'Pautas do dia', text: textoDia(pauta, mapa) }).catch(() => {}))}
+        </div>
+        ${indice.length > 1 && html`<div class="rail" style="display: flex; gap: 6px; overflow-x: auto; padding: 2px">
+          ${indice.slice(0, 14).map((d, i) => { const ativo = (dia || indice[0]) === d; return html`<button type="button" onClick=${() => setDia(i === 0 ? null : d)} class="press" style=${S.pill + ` flex: none; min-height: 36px; padding: 0 14px; font-size: 13px; font-weight: 700; background: ${ativo ? 'var(--inv)' : 'var(--chip)'}; color: ${ativo ? 'var(--inv-fg)' : 'var(--ink)'}`}>${i === 0 ? 'Hoje' : fmtCurto(d)}</button>`; })}
+        </div>`}
+      </section>
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        ${itens.map(({ d, n }, i) => html`<${PautaCard} key=${n.id} i=${i} n=${n} d=${d} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}
+      </div>
+      ${mais.length > 0 && html`<section style="display: flex; flex-direction: column; gap: 14px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 6px"><h2 style=${S.h2}>Também em destaque</h2>
+          <button type="button" onClick=${() => go('explorar')} class="press nudge" style=${S.pill + ' min-height: 40px; padding: 0 14px; background: transparent; color: var(--ink); font-size: 14px; font-weight: 700'}>Ver todas ${I.arrow}</button></div>
+        <div class="grid-news">${mais.map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} delay=${i * 50} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>
+      </section>`}`;
+  };
+
+  /* ---------- Temas da semana ---------- */
+  const viewSemana = () => {
+    if (erro) return erroBox;
+    if (!pauta || !base) return carregando;
+    const temas = pauta.temas_semana || [];
+    return html`
+      <section class="rise glass hero" style="display: flex; flex-direction: column; gap: 16px; padding: 30px; border-radius: 30px; background: linear-gradient(135deg, rgba(0,116,242,.22), transparent 60%), var(--card)">
+        <div>${seloCuradoria(pauta)}</div>
+        <div>
+          <h1 class="h1" style=${S.h1}>Temas da semana</h1>
+          <p style="margin: 10px 0 0; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--muted)">Os assuntos que mais renderam nos últimos 7 dias, com ideias de roteiro. Copie o briefing e leve para a reunião de pauta.</p>
+        </div>
+        <div class="hero-actions">
+          ${btnPrim('Enviar no WhatsApp', I.chat, () => abrirWhats(textoSemana(pauta, mapa)))}
+          ${btnSec('Copiar briefing da semana', I.copy, async () => toast((await copiar(textoSemana(pauta, mapa))) ? 'Temas copiados' : 'Não deu para copiar'))}
+        </div>
+      </section>
+      <div class="grid-temas">
+        ${temas.map((t, i) => { const fontes = (t.ids || []).map((id) => mapa[id]).filter(Boolean); const aberto = abertos[i];
+          return html`<article class="card rise glass" style=${`animation-delay: ${80 + i * 70}ms; display: flex; flex-direction: column; gap: 14px; padding: 24px; border-radius: 28px; background: var(--card)`}>
+            <div style="display: flex; gap: 14px; align-items: baseline"><span aria-hidden="true" style="font-size: 40px; font-weight: 800; letter-spacing: -0.06em; color: #0074F2; line-height: .9">${String(i + 1).padStart(2, '0')}</span><h2 style=${S.h2}>${t.tema}</h2></div>
+            <p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--soft)">${t.resumo}</p>
+            ${(t.ideias || []).length > 0 && html`<div style="display: flex; flex-direction: column; gap: 8px">
+              <span style="font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted)">Ideias de conteúdo</span>
+              ${t.ideias.map((x) => html`<div style="display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 16px; background: var(--card2)"><${FormatoBadge} f=${x.formato} /><span style="font-size: 14px; line-height: 1.45; padding-top: 3px">${x.ideia}</span></div>`)}
+            </div>`}
+            ${fontes.length > 0 && html`<div>
+              <button type="button" onClick=${() => setAbertos({ ...abertos, [i]: !aberto })} aria-expanded=${!!aberto} class="press" style=${S.pill + ' justify-content: flex-start; min-height: 38px; padding: 0 12px; background: transparent; color: var(--ink); font-size: 14px; font-weight: 700; margin-left: -12px'}>${aberto ? '−' : '+'} ${fontes.length} ${fontes.length === 1 ? 'notícia de referência' : 'notícias de referência'}</button>
+              ${aberto && html`<ul class="drop" style="margin: 6px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+                ${fontes.map((n) => html`<li style="font-size: 14px; line-height: 1.4"><a class="titlelink" href=${n.link} target="_blank" rel="noopener" style="font-weight: 600">${n.titulo}</a><br/><span style="font-size: 12px; color: var(--muted)">${n.fonte} · ${fmtCurto(n.data)}</span></li>`)}
+              </ul>`}
+            </div>`}
+            <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto">
+              <button type="button" onClick=${async () => toast((await copiar(textoRoteiro(t, mapa))) ? 'Briefing de roteiro copiado' : 'Não deu para copiar')} class="press" style=${S.pill + ' flex: 1 1 auto; min-height: 44px; padding: 0 16px; background: var(--inv); color: var(--inv-fg); font-size: 14px; font-weight: 700'}>${I.pen} Copiar para roteiro</button>
+              <button type="button" onClick=${() => abrirWhats(textoTema(t, i, mapa))} aria-label="Enviar tema no WhatsApp" class="press" style=${S.pill + ' min-height: 44px; padding: 0 16px; background: var(--chip); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); font-size: 14px; font-weight: 700'}>${I.chat} WhatsApp</button>
+            </div>
+          </article>`; })}
+      </div>`;
+  };
+
+  /* ---------- Notícias (explorar) ---------- */
+  const seg = (opcoes, valor, set) => html`<div role="group" class="rail" style="display: inline-flex; max-width: 100%; overflow-x: auto; box-sizing: border-box; padding: 4px; gap: 2px; border-radius: 999px; background: var(--card2); box-shadow: inset 0 0 0 1px var(--line)">
+    ${opcoes.map(([v, l]) => html`<button type="button" onClick=${() => set(v)} aria-pressed=${valor === v} class="press" style=${S.pill + ` flex: none; white-space: nowrap; min-height: 36px; padding: 0 14px; font-size: 13px; font-weight: 700; background: ${valor === v ? 'var(--inv)' : 'transparent'}; color: ${valor === v ? 'var(--inv-fg)' : 'var(--ink)'}`}>${l}</button>`)}
+  </div>`;
+  const viewExplorar = () => {
+    if (erro) return erroBox;
+    if (!base) return carregando;
+    const todas = tags.length === 4;
+    const togTag = (t) => { if (todas) setTags([t]); else if (tags.includes(t)) setTags(tags.length === 1 ? ['emergencia', 'pediatria', 'clinica', 'geral'] : tags.filter((x) => x !== t)); else setTags([...tags, t]); setLimite(30); };
+    return html`
+      <section class="rise glass" style="display: flex; flex-direction: column; gap: 16px; padding: 24px; border-radius: 30px; background: var(--card)">
+        <div><h1 class="h1" style=${S.h1}>Notícias</h1><p style="margin: 8px 0 0; font-size: 15px; color: var(--muted)">Tudo o que o radar coletou. Escolha as especialidades que interessam: a escolha fica salva neste aparelho.</p></div>
+        <label style="position: relative; display: block">
+          <span class="sr">Buscar notícia</span>
+          <span style="position: absolute; left: 14px; top: 15px; color: var(--muted)">${I.search}</span>
+          <input class="field" type="search" value=${busca} onInput=${(e) => { setBusca(e.target.value); setLimite(30); }} placeholder="Buscar por assunto, fonte ou palavra…" style="padding-left: 42px" />
+        </label>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+          <button type="button" onClick=${() => setTags(['emergencia', 'pediatria', 'clinica', 'geral'])} aria-pressed=${todas} class="press" style=${S.pill + ` min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 700; background: ${todas ? 'var(--inv)' : 'var(--chip)'}; color: ${todas ? 'var(--inv-fg)' : 'var(--ink)'}; box-shadow: inset 0 0 0 1px var(--line)`}>Todas</button>
+          ${Object.entries(TAGS).map(([k, t]) => { const on = !todas && tags.includes(k); return html`<button type="button" onClick=${() => togTag(k)} aria-pressed=${on} class="press" style=${S.pill + ` min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 700; background: ${on ? t.cor : 'var(--chip)'}; color: ${on ? t.fg : 'var(--ink)'}; box-shadow: inset 0 0 0 1px ${on ? 'transparent' : 'var(--line)'}`}>
+            <span style=${`width: 10px; height: 10px; border-radius: 50%; background: ${on ? t.fg : t.cor}`}></span>${k === 'emergencia' ? 'Medicina de emergência' : k === 'pediatria' ? 'Pediatria' : k === 'clinica' ? 'Clínica médica' : 'Medicina geral'}</button>`; })}
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+          ${seg([['br', 'Brasil'], ['int', 'Internacional'], ['todas', 'Todas']], origem, (v) => { setOrigem(v); setLimite(30); })}
+          ${seg([[1, '24 h'], [3, '3 dias'], [7, '7 dias'], [14, '14 dias']], periodo, (v) => { setPeriodo(v); setLimite(30); })}
+          <button type="button" onClick=${() => setSoOficiais(!soOficiais)} aria-pressed=${soOficiais} class="press" style=${S.pill + ` min-height: 44px; padding: 0 14px; font-size: 13px; font-weight: 700; background: ${soOficiais ? 'var(--inv)' : 'var(--chip)'}; color: ${soOficiais ? 'var(--inv-fg)' : 'var(--ink)'}; box-shadow: inset 0 0 0 1px var(--line)`}>${I.shield} Só fontes oficiais</button>
+        </div>
+      </section>
+      <p style="margin: -10px 8px; font-size: 14px; color: var(--muted)">${filtradas.length} ${filtradas.length === 1 ? 'notícia' : 'notícias'} · ordenadas por relevância</p>
+      ${filtradas.length === 0 ? html`<div class="glass" style="padding: 28px; border-radius: 24px; background: var(--card); font-size: 15px; color: var(--muted)">Nada com esses filtros. Tente aumentar o período ou incluir outras especialidades.</div>`
+        : html`<div class="grid-news">${filtradas.slice(0, limite).map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} delay=${Math.min(i, 8) * 40} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>`}
+      ${filtradas.length > limite && html`<button type="button" onClick=${() => setLimite(limite + 30)} class="press" style=${S.pill + ' align-self: center; min-height: 50px; padding: 0 26px; background: var(--chip); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); font-size: 15px; font-weight: 700'}>Carregar mais</button>`}`;
+  };
+
+  /* ---------- Salvos ---------- */
+  const viewSalvos = () => {
+    const lista = salvos.filter((s) => filtroSalvos === 'todos' || (filtroSalvos === 'usados' ? s.usado : !s.usado));
+    const atual = (id, campo, valor) => setSalvos(salvos.map((s) => (s.n.id === id ? { ...s, [campo]: valor } : s)));
+    const textoSalvos = () => ['📌 *Salvos para pauta · Grupo Talks*', '', ...lista.map((s, i) => `*${i + 1}.* ${textoNoticia(s.n, s.d)}${s.nota ? `\n📝 Nota: ${s.nota}` : ''}`)].join('\n\n');
+    return html`
+      <section class="rise glass hero" style="display: flex; flex-direction: column; gap: 16px; padding: 30px; border-radius: 30px; background: var(--card)">
+        <div><h1 class="h1" style=${S.h1}>Salvos</h1><p style="margin: 10px 0 0; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--muted)">Notícias e artigos que você guardou para virar conteúdo. Anote a ideia e marque quando já tiver produzido. Ficam salvos neste aparelho.</p></div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+          ${seg([['pendentes', 'Para produzir'], ['usados', 'Já viraram conteúdo'], ['todos', 'Todos']], filtroSalvos, setFiltroSalvos)}
+          ${lista.length > 0 && html`<div class="hero-actions" style="margin-left: auto">
+            ${btnSec('Copiar lista', I.copy, async () => toast((await copiar(textoSalvos())) ? 'Lista copiada' : 'Não deu para copiar'))}
+            ${btnPrim('WhatsApp', I.chat, () => abrirWhats(textoSalvos()))}
+          </div>`}
+        </div>
+      </section>
+      ${lista.length === 0 ? html`<div class="rise glass" style="display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 44px 24px; border-radius: 28px; background: var(--card); text-align: center">
+          <span style="display: grid; place-items: center; width: 64px; height: 64px; border-radius: 20px; background: var(--chip); color: #F51627">${I.bookmark(false)}</span>
+          <strong style="font-size: 18px">${salvos.length ? 'Nada nesta lista' : 'Você ainda não salvou nada'}</strong>
+          <span style="max-width: 380px; font-size: 15px; line-height: 1.5; color: var(--muted)">Toque em <strong>Salvar</strong> em qualquer notícia para guardar aqui.</span>
+          <button type="button" onClick=${() => go('hoje')} class="press nudge" style=${S.pill + ' margin-top: 6px; min-height: 48px; padding: 0 20px; background: var(--inv); color: var(--inv-fg); font-size: 15px; font-weight: 700'}>Ver as pautas de hoje ${I.arrow}</button>
+        </div>`
+      : html`<div class="grid-temas">${lista.map((s, i) => html`<article key=${s.n.id} class="card rise glass" style=${`animation-delay: ${Math.min(i, 8) * 40}ms; display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 26px; background: var(--card); ${s.usado ? 'opacity: .72' : ''}`}>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center">${(s.n.tags || []).filter((t) => t !== 'geral').slice(0, 2).map((t) => html`<${Chip} tag=${t} small />`)}<${FormatoBadge} f=${(s.d && s.d.formato) || s.n.formato} /><span style="margin-left: auto; font-size: 12px; color: var(--muted)">salvo ${haQuanto(s.salvoEm)}</span></div>
+          <h3 style="margin: 0; font-size: 18px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em"><a class="titlelink" href=${s.n.link} target="_blank" rel="noopener">${s.n.titulo}</a></h3>
+          ${((s.d && s.d.chamada) || s.n.resumo) && html`<p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted)">${(s.d && s.d.chamada) || s.n.resumo}</p>`}
+          <${Fonte} n=${s.n} />
+          <label><span class="sr">Anotação</span><textarea class="field" placeholder="Ideia de roteiro, quem grava, ângulo do post…" value=${s.nota} onInput=${(e) => atual(s.n.id, 'nota', e.target.value)}></textarea></label>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+            <button type="button" onClick=${() => atual(s.n.id, 'usado', !s.usado)} aria-pressed=${s.usado} class="press" style=${S.pill + ` min-height: 40px; padding: 0 14px; font-size: 13px; font-weight: 700; background: ${s.usado ? '#92FF29' : 'var(--chip)'}; color: ${s.usado ? '#1A1A1A' : 'var(--ink)'}; box-shadow: inset 0 0 0 1px var(--line)`}>${I.check} ${s.usado ? 'Virou conteúdo' : 'Marcar como produzido'}</button>
+            <button type="button" onClick=${() => abrirWhats(textoNoticia(s.n, s.d) + (s.nota ? `\n📝 Nota: ${s.nota}` : ''))} aria-label="Enviar no WhatsApp" title="Enviar no WhatsApp" class="press" style=${S.round + ' width: 40px; height: 40px; background: var(--chip); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line)'}>${I.chat}</button>
+            <button type="button" onClick=${() => onSalvar(s.n)} aria-label="Remover dos salvos" title="Remover" class="press" style=${S.round + ' width: 40px; height: 40px; background: var(--chip); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line)'}>${I.trash}</button>
+            <a href=${s.n.link} target="_blank" rel="noopener" class="press nudge" style=${S.pill + ' margin-left: auto; min-height: 40px; padding: 0 14px; background: var(--inv); color: var(--inv-fg); font-size: 13px; font-weight: 700; text-decoration: none'}>Ler ${I.ext}</a>
+          </div>
+        </article>`)}</div>`}`;
+  };
+
+  /* ---------- Instalar app ---------- */
+  const viewApp = () => {
+    const ua = navigator.userAgent;
+    const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const instalado = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+    const passo = (n, titulo, texto, icone) => html`<li style="display: flex; gap: 14px; align-items: flex-start; padding: 14px; border-radius: 18px; background: var(--card2)">
+      <span style="flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #F51627; color: #fff; font-size: 15px; font-weight: 800">${n}</span>
+      <div style="display: flex; flex-direction: column; gap: 4px; padding-top: 4px"><strong style="font-size: 15px; display: flex; gap: 8px; align-items: center">${titulo} ${icone ? html`<span style="display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: var(--chip); box-shadow: inset 0 0 0 1px var(--line)">${icone}</span>` : ''}</strong><span style="font-size: 14px; line-height: 1.5; color: var(--muted)">${texto}</span></div>
+    </li>`;
+    const cartao = (titulo, sub, passos, destaque) => html`<article class="rise glass" style=${`display: flex; flex-direction: column; gap: 14px; padding: 24px; border-radius: 28px; background: var(--card); ${destaque ? 'box-shadow: inset 0 0 0 2px #F51627, 0 14px 34px rgba(245,22,39,.16)' : ''}`}>
+      <div><h2 style=${S.h2}>${titulo}</h2><p style="margin: 6px 0 0; font-size: 14px; color: var(--muted)">${sub}</p></div>
+      <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">${passos}</ol>
+    </article>`;
+    const iphone = cartao('iPhone ou iPad', 'Pelo Safari', [
+      passo(1, 'Abra este portal no Safari', 'No Chrome do iPhone também funciona, pelo mesmo botão de compartilhar.'),
+      passo(2, 'Toque em Compartilhar', 'É o quadrado com a seta para cima, na barra de baixo (ou de cima, no iPad).', I.share),
+      passo(3, 'Escolha “Adicionar à Tela de Início”', 'Role a lista de opções para baixo se não aparecer de primeira.', I.plusSq),
+      passo(4, 'Toque em “Adicionar”', 'O ícone do Radar Talks aparece na tela inicial e abre em tela cheia, como um app.')
+    ], ios);
+    const android = cartao('Android', 'Pelo Google Chrome', [
+      passo(1, 'Abra este portal no Chrome', 'Funciona também no Edge e no Samsung Internet.'),
+      passo(2, 'Toque nos três pontinhos', 'No canto superior direito do navegador.', I.dots),
+      passo(3, 'Escolha “Instalar app” ou “Adicionar à tela inicial”', 'O nome muda um pouco de um celular para outro.', I.phone),
+      passo(4, 'Confirme em “Instalar”', 'Pronto: o Radar Talks fica na gaveta de apps e na tela inicial.')
+    ], !ios);
+    return html`
+      <section class="rise glass hero" style="display: flex; flex-direction: column; gap: 16px; padding: 30px; border-radius: 30px; background: linear-gradient(135deg, rgba(146,255,41,.18), transparent 60%), var(--card)">
+        <div style="display: flex; gap: 18px; align-items: center; flex-wrap: wrap">
+          <img src="icons/icon-192.png" alt="" width="72" height="72" style="border-radius: 18px; box-shadow: 0 10px 24px var(--shadow)" />
+          <div style="flex: 1 1 260px"><h1 class="h1" style=${S.h1}>Leve o Radar no celular</h1>
+            <p style="margin: 8px 0 0; font-size: 16px; line-height: 1.55; color: var(--muted)">Instale como aplicativo: abre em tela cheia, com ícone próprio, e as últimas pautas ficam disponíveis mesmo sem internet. Não precisa de loja de apps.</p></div>
+        </div>
+        ${instalado ? html`<div style="display: flex; gap: 10px; align-items: center; font-size: 15px; font-weight: 700; color: #92FF29">${I.check} Você já está usando o app instalado.</div>`
+          : instalar ? html`<div class="hero-actions">${btnPrim('Instalar agora', I.phone, async () => { instalar.prompt(); const r = await instalar.userChoice; if (r.outcome === 'accepted') toast('App instalado!'); setInstalar(null); })}</div>` : ''}
+      </section>
+      <div class="grid-temas">${ios ? [iphone, android] : [android, iphone]}</div>
+      <article class="rise glass" style="display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 28px; background: var(--card)">
+        <h2 style=${S.h2}>Como o Radar funciona</h2>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted)">Todo dia de manhã um robô lê as principais fontes de saúde do Brasil (Ministério da Saúde, Agência Brasil, CFM, Sociedade Brasileira de Pediatria, Fiocruz, grandes jornais) e algumas internacionais (OMS, JAMA, Medscape). Ele separa as notícias por especialidade, junta as que falam da mesma coisa e escolhe as 5 mais relevantes, dando preferência ao que acontece no Brasil. As notícias com o selo <strong style="color: var(--ink)">Fonte oficial</strong> vêm de órgãos de saúde, sociedades médicas ou revistas científicas.</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted)">Antes de gravar, sempre abra a notícia na fonte e confira os dados.</p>
+      </article>`;
+  };
+
+  const corpo = { hoje: viewHoje, semana: viewSemana, explorar: viewExplorar, salvos: viewSalvos, app: viewApp }[view] || viewHoje;
+
+  return html`<div onPointerMove=${spec} class=${'theme ' + (dark ? 'theme-dark' : 'theme-light')} style="min-height: 100vh; box-sizing: border-box; padding: max(16px, env(safe-area-inset-top)) 16px 40px; background: var(--bg); color: var(--ink); font-family: 'Plus Jakarta Sans', system-ui, sans-serif">
+    <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+      ${header}
+      <main key=${view} style="display: flex; flex-direction: column; gap: 24px">${corpo()}</main>
+      <footer style="padding: 8px 8px 0; font-size: 12px; color: var(--muted); line-height: 1.5">Radar de Pautas · Grupo Talks. Uso interno da equipe de conteúdo. As notícias pertencem aos veículos citados.</footer>
+    </div>
+
+    <nav aria-label="Menu principal" class="bottom-nav glass" style="position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 62; justify-content: space-around; padding: 8px; border-radius: 26px; background: var(--card-strong); box-shadow: 0 18px 50px var(--shadow)">
+      ${[['hoje', I.flame], ['semana', I.layers], ['explorar', I.news], ['salvos', I.bookmark(false)], ['app', I.phone]].map(([id, icon]) => { const v = VIEWS.find((x) => x.id === id); const on = view === id;
+        return html`<button type="button" onClick=${() => go(id)} aria-current=${on ? 'page' : 'false'} class="press"
+          style=${`position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 52px; padding: 6px 2px; border: 0; border-radius: 18px; background: ${on ? 'var(--chip)' : 'transparent'}; color: ${on ? '#F51627' : 'var(--ink)'}; font: inherit; font-size: 11px; font-weight: 700; cursor: pointer`}>${icon}${v.curto}
+          ${id === 'salvos' && salvos.length > 0 && html`<span style="position: absolute; top: 2px; right: calc(50% - 22px); min-width: 18px; height: 18px; padding: 0 5px; box-sizing: border-box; border-radius: 999px; background: #F51627; color: #fff; font-size: 10px; font-weight: 800; display: grid; place-items: center">${salvos.length}</span>`}</button>`; })}
+    </nav>
+
+    ${msg && html`<div key=${msg.k} role="status" aria-live="polite" class="toast toast-box glass" style="position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 80; display: flex; align-items: center; gap: 10px; padding: 12px 18px 12px 12px; border-radius: 999px; background: var(--card-strong); color: var(--ink); font-size: 14px; font-weight: 700; box-shadow: 0 20px 50px var(--shadow); white-space: nowrap">
+      <span class="pop" style="display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #F51627; color: #fff">${I.check}</span>${msg.t}</div>`}
+  </div>`;
+}
+
+render(html`<${App} />`, document.getElementById('app'));
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>

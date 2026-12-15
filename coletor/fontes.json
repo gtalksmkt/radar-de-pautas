@@ -1,0 +1,24 @@
+{
+  "_leia": "Fontes do Radar de Pautas. tipo=rss lê o feed direto; tipo=google busca no Google Notícias e só aceita veículos da lista 'confiaveis'. nivel 1 = órgão oficial, sociedade médica ou revista científica; nivel 2 = imprensa de referência.",
+  "rss": [
+    { "nome": "Agência Brasil · Saúde", "url": "https://agenciabrasil.ebc.com.br/rss/saude/feed.xml", "pais": "BR", "nivel": 1 },
+    { "nome": "Ministério da Saúde", "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/RSS", "pais": "BR", "nivel": 1 },
+    { "nome": "Sociedade Brasileira de Pediatria", "url": "https://www.sbp.com.br/feed/", "pais": "BR", "nivel": 1, "tag": "pediatria" },
+    { "nome": "Conselho Federal de Medicina", "url": "https://portal.cfm.org.br/feed/", "pais": "BR", "nivel": 1 },
+    { "nome": "Medicina S/A", "url": "https://medicinasa.com.br/feed/", "pais": "BR", "nivel": 2 },
+    { "nome": "Folha · Equilíbrio e Saúde", "url": "https://feeds.folha.uol.com.br/equilibrioesaude/rss091.xml", "pais": "BR", "nivel": 2, "filtrar": true },
+    { "nome": "Medscape", "url": "https://www.medscape.com/cx/rssfeeds/2700.xml", "pais": "INT", "nivel": 1 },
+    { "nome": "JAMA Network", "url": "https://jamanetwork.com/rss/site_3/67.xml", "pais": "INT", "nivel": 1 },
+    { "nome": "OMS (WHO)", "url": "https://www.who.int/rss-feeds/news-english.xml", "pais": "INT", "nivel": 1 }
+  ],
+  "google": [
+    { "tag": "emergencia", "q": "(\"medicina de emergência\" OR \"pronto-socorro\" OR SAMU OR UPA OR \"parada cardíaca\" OR AVC OR infarto OR sepse OR trauma OR intoxicação)" },
+    { "tag": "pediatria", "q": "(pediatria OR pediatra OR \"saúde infantil\" OR recém-nascido OR \"vacinação infantil\" OR bronquiolite)" },
+    { "tag": "clinica", "q": "(\"clínica médica\" OR hipertensão OR diabetes OR cardiologia OR \"novo tratamento\" OR diretriz OR \"estudo clínico\" OR Anvisa aprova)" },
+    { "tag": "geral", "q": "(médicos OR medicina OR \"Ministério da Saúde\" OR CFM OR \"residência médica\" OR SUS)" }
+  ],
+  "confiaveis": {
+    "1": ["Agência Brasil", "Ministério da Saúde", "gov.br", "Fiocruz", "Anvisa", "CFM", "Conselho Federal de Medicina", "Instituto Butantan", "Butantan", "SBP", "Sociedade Brasileira", "AMB", "Associação Médica Brasileira", "Abramede", "INCA", "Hospital Israelita Albert Einstein", "Einstein", "Hospital Sírio-Libanês", "HCor", "USP", "Jornal da USP", "Unicamp", "Unifesp", "UFMG", "Agência FAPESP", "Portal PEBMED", "PEBMED", "Medscape", "Afya", "Opas", "OPAS", "Organização Pan-Americana da Saúde"],
+    "2": ["G1", "g1", "Folha de S.Paulo", "Folha", "Estadão", "O Globo", "CNN Brasil", "BBC", "UOL", "Veja", "VEJA", "Veja Saúde", "Exame", "Valor", "Agência Senado", "Agência Câmara", "Câmara dos Deputados", "Senado Federal", "Correio Braziliense", "Metrópoles", "Drauzio Varella", "Portal Drauzio Varella", "Medicina S/A", "Saúde Business", "Futuro da Saúde", "JOTA", "Poder360", "Terra", "R7", "Band", "SBT News", "Jornal Nacional", "Estado de Minas", "Zero Hora", "GZH", "O Povo", "Diário do Nordeste", "Jornal do Commercio", "A Tarde", "Gazeta do Povo"]
+  }
+}

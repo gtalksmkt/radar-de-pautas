@@ -1,0 +1,36 @@
+name: Coletar pautas do dia
+
+on:
+  schedule:
+    - cron: '0 9 * * *'    # todo dia às 06:00 (horário de Brasília)
+    - cron: '0 15 * * 1-5' # atualização extra às 12:00, de segunda a sexta
+  workflow_dispatch: {}     # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coletar
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Coletar notícias e montar a pauta
+        shell: pwsh
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: ./coletor/coletar.ps1
+
+      - name: Publicar dados
+        run: |
+          git config user.name "radar-de-pautas[bot]"
+          git config user.email "radar-de-pautas@users.noreply.github.com"
+          git add dados
+          if git diff --cached --quiet; then echo "Nada novo"; exit 0; fi
+          git commit -m "Pautas de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git push
