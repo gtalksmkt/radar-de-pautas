@@ -60,6 +60,13 @@ function Get-Xml([string]$url) {
   $wc.Headers.Add('User-Agent', 'Mozilla/5.0 (RadarDePautas; +https://github.com/)')
   $bytes = $wc.DownloadData($url)
   $ms = New-Object IO.MemoryStream (, $bytes)
+  # alguns sites (ex.: G1) mandam o feed compactado em gzip mesmo sem pedir
+  if ($bytes.Length -gt 2 -and $bytes[0] -eq 0x1F -and $bytes[1] -eq 0x8B) {
+    $gz = New-Object IO.Compression.GZipStream ($ms, [IO.Compression.CompressionMode]::Decompress)
+    $saida = New-Object IO.MemoryStream
+    $gz.CopyTo($saida); $gz.Dispose()
+    $ms = New-Object IO.MemoryStream (, $saida.ToArray())
+  }
   $doc = New-Object Xml.XmlDocument
   $doc.XmlResolver = $null
   $doc.Load($ms)
@@ -226,7 +233,19 @@ function Find-Parecida($tok) {
   return $null
 }
 
-$novas = 0
+# Quando a mesma notícia chega pelo feed do próprio site, troca o link do Google News pelo link direto
+# (que leva à matéria) e aproveita o resumo do feed
+function Update-LinkDireto($ex, $b) {
+  if ($b.via -ne 'rss' -or [string]$ex.link -notlike '*news.google.com*') { return }
+  $ex.link = $b.link
+  if ($b.resumo) { $r = $b.resumo; if ($r.Length -gt 420) { $r = $r.Substring(0, 417).TrimEnd() + '...' }; $ex.resumo = $r }
+  $ex.fonte = $b.fonte
+  $ex.fontes = @(@($b.fonte) + @(@($ex.fontes) | Where-Object { $_ -ne $b.fonte }))
+  if ([int]$b.nivel -gt 0 -and [int]$b.nivel -lt [int]$ex.nivel) { $ex.nivel = [int]$b.nivel }
+  $script:trocados++
+}
+
+$novas = 0; $trocados = 0
 foreach ($b in $brutos) {
   $data = if ($b.data) { $b.data } else { $agora }
   if ($data -lt $limite) { continue }
@@ -235,6 +254,7 @@ foreach ($b in $brutos) {
   if ($porId.ContainsKey($id)) {
     $ex = $porId[$id]
     if (@($ex.fontes) -notcontains $b.fonte) { $ex.fontes = @(@($ex.fontes) + $b.fonte) }
+    Update-LinkDireto $ex $b
     continue
   }
   $tok = Get-Tokens $b.titulo
@@ -242,6 +262,7 @@ foreach ($b in $brutos) {
   if ($par) {
     if (@($par.fontes) -notcontains $b.fonte) { $par.fontes = @(@($par.fontes) + $b.fonte) }
     if (-not $par.resumo -and $b.resumo) { $par.resumo = $b.resumo }
+    Update-LinkDireto $par $b
     continue
   }
   $resumo = $b.resumo
@@ -264,7 +285,7 @@ foreach ($b in $brutos) {
   $n.formato = Get-FormatoSugerido $n
   $lista.Add($n); $porId[$id] = $n; $novas++
 }
-Write-Log "Notícias novas: $novas · total guardado: $($lista.Count)"
+Write-Log "Notícias novas: $novas · links do Google trocados pelo link direto: $trocados · total guardado: $($lista.Count)"
 
 # o campo formato pode vir acentuado de execuções anteriores: volta para a chave interna
 $chavesFormato = @{ 'Opinião' = 'Opiniao'; 'Notícia rápida' = 'Noticia rapida' }
@@ -284,6 +305,8 @@ function Get-Pontos($n) {
   if ($tg -contains 'clinica') { $p += 5 }
   $p += [Math]::Min(4, (@($n.fontes).Count - 1)) * 6
   if ($n.resumo) { $p += 3 }
+  # link direto (não do Google News): o professor e a IA conseguem ler a matéria
+  if ([string]$n.link -notlike '*news.google.com*') { $p += 4 }
   $t = Get-SemAcento ($n.titulo + ' ' + $n.resumo)
   if ($t -match 'cantor|cantora|atleta|\bator\b|atriz|famos|celebridade|influenciador|\bbbb\b|novela|reality|injuria|indiciado|policia') { $p -= 30 }
   if ($t -match 'errata|edital|inscric|cronograma|processo seletivo|podcast|pedcast|episodio|webinar|evento gratuito') { $p -= 20 }
