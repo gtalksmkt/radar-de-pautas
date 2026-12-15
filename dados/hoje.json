@@ -1,7 +1,8 @@
 {
   "data": "2026-12-15",
-  "atualizado": "2026-12-15T17:00:52+00:00",
+  "atualizado": "2026-12-15T17:09:57.1833533+00:00",
   "curadoria": "claude",
+  "curadoria_especialidades": "regras",
   "destaques": [
     {
       "id": "0bc85b608ef9",
@@ -39,6 +40,156 @@
       "gancho": "Durante anos se disse que a Síndrome de Edwards era incompatível com a vida: a literatura recente diz outra coisa?"
     }
   ],
+  "por_especialidade": {
+    "emergencia": [
+      {
+        "id": "fd0b552ae69d",
+        "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+        "por_que_importa": "A pressão arterial após o AVC isquêmico é alvo de decisão diária no pronto-socorro e na alta. O estudo reforça a importância do controle rigoroso na prevenção de novos eventos.",
+        "formato": "Carrossel",
+        "gancho": "Pós-AVC isquêmico: quanto mais intenso o controle da pressão, menos eventos cardiovasculares"
+      },
+      {
+        "id": "5d64b9f3b1e5",
+        "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "64da289cf162",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "94a29b4867fe",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "5ac25e8e1f0d",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "pediatria": [
+      {
+        "id": "39c09e4e150e",
+        "chamada": "Trissomia 18 é mesmo incompatível com a vida? A visão atual da pediatria",
+        "por_que_importa": "O relatório da AAP de 2025, comentado pela SBP, afirma que a descrição de T13 e T18 como condições uniformemente letais não reflete a evolução clínica documentada. Isso muda a conversa do pediatra com as famílias.",
+        "formato": "Debate",
+        "gancho": "Durante anos se disse que a Síndrome de Edwards era incompatível com a vida: a literatura recente diz outra coisa?"
+      },
+      {
+        "id": "e8706e764c7e",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "23abd529f9b3",
+        "chamada": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "4f569df6df89",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "40b1fdec088d",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "clinica": [
+      {
+        "id": "136a9e5f10ea",
+        "chamada": "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
+        "por_que_importa": "A aprovação amplia as opções de profilaxia da hemofilia A com menos aplicações. O clínico deve conhecer a novidade para orientar pacientes e encaminhamentos.",
+        "formato": "Carrossel",
+        "gancho": "Hemofilia A: a Anvisa aprovou um medicamento preventivo com aplicação mensal."
+      },
+      {
+        "id": "fd0b552ae69d",
+        "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+        "por_que_importa": "A pressão arterial após o AVC isquêmico é alvo de decisão diária no pronto-socorro e na alta. O estudo reforça a importância do controle rigoroso na prevenção de novos eventos.",
+        "formato": "Carrossel",
+        "gancho": "Pós-AVC isquêmico: quanto mais intenso o controle da pressão, menos eventos cardiovasculares"
+      },
+      {
+        "id": "5d64b9f3b1e5",
+        "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "64da289cf162",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "0bc85b608ef9",
+        "chamada": "São Paulo confirma a primeira morte por mpox em 2026: homem de 30 anos com histórico de viagem",
+        "por_que_importa": "Um óbito por mpox em paciente jovem lembra que a doença segue circulando e exige suspeita clínica diante de lesões compatíveis e história de viagem. Vale revisar critérios de notificação e isolamento.",
+        "formato": "Reels",
+        "gancho": "Um homem de 30 anos morreu de mpox em São Paulo, a primeira morte do estado em 2026: você reconheceria o caso na sua porta de entrada?"
+      }
+    ],
+    "intensiva": [
+      {
+        "id": "5d64b9f3b1e5",
+        "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "64da289cf162",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "94a29b4867fe",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "e8706e764c7e",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "cb41a8c4717d",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ]
+  },
   "temas_semana": [
     {
       "tema": "Mpox volta ao radar",
@@ -58,7 +209,8 @@
           "formato": "Carrossel",
           "ideia": "Mpox: vacina chegando ao SUS, quem é o público e o que se sabe sobre complicações graves."
         }
-      ]
+      ],
+      "especialidade": ""
     },
     {
       "tema": "Queimadas e intoxicação por fumaça em Santarém",
@@ -78,7 +230,8 @@
           "formato": "Debate",
           "ideia": "Como o SUS deve se preparar para emergências de saúde causadas por queimadas?"
         }
-      ]
+      ],
+      "especialidade": ""
     },
     {
       "tema": "Onde estão os médicos do Brasil",
@@ -98,7 +251,8 @@
           "formato": "Carrossel",
           "ideia": "Os números da demografia médica brasileira: capitais, interior e a distância do Norte."
         }
-      ]
+      ],
+      "especialidade": ""
     },
     {
       "tema": "AVC isquêmico: pressão e trombectomia",
@@ -116,7 +270,8 @@
           "formato": "Debate",
           "ideia": "Resfriar durante a trombectomia: promessa ou mudança de prática?"
         }
-      ]
+      ],
+      "especialidade": ""
     },
     {
       "tema": "Pediatria: infecções respiratórias e neonatologia",
@@ -135,7 +290,8 @@
           "formato": "Carrossel",
           "ideia": "Antibiótico logo após o nascimento em prematuros estáveis: o que o ensaio mostrou."
         }
-      ]
+      ],
+      "especialidade": ""
     }
   ]
 }

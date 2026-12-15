@@ -1,8 +1,9 @@
 {
   "pauta": {
     "data": "2026-12-15",
-    "atualizado": "2026-12-15T17:00:52+00:00",
+    "atualizado": "2026-12-15T17:09:57.1833533+00:00",
     "curadoria": "claude",
+    "curadoria_especialidades": "regras",
     "destaques": [
       {
         "id": "0bc85b608ef9",
@@ -40,6 +41,156 @@
         "gancho": "Durante anos se disse que a Síndrome de Edwards era incompatível com a vida: a literatura recente diz outra coisa?"
       }
     ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "fd0b552ae69d",
+          "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+          "por_que_importa": "A pressão arterial após o AVC isquêmico é alvo de decisão diária no pronto-socorro e na alta. O estudo reforça a importância do controle rigoroso na prevenção de novos eventos.",
+          "formato": "Carrossel",
+          "gancho": "Pós-AVC isquêmico: quanto mais intenso o controle da pressão, menos eventos cardiovasculares"
+        },
+        {
+          "id": "5d64b9f3b1e5",
+          "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "64da289cf162",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "94a29b4867fe",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "5ac25e8e1f0d",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "39c09e4e150e",
+          "chamada": "Trissomia 18 é mesmo incompatível com a vida? A visão atual da pediatria",
+          "por_que_importa": "O relatório da AAP de 2025, comentado pela SBP, afirma que a descrição de T13 e T18 como condições uniformemente letais não reflete a evolução clínica documentada. Isso muda a conversa do pediatra com as famílias.",
+          "formato": "Debate",
+          "gancho": "Durante anos se disse que a Síndrome de Edwards era incompatível com a vida: a literatura recente diz outra coisa?"
+        },
+        {
+          "id": "e8706e764c7e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "23abd529f9b3",
+          "chamada": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "4f569df6df89",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "40b1fdec088d",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "136a9e5f10ea",
+          "chamada": "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
+          "por_que_importa": "A aprovação amplia as opções de profilaxia da hemofilia A com menos aplicações. O clínico deve conhecer a novidade para orientar pacientes e encaminhamentos.",
+          "formato": "Carrossel",
+          "gancho": "Hemofilia A: a Anvisa aprovou um medicamento preventivo com aplicação mensal."
+        },
+        {
+          "id": "fd0b552ae69d",
+          "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+          "por_que_importa": "A pressão arterial após o AVC isquêmico é alvo de decisão diária no pronto-socorro e na alta. O estudo reforça a importância do controle rigoroso na prevenção de novos eventos.",
+          "formato": "Carrossel",
+          "gancho": "Pós-AVC isquêmico: quanto mais intenso o controle da pressão, menos eventos cardiovasculares"
+        },
+        {
+          "id": "5d64b9f3b1e5",
+          "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "64da289cf162",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "0bc85b608ef9",
+          "chamada": "São Paulo confirma a primeira morte por mpox em 2026: homem de 30 anos com histórico de viagem",
+          "por_que_importa": "Um óbito por mpox em paciente jovem lembra que a doença segue circulando e exige suspeita clínica diante de lesões compatíveis e história de viagem. Vale revisar critérios de notificação e isolamento.",
+          "formato": "Reels",
+          "gancho": "Um homem de 30 anos morreu de mpox em São Paulo, a primeira morte do estado em 2026: você reconheceria o caso na sua porta de entrada?"
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "5d64b9f3b1e5",
+          "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "64da289cf162",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "94a29b4867fe",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "e8706e764c7e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "cb41a8c4717d",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
     "temas_semana": [
       {
         "tema": "Mpox volta ao radar",
@@ -59,7 +210,8 @@
             "formato": "Carrossel",
             "ideia": "Mpox: vacina chegando ao SUS, quem é o público e o que se sabe sobre complicações graves."
           }
-        ]
+        ],
+        "especialidade": ""
       },
       {
         "tema": "Queimadas e intoxicação por fumaça em Santarém",
@@ -79,7 +231,8 @@
             "formato": "Debate",
             "ideia": "Como o SUS deve se preparar para emergências de saúde causadas por queimadas?"
           }
-        ]
+        ],
+        "especialidade": ""
       },
       {
         "tema": "Onde estão os médicos do Brasil",
@@ -99,7 +252,8 @@
             "formato": "Carrossel",
             "ideia": "Os números da demografia médica brasileira: capitais, interior e a distância do Norte."
           }
-        ]
+        ],
+        "especialidade": ""
       },
       {
         "tema": "AVC isquêmico: pressão e trombectomia",
@@ -117,7 +271,8 @@
             "formato": "Debate",
             "ideia": "Resfriar durante a trombectomia: promessa ou mudança de prática?"
           }
-        ]
+        ],
+        "especialidade": ""
       },
       {
         "tema": "Pediatria: infecções respiratórias e neonatologia",
@@ -136,73 +291,12 @@
             "formato": "Carrossel",
             "ideia": "Antibiótico logo após o nascimento em prematuros estáveis: o que o ensaio mostrou."
           }
-        ]
+        ],
+        "especialidade": ""
       }
     ]
   },
   "noticias": [
-    {
-      "id": "0bc85b608ef9",
-      "titulo": "São Paulo tem primeira morte por Mpox em 2026",
-      "resumo": "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segundo informa a Secretaria de Estado da Saúde de São Paulo. O paciente foi internado no Instituto de Infectologia Emílio Ribas no dia 24 de novembro e morreu no dia 11 de dezembro. Após a análise laboratorial, constatou-se que se tratava do vír...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde",
-        "Agência Brasil"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-15T11:40:00.0000000+00:00",
-      "tags": [
-        "clinica",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 96.2,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "fd0b552ae69d",
-      "titulo": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2NQVzktVVRWMDNiOTZSRlpwQ0R3MGZpdTJPbm53Z1hTdGdGN2pIaGFLempqWTQ5bVZHUTA0T2VIaE44ZEJCN2RkTG1ycVVwSHRuR2dpTFZMZGg1TWpIaFJ0N0M4TDdnMUJuWkJ4d25OWFpydFZPMGQtWC1tWE0xTFk1dFAwcEEtanA3bXBLQ0dFR0RNSnREa2tzS0dLY08zRF9iXzRYZTMwTFN3dnFGM1ptWm9PVTZidXc?oc=5",
-      "fonte": "Afya",
-      "fontes": [
-        "Afya"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-15T15:04:31.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 98.9,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "49d4c4bd2647",
-      "titulo": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWTVKb0FybHRrNTF5UWxGeFZjcHRXWjNQTGFObGhmT0hEb29XeWZvalFJdjdqZXY2anlWQ3dlUGhEOFZnTEk1U0c1YV80NHRCTjRmRk1idUxsS0xKU3l5c0tsdHhsZktlaGM5TXR2UllvUFRSSlJxZGw2MzFWaFVSTVdLbE12LVBwNHJXNmZFSlpiLUlmVnpSQ21sVkFyTW9yX0ZYakNobTZzb2hJTV9Sb2dKT1JKXzlNbWlPN0dzaGg5VU1jMnB6Nm9tbURuMFR5dDZHOdIB4wFBVV95cUxPeFFlajFGMVFhRkxqa2dZaW8wOTQ2ekRuLUk0a3ZIMkpyanhDZHlaamo2OGJzaEdPVTFBNFB5VmZjYUN3LVJFbEpBUUZvekZPWkFQMHZZdWNsS05PM0h3VF9CbHpKQUpNOGxmWkJraDhQMHZUYW5QTnEtVndpZDZrVnUwTW1NaUY0LU1WR0JIVWFWdnRTd3hnMGJpYXFuMTgzYklMVTgwRFdZZnN6UEkzWWdFaHZ2MEZpUHcwTEZCS1YyY0xjUmVMd3UwSXNYSkZmdXpvbkxQTDk4R1FHWXlqc1lNUQ?oc=5",
-      "fonte": "G1",
-      "fontes": [
-        "G1"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-15T15:41:48.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 87.4,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
     {
       "id": "136a9e5f10ea",
       "titulo": "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
@@ -229,6 +323,93 @@
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
+      "id": "fd0b552ae69d",
+      "titulo": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2NQVzktVVRWMDNiOTZSRlpwQ0R3MGZpdTJPbm53Z1hTdGdGN2pIaGFLempqWTQ5bVZHUTA0T2VIaE44ZEJCN2RkTG1ycVVwSHRuR2dpTFZMZGg1TWpIaFJ0N0M4TDdnMUJuWkJ4d25OWFpydFZPMGQtWC1tWE0xTFk1dFAwcEEtanA3bXBLQ0dFR0RNSnREa2tzS0dLY08zRF9iXzRYZTMwTFN3dnFGM1ptWm9PVTZidXc?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T15:04:31.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 98.9,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "5d64b9f3b1e5",
+      "titulo": "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio do sofrimento",
+      "resumo": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para respirar e de uma sonda para se alimentar. Quando chegou ao Hospital Casa de Retiro São Francisco, em Salvador, em setembro, seu maior sonho era conseguir ficar 12 horas longe da ventilação mecânica. Leia mais (12/15/2026 - 04h00)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/pacientes-chegam-tarde-aos-cuidados-paliativos-e-perdem-chance-de-alivio-do-sofrimento.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T07:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 98.4,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "64da289cf162",
+      "titulo": "Cacique Raoni morre por choque séptico e insuficiência renal",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0REZ0JjRFBXNmYxZF9WRFpGZzdlekNuSkp2ZzU3VzNFbGlBTmRxTlVsUkxfa2Fqbi1mSTdDZWo3ZjN1OE5TMGJ2R3VIb0JkOUZZQ2hSaDJpenZBdjU2U0p5WVNieDRpOFRpYV8yU3JPdzF1RXlrWU9PYVhYSlpQWGViQV9QWDAyQkpWSngwdTlaRG8xNnQ2ZEFmUDRQeXZH?oc=5",
+      "fonte": "Jornal Brasil em Folhas",
+      "fontes": [
+        "Jornal Brasil em Folhas",
+        "FOLHAMAX"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-14T22:29:04.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 96.4,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
+      "id": "0bc85b608ef9",
+      "titulo": "São Paulo tem primeira morte por Mpox em 2026",
+      "resumo": "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segundo informa a Secretaria de Estado da Saúde de São Paulo. O paciente foi internado no Instituto de Infectologia Emílio Ribas no dia 24 de novembro e morreu no dia 11 de dezembro. Após a análise laboratorial, constatou-se que se tratava do vír...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T11:40:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 96.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
       "id": "39c09e4e150e",
       "titulo": "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?",
       "resumo": "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições uniformemente letais, mas afirma que essa caracterização não reflete adequadamente a evolução clínica documentada atualmente e recomenda avaliação individualizada de intervenções médicas e cirúrgicas em vez de retirada […] O post A Trissom...",
@@ -246,153 +427,174 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 96.2,
+      "pontos": 95.7,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "c9f320d817e1",
-      "titulo": "Prefeitura de Magé (RJ) confirma morte por mpox e total de óbitos sobe para três no estado",
-      "resumo": "A Prefeitura de Magé, na Baixada Fluminense, confirmou neste domingo (13) a morte de um morador diagnosticado com mpox, no sábado (12). Leia mais (12/13/2026 - 21h59)",
-      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/prefeitura-de-mage-rj-confirma-morte-por-mpox-e-total-de-obitos-sobe-para-tres-no-estado.shtml",
+      "id": "94a29b4867fe",
+      "titulo": "AMIB publica diretrizes para avaliar o choque circulatório",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVS11ZnViamRJSHM3X0hlY3N2SkUtZUoyM1FHRVozZ2IyX282b0NhUlJweXVDRGVyWDNsQW9rUlFmdGpWUWxfWEZzY1lFSHExSVR2azV6ZWVpYkVaYnk3NzhZdUtOcmk2WERJZGVwS3JNaFJHOXpxby1XNWQ1Z1V4NmIwVFd2eVpwNnRlcGhfTUpON0dZZVZzQVhOWHpCOEVzeC1jMzZR?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-14T16:36:23.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 94.1,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
+      "id": "e8706e764c7e",
+      "titulo": "O que se sabe sobre o bebê que engasgou com milho de pipoca no Acre e está na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSUdBdDREdDVDNVVFMUZER1dqRjkxRldUaEp5ZFVKcmpxZHBadFNzaFRHNndfYVlWcFl0VnhZX3NYVzM1b1VaUXU2ZkFjTGlmaWYwT0xfRjhGY1Zyc01FR0xCQm9aZVhsblE1Y1pBUG9vbkRkREI5bkFab2xzZTZ0TG9fRVQtRmNDWWgzQ0Z5WktTQnVLUFR5dFdoV1Q2aDhSVk1KSHVYQXpGcGw1SHlwWGpuMGd5Unhtb05SVE9fZWx4OVF4a3BzMGVabWpmVEJOWTVJQ1VrbHNYdkVCUnREN2VEeUhBazJmQ21MX2RPNjRhRlVzNWcyZ2tiYTlIRWdycTg1TC1wZw?oc=5",
+      "fonte": "Terra",
+      "fontes": [
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T15:47:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.4,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
+      "id": "23abd529f9b3",
+      "titulo": "Farmácia Popular terá remédio manipulado em versões pediátricas",
+      "resumo": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/farmacia-popular-tera-remedio-manipulado-em-versoes-pediatricas.shtml",
       "fonte": "Folha · Equilíbrio e Saúde",
       "fontes": [
         "Folha · Equilíbrio e Saúde"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-14T00:59:00.0000000+00:00",
+      "data": "2026-12-15T14:34:00.0000000+00:00",
       "tags": [
+        "pediatria",
         "clinica",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 63.8,
+      "pontos": 90.3,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "6a23f7fbce62",
-      "titulo": "Cineasta Caio Vieira morreu de complicação neurológica após mpox, diz família",
-      "resumo": "Uma reação rara do sistema imunológico, desencadeada por uma infecção por mpox , causou a morte do diretor e cineasta mineiro Caio Vieira, aos 30 anos, na sexta-feira (11). A informação está em nota divulgada pela família nesta segunda-feira (14). Leia mais (12/15/2026 - 01h39)",
-      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/cineasta-caio-vieira-morreu-de-complicacao-neurologica-apos-mpox-diz-familia.shtml",
-      "fonte": "Folha · Equilíbrio e Saúde",
+      "id": "5ac25e8e1f0d",
+      "titulo": "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZm1SU0R2TEFEV3g1aGNNX3V2Q3dIcER2RnE0NFVpT0JrNUwwT2NyUWYxOWJXSmpaNl85eHhUSFNYMGVSOHJkbk91aE9HR1NQeGNPVG9GWnJ2aFFoSkpKTDBzbjNhRkFLUmRGUFA4WUp3THp6UXZmanphaUJTVURVZ0ttQ3pCSEZQVlp5UC1jR0gwQlpBUl85SUVJZTNMZXZ0NC1vR0U0NW5lYXJOUlJ4WGQtNVFYZjNMMzQ5a0hHd2xkcXBSaktn?oc=5",
+      "fonte": "UOL",
       "fontes": [
-        "Folha · Equilíbrio e Saúde"
+        "UOL"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-15T04:39:00.0000000+00:00",
+      "data": "2026-12-15T12:30:00.0000000+00:00",
       "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "cb41a8c4717d",
+      "titulo": "Quais as principais barreiras aos cuidados paliativos na UTI?",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFBhbkRoT0IzZjBnLTg3MmRCMGVqclRuMGlwZ0dfeVY1LWQ4MzVJVGYtc2hMMlRIdW9RNXVFWUhENGgwTTc4M1ZLSFByWVpodm8wSDFyaTU0YnF3SDFFTWQxZnVlMVhDalY3YXY4dVRhVHFaTWFqNldscFRQaDR3TnZydFBTRzd0TzdMa2ZLekM3dVhXYzBPaTF2ZlhST0hXVXRoUE91emJ3Qzg?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T12:04:47.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.2,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
+      "id": "4f569df6df89",
+      "titulo": "Bebê engasgado com milho se recupera na UTI após procedimento que retirou grão de pulmão em SC",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGtlQV9lNWJYaWR0LVE1ZFdVLTNXaXFnbGVTUnVVVHlOWTN5Y2w2M2I4czR3dEk5aWxPa1U4eEJ1QWpxYlJrMDEyc3EtNHZCSFU4MVM5cmdQenlaRFQ1MFV4emoyZ211Q3Nad0djZ2I1WEVzU2tNWmswNnA4eWFxQ0Jlc0hPSUpmSUdpdFlHWWsxWTI1d1hwanB0T3dGMlhDdXN2eFRPQU9aS2J5aFY2UzI2azdvUdIBxAFBVV95cUxQZExGeEJGQ09ZaEdtUkpxQzBkbU01cDNTQmdJT19hVDZQU2NqNUVGejVSS2JZcnY2TklkTHBnQURxR0hoZ2FEVUl0UnZrOWFGeGJVNEdFUXdkN0F2RVcwNkZ2emRfZE1lNlRHZ1RieVFjOVNGMVZNVTR6VW52S29pRUoyUUdwRjBfeUI5dkFoX2ZQUmdqMXRqSVg2Tk42ay0wQ1hfVzVwM1pBLXhRZHVMZFV0Mjl5ejZsb24yV2Fyb0p3TE1h?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T12:33:14.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 89.2,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
+      "id": "40b1fdec088d",
+      "titulo": "Dose certa: SUS terá medicamentos líquidos manipulados para crianças",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeUxTbml6bGptTVhzOEMyMXBpTEVKTWhDaGo1RFRpRlY2Uk51MUNxbXRwZ1BISlc3Rkh6RzRRUzE1YVdlT1dlSGNCSVBmbkpwVWFmTVN6SzkwQ1FBVVJRaEhMVGo1Q1k3X0t5elNFZzE0aFNDZGZsQVlBZGtjMlEtS25CNEZmRFZFeWd4aDlET3hMdGZRZDJ2TTROLWpRbkFxRXc?oc=5",
+      "fonte": "Metrópoles",
+      "fontes": [
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T16:54:00.0000000+00:00",
+      "tags": [
+        "geral",
+        "pediatria",
+        "clinica"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 89.0,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
+      "id": "49d4c4bd2647",
+      "titulo": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWTVKb0FybHRrNTF5UWxGeFZjcHRXWjNQTGFObGhmT0hEb29XeWZvalFJdjdqZXY2anlWQ3dlUGhEOFZnTEk1U0c1YV80NHRCTjRmRk1idUxsS0xKU3l5c0tsdHhsZktlaGM5TXR2UllvUFRSSlJxZGw2MzFWaFVSTVdLbE12LVBwNHJXNmZFSlpiLUlmVnpSQ21sVkFyTW9yX0ZYakNobTZzb2hJTV9Sb2dKT1JKXzlNbWlPN0dzaGg5VU1jMnB6Nm9tbURuMFR5dDZHOdIB4wFBVV95cUxPeFFlajFGMVFhRkxqa2dZaW8wOTQ2ekRuLUk0a3ZIMkpyanhDZHlaamo2OGJzaEdPVTFBNFB5VmZjYUN3LVJFbEpBUUZvekZPWkFQMHZZdWNsS05PM0h3VF9CbHpKQUpNOGxmWkJraDhQMHZUYW5QTnEtVndpZDZrVnUwTW1NaUY0LU1WR0JIVWFWdnRTd3hnMGJpYXFuMTgzYklMVTgwRFdZZnN6UEkzWWdFaHZ2MEZpUHcwTEZCS1YyY0xjUmVMd3UwSXNYSkZmdXpvbkxQTDk4R1FHWXlqc1lNUQ?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T15:41:48.0000000+00:00",
+      "tags": [
+        "emergencia",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 74.3,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "7cbe11c17f54",
-      "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
-      "resumo": "O Ministério da Saúde recebeu, nesta quinta-feira (10), 25 mil doses da vacina contra a mpox para o Sistema Único de Saúde (SUS). Cada frasco permitirá até cinco aplicações, o que representa potencial para vacinar mais de 60 mil pessoas, considerando esquema vacinal de duas doses, com intervalo de 28 dias. A Organização Mundial da Saúde (OMS) recomenda a vacinação de grupos de risco, com prioridade para pacientes...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-10T22:44:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 69.0,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "7c8944185151",
-      "titulo": "Santarém tem segunda morte por intoxicação causada por queimadas",
-      "resumo": "Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste sábado (12). Não há informações sobre a identidade da vítima. Uma pessoa está internada. Ainda segundo o boletim, 72 pessoas foram atendidas pelo sistema de saúde local no dia de hoje. O maior número de pacientes tinha entre 20 e 59 anos. Dez...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde",
-        "Agência Brasil"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-12T21:01:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 77.2,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "31f4819897ea",
-      "titulo": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
-      "resumo": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas. Os profissionais têm experiência no atendimento a comunidades tradicionais e populações de áreas...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde",
-        "Agência Brasil"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-13T20:25:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 90.6,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "ebcd9c43f5ab",
-      "titulo": "Queimadas no Pará provocam mais uma morte por intoxicação",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMll6aHRsN2FUbDBBNFl4Tm55aDI4Y0VFRDhFelFud3ZmeElsWERycXFENHlBMElia0VPYUJZMVhCMW5QX09PeWxjOWNVOHhsYVVhUGNYWEJmWFNQX2tRR2tYRkM3Z3JzZ1BPbXZxTVo1V0wxNFRtMkprTUxrYWtZUTJSTFZkcHJKdFViM1NmVGdLZ19RZVluc1FCZ0lLdm9NTGFKQXBUeDRwdkc3ZEtiWENydXVNTVJrZTVqd0czTHN5VHhqNlo0d1NfY2pQZUNlNUdDbmc5UQ?oc=5",
-      "fonte": "Agência Brasil",
-      "fontes": [
-        "Agência Brasil"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-13T14:52:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 67.2,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "956d2af43443",
-      "titulo": "53% dos médicos são especialistas e desigualdades marcam a distribuição no Brasil",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1U5QVJ1OHFNX1FWeEs5ci1HdEZTRXNyQ1B4NHN4RzhrU3FCRWhDQUJmdUZTWGVyZ1k4blFaeFF1VXFxNjlWMHJJeC1yMFpvUS1uNjFSZzM0aUhReWY1YmNORldlUmNxN3NnbEhHY1AtWjh3ZkFkazhBNzBUVGNWOTdkbW1EZHVLanBaZUdxU2JvX2NTczBrMUc4VG5Ock5TUW5yV1lUOTJpbVhZdWRoU0JjTFd5NTg?oc=5",
-      "fonte": "Conselho Federal de Medicina",
-      "fontes": [
-        "Conselho Federal de Medicina"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-15T13:11:00.0000000+00:00",
-      "tags": [
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 82.8,
+      "pontos": 87.4,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
@@ -416,41 +618,66 @@
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "192a91c947f8",
-      "titulo": "Mais da metade dos médicos brasileiros é especialista, mas profissionais se concentram nas capitais, aponta CFM",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPalROdGNRM2VueFpJMFRCMVNvTlJRTmdaNWUtak5TWW91YzBsY1YxMVc2cERxMjdSVkJ0UUJjeXhOWkxLb3J3OThwMWlaMjF5TXlIUGhrVTV3TEUzV3BkZEc2Q1JiZ1RacG82N0pLTXplSUlhelRFUl9CcHhNOWNrX3pzS19NRTdkalFqeVNYd1hqdU9YM1pOMFNZOHRHNHV3UXBtbV8xYVZwNGJvcGhGYVdzX29DWHRuelZMc01qU0JUZ0pCalc3ekhXUGpEVHVYb2tRVldSZEt4YU5uWlZoZmVVOHM1OExDcEVzN3Zya1U1RXfSAYICQVVfeXFMTmI1VV9tcVJoSlRZTi14TnVEbGR3SU5IU3E3aHRDMU9xZzRvMC1VQ0RYcjZzYWxiQU5CNFlIbV9DZS0yX19lZG9UeDFDMlk3VWpjV2VDaUlJTWZjSUJnYmpfZ0hZUVJUYlJHcWJaSVpqdm5BM29wTkFMZ05WZTNRQk1QdEpfQkhjYnJXSmxIb1FNR1dpb1gzcnU2d1pWWXFwc2xSS3lDaVB3YVlhSkxCbnlZQ012Z1RwbFpZYVBsTHVXQ3I1T3VVbUVISExfUXZNSkJ3V09XdEF3RzZnZ0pXaEtlSGdzMk5sbzFkSVl2UWd1dXVSTElaYnEyUjN5cV9UMmRB?oc=5",
-      "fonte": "G1",
+      "id": "a1aa9b1c51e8",
+      "titulo": "Do Brief Antibiotics at Birth Affect Outcomes in Preemies?",
+      "resumo": "A placebo-controlled trial finds that antibiotics started soon after birth do not significantly change rates of necrotizing enterocolitis, late-onset sepsis, or death in stable very preterm infants. Medscape Medical News",
+      "link": "https://www.medscape.com/viewarticle/do-brief-antibiotic-courses-birth-affect-outcomes-infants-2026a1001cos?src=rss",
+      "fonte": "Medscape",
       "fontes": [
-        "G1"
+        "Medscape"
       ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-15T12:00:02.0000000+00:00",
+      "nivel": 1,
+      "pais": "INT",
+      "data": "2026-12-15T14:00:53.0000000+00:00",
       "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
         "geral"
       ],
-      "formato": "Debate",
-      "pontos": 75.2,
+      "formato": "Carrossel",
+      "pontos": 85.3,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "a9d21e3026c0",
-      "titulo": "Norte concentra apenas 4% dos médicos especialistas do país, aponta CFM",
+      "id": "7a3d69698642",
+      "titulo": "Broncoaspiração eleva o risco de pneumonia em crianças",
       "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnlHWW1mV0ZRS25lLU5KbXp1RjRaY2dzbUhtbWxUZS1MVUwtVFNYMTRTWC0wQVNfUmNKT3JwMWlScGpzZmhqcHdXZV91bndXQ3hHNXRPNDhYbWhhSG94LUlIalZ6X2J5dVBMWmk0WWVaMFpqOF8yelItZ3R1dlRITVhIOF9JY09NQmJvbkNfSmxESDFKU0NUY1B2QnZiSEQ1UU9SQlRsSkQ?oc=5",
-      "fonte": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQW5iWWFUbWMxYW1WMU5iaHZRbnBPNGViTkgxYlE4MlFIa3NYXzU2alp5NVF3NGJ0R0tSdTRIRnkzU29hbHBqdjZwZG9MR3Y4V0c3YlJXZ2RITGhIM3VDUGlDNW1WWThxUGQ4ZXNtX09ZVG9kQ1V6OG53cHpxQ3dPYU1IcHdfTE8wMi1JX0NoT09sVzdUVFE?oc=5",
+      "fonte": "Afya",
       "fontes": [
-        "CNN Brasil"
+        "Afya"
       ],
-      "nivel": 2,
+      "nivel": 1,
       "pais": "BR",
-      "data": "2026-12-15T12:19:13.0000000+00:00",
+      "data": "2026-12-14T18:17:20.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 83.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "956d2af43443",
+      "titulo": "53% dos médicos são especialistas e desigualdades marcam a distribuição no Brasil",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1U5QVJ1OHFNX1FWeEs5ci1HdEZTRXNyQ1B4NHN4RzhrU3FCRWhDQUJmdUZTWGVyZ1k4blFaeFF1VXFxNjlWMHJJeC1yMFpvUS1uNjFSZzM0aUhReWY1YmNORldlUmNxN3NnbEhHY1AtWjh3ZkFkazhBNzBUVGNWOTdkbW1EZHVLanBaZUdxU2JvX2NTczBrMUc4VG5Ock5TUW5yV1lUOTJpbVhZdWRoU0JjTFd5NTg?oc=5",
+      "fonte": "Conselho Federal de Medicina",
+      "fontes": [
+        "Conselho Federal de Medicina"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T13:11:00.0000000+00:00",
       "tags": [
         "geral"
       ],
-      "formato": "Debate",
-      "pontos": 75.8,
+      "formato": "Notícia rápida",
+      "pontos": 82.8,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
@@ -470,7 +697,126 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 81.1,
+      "pontos": 80.6,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "31f4819897ea",
+      "titulo": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
+      "resumo": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas. Os profissionais têm experiência no atendimento a comunidades tradicionais e populações de áreas...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-13T20:25:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 79.0,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "a9d21e3026c0",
+      "titulo": "Norte concentra apenas 4% dos médicos especialistas do país, aponta CFM",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnlHWW1mV0ZRS25lLU5KbXp1RjRaY2dzbUhtbWxUZS1MVUwtVFNYMTRTWC0wQVNfUmNKT3JwMWlScGpzZmhqcHdXZV91bndXQ3hHNXRPNDhYbWhhSG94LUlIalZ6X2J5dVBMWmk0WWVaMFpqOF8yelItZ3R1dlRITVhIOF9JY09NQmJvbkNfSmxESDFKU0NUY1B2QnZiSEQ1UU9SQlRsSkQ?oc=5",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T12:19:13.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 75.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "192a91c947f8",
+      "titulo": "Mais da metade dos médicos brasileiros é especialista, mas profissionais se concentram nas capitais, aponta CFM",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPalROdGNRM2VueFpJMFRCMVNvTlJRTmdaNWUtak5TWW91YzBsY1YxMVc2cERxMjdSVkJ0UUJjeXhOWkxLb3J3OThwMWlaMjF5TXlIUGhrVTV3TEUzV3BkZEc2Q1JiZ1RacG82N0pLTXplSUlhelRFUl9CcHhNOWNrX3pzS19NRTdkalFqeVNYd1hqdU9YM1pOMFNZOHRHNHV3UXBtbV8xYVZwNGJvcGhGYVdzX29DWHRuelZMc01qU0JUZ0pCalc3ekhXUGpEVHVYb2tRVldSZEt4YU5uWlZoZmVVOHM1OExDcEVzN3Zya1U1RXfSAYICQVVfeXFMTmI1VV9tcVJoSlRZTi14TnVEbGR3SU5IU3E3aHRDMU9xZzRvMC1VQ0RYcjZzYWxiQU5CNFlIbV9DZS0yX19lZG9UeDFDMlk3VWpjV2VDaUlJTWZjSUJnYmpfZ0hZUVJUYlJHcWJaSVpqdm5BM29wTkFMZ05WZTNRQk1QdEpfQkhjYnJXSmxIb1FNR1dpb1gzcnU2d1pWWXFwc2xSS3lDaVB3YVlhSkxCbnlZQ012Z1RwbFpZYVBsTHVXQ3I1T3VVbUVISExfUXZNSkJ3V09XdEF3RzZnZ0pXaEtlSGdzMk5sbzFkSVl2UWd1dXVSTElaYnEyUjN5cV9UMmRB?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T12:00:02.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 75.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "6a23f7fbce62",
+      "titulo": "Cineasta Caio Vieira morreu de complicação neurológica após mpox, diz família",
+      "resumo": "Uma reação rara do sistema imunológico, desencadeada por uma infecção por mpox , causou a morte do diretor e cineasta mineiro Caio Vieira, aos 30 anos, na sexta-feira (11). A informação está em nota divulgada pela família nesta segunda-feira (14). Leia mais (12/15/2026 - 01h39)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/cineasta-caio-vieira-morreu-de-complicacao-neurologica-apos-mpox-diz-familia.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T04:39:00.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 73.8,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "ebcd9c43f5ab",
+      "titulo": "Queimadas no Pará provocam mais uma morte por intoxicação",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMll6aHRsN2FUbDBBNFl4Tm55aDI4Y0VFRDhFelFud3ZmeElsWERycXFENHlBMElia0VPYUJZMVhCMW5QX09PeWxjOWNVOHhsYVVhUGNYWEJmWFNQX2tRR2tYRkM3Z3JzZ1BPbXZxTVo1V0wxNFRtMkprTUxrYWtZUTJSTFZkcHJKdFViM1NmVGdLZ19RZVluc1FCZ0lLdm9NTGFKQXBUeDRwdkc3ZEtiWENydXVNTVJrZTVqd0czTHN5VHhqNlo0d1NfY2pQZUNlNUdDbmc5UQ?oc=5",
+      "fonte": "Agência Brasil",
+      "fontes": [
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-13T14:52:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 67.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "7c8944185151",
+      "titulo": "Santarém tem segunda morte por intoxicação causada por queimadas",
+      "resumo": "Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste sábado (12). Não há informações sobre a identidade da vítima. Uma pessoa está internada. Ainda segundo o boletim, 72 pessoas foram atendidas pelo sistema de saúde local no dia de hoje. O maior número de pacientes tinha entre 20 e 59 anos. Dez...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-12T21:01:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 66.2,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
@@ -495,46 +841,44 @@
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "7a3d69698642",
-      "titulo": "Broncoaspiração eleva o risco de pneumonia em crianças",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQW5iWWFUbWMxYW1WMU5iaHZRbnBPNGViTkgxYlE4MlFIa3NYXzU2alp5NVF3NGJ0R0tSdTRIRnkzU29hbHBqdjZwZG9MR3Y4V0c3YlJXZ2RITGhIM3VDUGlDNW1WWThxUGQ4ZXNtX09ZVG9kQ1V6OG53cHpxQ3dPYU1IcHdfTE8wMi1JX0NoT09sVzdUVFE?oc=5",
-      "fonte": "Afya",
+      "id": "c9f320d817e1",
+      "titulo": "Prefeitura de Magé (RJ) confirma morte por mpox e total de óbitos sobe para três no estado",
+      "resumo": "A Prefeitura de Magé, na Baixada Fluminense, confirmou neste domingo (13) a morte de um morador diagnosticado com mpox, no sábado (12). Leia mais (12/13/2026 - 21h59)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/prefeitura-de-mage-rj-confirma-morte-por-mpox-e-total-de-obitos-sobe-para-tres-no-estado.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
       "fontes": [
-        "Afya"
+        "Folha · Equilíbrio e Saúde"
       ],
-      "nivel": 1,
+      "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-14T18:17:20.0000000+00:00",
+      "data": "2026-12-14T00:59:00.0000000+00:00",
       "tags": [
-        "pediatria",
         "clinica",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 83.8,
+      "pontos": 63.8,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "a1aa9b1c51e8",
-      "titulo": "Do Brief Antibiotics at Birth Affect Outcomes in Preemies?",
-      "resumo": "A placebo-controlled trial finds that antibiotics started soon after birth do not significantly change rates of necrotizing enterocolitis, late-onset sepsis, or death in stable very preterm infants. Medscape Medical News",
-      "link": "https://www.medscape.com/viewarticle/do-brief-antibiotic-courses-birth-affect-outcomes-infants-2026a1001cos?src=rss",
-      "fonte": "Medscape",
+      "id": "7cbe11c17f54",
+      "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+      "resumo": "O Ministério da Saúde recebeu, nesta quinta-feira (10), 25 mil doses da vacina contra a mpox para o Sistema Único de Saúde (SUS). Cada frasco permitirá até cinco aplicações, o que representa potencial para vacinar mais de 60 mil pessoas, considerando esquema vacinal de duas doses, com intervalo de 28 dias. A Organização Mundial da Saúde (OMS) recomenda a vacinação de grupos de risco, com prioridade para pacientes...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+      "fonte": "Agência Brasil · Saúde",
       "fontes": [
-        "Medscape"
+        "Agência Brasil · Saúde"
       ],
       "nivel": 1,
-      "pais": "INT",
-      "data": "2026-12-15T14:00:53.0000000+00:00",
+      "pais": "BR",
+      "data": "2026-12-10T22:44:00.0000000+00:00",
       "tags": [
         "emergencia",
-        "pediatria",
         "clinica",
         "geral"
       ],
-      "formato": "Carrossel",
-      "pontos": 77.3,
+      "formato": "Notícia rápida",
+      "pontos": 63.0,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     }
   ]
