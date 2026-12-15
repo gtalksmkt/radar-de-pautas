@@ -313,12 +313,30 @@ $curadoria = 'regras'
 $destaques = @()
 $temas = @()
 
+# Se a curadoria com IA do dia já foi feita (pela API ou pela tarefa agendada do Claude), mantém
+$arqHoje = Join-Path $pastaDados 'hoje.json'
+if (Test-Path $arqHoje) {
+  try {
+    $prev = [IO.File]::ReadAllText($arqHoje, $utf8) | ConvertFrom-Json
+    $pd = $prev.data; if ($pd -is [DateTime]) { $pd = $pd.ToString('yyyy-MM-dd') }
+    if ([string]$pd -eq $hojeBR -and $prev.curadoria -eq 'claude') {
+      foreach ($d in @($prev.destaques)) {
+        if ($porId.ContainsKey($d.id)) { $destaques += [ordered]@{ id = $d.id; chamada = $d.chamada; por_que_importa = $d.por_que_importa; formato = $d.formato; gancho = $d.gancho } }
+      }
+      foreach ($t in @($prev.temas_semana)) {
+        $temas += [ordered]@{ tema = $t.tema; resumo = $t.resumo; ids = @($t.ids | Where-Object { $porId.ContainsKey($_) }); ideias = @($t.ideias | ForEach-Object { [ordered]@{ formato = $_.formato; ideia = $_.ideia } }) }
+      }
+      if ($destaques.Count -ge 3) { $curadoria = 'claude'; Write-Log 'Mantendo a curadoria com IA já feita hoje.' } else { $destaques = @(); $temas = @() }
+    }
+  } catch { Write-Log "Não deu para ler o hoje.json anterior: $($_.Exception.Message)" }
+}
+
 function Get-Candidato($n) {
   $r = $n.resumo; if ($r.Length -gt 300) { $r = $r.Substring(0, 300) }
   return [ordered]@{ id = $n.id; titulo = $n.titulo; fonte = $n.fonte; outras_fontes = (@($n.fontes).Count - 1); pais = $n.pais; data = $n.data; tags = @($n.tags); resumo = $r }
 }
 
-if ($env:ANTHROPIC_API_KEY) {
+if ($curadoria -ne 'claude' -and $env:ANTHROPIC_API_KEY) {
   try {
     Write-Log 'Pedindo a curadoria ao Claude...'
     $cand48 = @($ult48 | Select-Object -First 70 | ForEach-Object { Get-Candidato $_ })

@@ -2,7 +2,7 @@ name: Coletar pautas do dia
 
 on:
   schedule:
-    - cron: '0 9 * * *'    # todo dia às 06:00 (horário de Brasília)
+    - cron: '30 8 * * *'   # todo dia às 05:30 (horário de Brasília); a curadoria com IA roda às 07:00
     - cron: '0 15 * * 1-5' # atualização extra às 12:00, de segunda a sexta
   workflow_dispatch: {}     # botão "Run workflow" para rodar na hora
 

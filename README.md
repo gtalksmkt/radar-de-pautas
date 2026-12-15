@@ -16,7 +16,7 @@ os **temas da semana** com ideias de roteiro e um espaço para **salvar** o que 
 
 ## Como a coleta funciona
 
-`coletor/coletar.ps1` roda **todo dia às 6h** (e às 12h em dias úteis) pelo GitHub Actions:
+`coletor/coletar.ps1` roda **todo dia às 5h30** (e às 12h em dias úteis) pelo GitHub Actions:
 
 1. Lê as fontes de `coletor/fontes.json`: Agência Brasil, Ministério da Saúde, SBP, CFM, Medicina S/A, Folha,
    Medscape, JAMA, OMS e buscas no Google Notícias por especialidade (só aceita veículos da lista de confiáveis).
