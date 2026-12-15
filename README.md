@@ -1,8 +1,8 @@
 # Radar de Pautas · Grupo Talks
 
-Portal da equipe de conteúdo: todo dia, as **5 notícias de medicina mais relevantes** (prioridade para o Brasil),
+Portal dos professores do Grupo Talks para criar conteúdo, de acesso livre (sem login e sem compra): todo dia, as **5 notícias de medicina mais relevantes** (prioridade para o Brasil),
 os **temas da semana** com ideias de roteiro e um espaço para **salvar** o que vai virar vídeo, carrossel ou debate.
-Visual igual ao Portal do Aluno (mesmas cores, fonte e componentes de vidro). Funciona no celular e pode ser instalado como app.
+É independente do Portal do Aluno: só usa o mesmo visual (cores, fonte e componentes de vidro). Funciona no celular e pode ser instalado como app.
 
 ## O que tem
 
@@ -46,4 +46,4 @@ Abra http://localhost:8870.
 2. *Settings → Pages*: branch `main`, pasta `/ (root)`.
 3. *Actions → Coletar pautas do dia → Run workflow* para a primeira coleta.
 
-O endereço fica `https://gtalksmkt.github.io/radar-de-pautas/`. Esse é o link para mandar à equipe e para instalar no celular.
+O endereço fica `https://gtalksmkt.github.io/radar-de-pautas/`. Esse é o link para mandar aos professores e para instalar no celular.

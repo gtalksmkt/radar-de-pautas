@@ -1,7 +1,7 @@
 {
   "name": "Radar de Pautas · Grupo Talks",
   "short_name": "Radar Talks",
-  "description": "As 5 notícias de medicina do dia e os temas da semana para a equipe de conteúdo.",
+  "description": "As 5 notícias de medicina do dia e os temas da semana para os professores criarem conteúdo.",
   "lang": "pt-BR",
   "start_url": "./#hoje",
   "scope": "./",
