@@ -95,7 +95,8 @@ function Read-Feed([string]$url) {
 
 # ---------- Classificação ----------
 $palavras = @{
-  emergencia = @('emergencia', 'pronto-socorro', 'pronto socorro', 'samu', ' upa', 'urgencia', 'trauma', 'parada cardi', 'reanimacao', ' rcp', ' avc', 'derrame', 'infarto', 'sepse', 'septic', 'intoxica', 'envenena', 'choque', 'afogamento', 'queimad', 'acidente', 'pre-hospitalar', ' uti', 'terapia intensiva', 'intubac', 'overdose', 'picada', 'anafila', 'emergency', 'cardiac arrest', 'stroke', 'sepsis', 'resuscitation', 'intensive care', 'icu ', 'injur', 'poison', 'heat', 'calor extremo', 'insolacao', 'desidrata', 'resgate', 'ventilacao mecanica', 'politrauma', 'tce', 'convuls', 'hemorrag')
+  emergencia = @('emergencia', 'pronto-socorro', 'pronto socorro', 'samu', ' upa', 'urgencia', 'trauma', 'parada cardi', 'reanimacao', ' rcp', ' avc', 'derrame', 'infarto', 'sepse', 'septic', 'intoxica', 'envenena', 'choque', 'afogamento', 'queimad', 'acidente', 'pre-hospitalar', 'overdose', 'picada', 'anafila', 'emergency', 'cardiac arrest', 'stroke', 'sepsis', 'resuscitation', 'injur', 'poison', 'heat', 'calor extremo', 'insolacao', 'desidrata', 'resgate', 'politrauma', 'tce', 'convuls', 'hemorrag')
+  intensiva  = @(' uti ', ' utis ', ' uti,', ' uti.', '(uti', 'uti neonatal', 'uti pediatrica', 'terapia intensiva', 'cuidados intensivos', 'intensivista', 'medicina intensiva', 'amib', 'ventilacao mecanica', 'intubac', 'ecmo', 'sedacao', 'sepse', 'septic', 'sepsis', 'choque septico', 'paciente critico', 'pacientes criticos', 'paciente grave', 'estado grave', 'internado em estado', 'leitos de uti', 'vasopress', 'delirium', 'intensive care', ' icu ', 'critical care', 'critically ill', 'mechanical ventilation', 'organ failure', 'falencia', 'traqueostomia', 'hemodinami')
   pediatria  = @('crianca', 'infantil', 'pediatr', 'bebe', 'recem-nascido', 'recem nascido', 'neonat', 'adolescen', ' sbp', 'amamenta', 'aleitamento', 'escolar', 'bronquiolite', 'vsr', 'sarampo', 'puericultura', 'child', 'infant', 'pediatric', 'newborn', 'adolescent', 'kids', 'teen', 'gestante', 'gravidez', 'prematur', 'mamae', 'puerper')
   clinica    = @('hipertens', 'diabetes', 'cardiolog', 'cardiovascular', 'oncolog', 'cancer', 'renal', 'insuficiencia', 'pneumon', 'asma', 'dpoc', 'obesidade', 'colesterol', 'tireoid', 'alzheimer', 'demencia', 'antibiot', 'medicamento', 'tratamento', 'diretriz', 'ensaio clinico', 'estudo', 'pesquisa', 'hepatite', ' hiv', 'tuberculose', 'dengue', 'chikungunya', 'covid', 'influenza', 'gripe', 'vacina', 'semaglutida', 'tirzepatida', 'anvisa aprova', 'trial', 'diabetes', 'hypertension', 'heart', 'drug', 'treatment', 'guideline', 'study', 'patients', 'vaccine', 'infection', 'clinical', 'doenca', 'sindrome', 'diagnost', 'exame', 'rastreamento')
   geral      = @(' sus', 'ministerio da saude', 'anvisa', ' cfm', 'conselho federal de medicina', 'residencia medica', 'medicos', 'medico', 'saude publica', 'hospital', 'planos de saude', 'ans ', 'revalida', 'enem', 'faculdade de medicina', 'escola medica', 'profissionais de saude', 'telemedicina', 'inteligencia artificial', 'who ', 'health', 'oms', 'opas', 'saude')
@@ -105,7 +106,7 @@ $medicoMinimo = @('saude', 'medic', 'hospital', 'doenca', 'paciente', 'vacina', 
 function Get-Tags([string]$texto, [string]$tagFonte) {
   $t = ' ' + (Get-SemAcento $texto) + ' '
   $tags = New-Object System.Collections.Generic.List[string]
-  foreach ($k in @('emergencia', 'pediatria', 'clinica')) {
+  foreach ($k in @('emergencia', 'pediatria', 'clinica', 'intensiva')) {
     foreach ($p in $palavras[$k]) { if ($t.Contains($p)) { $tags.Add($k); break } }
   }
   if ($tagFonte -and -not $tags.Contains($tagFonte)) { $tags.Insert(0, $tagFonte) }
@@ -208,6 +209,9 @@ foreach ($a in $anteriores) {
   }
   $d = Get-Data $a.data
   if ($d -and $d -lt $limite) { continue }
+  # reclassifica com as palavras atuais (ex.: quando entra uma especialidade nova)
+  $dica = [string](@($a.tags)[0]); if ($dica -eq 'geral') { $dica = '' }
+  $a.tags = Get-Tags ($a.titulo + ' ' + $a.resumo) $dica
   $a | Add-Member -NotePropertyName _tok -NotePropertyValue (Get-Tokens $a.titulo) -Force
   $lista.Add($a); $porId[$a.id] = $a
 }
@@ -262,6 +266,10 @@ foreach ($b in $brutos) {
 }
 Write-Log "Notícias novas: $novas · total guardado: $($lista.Count)"
 
+# o campo formato pode vir acentuado de execuções anteriores: volta para a chave interna
+$chavesFormato = @{ 'Opinião' = 'Opiniao'; 'Notícia rápida' = 'Noticia rapida' }
+foreach ($n in $lista) { $f = [string]$n.formato; if ($chavesFormato.ContainsKey($f)) { $n.formato = $chavesFormato[$f] } }
+
 # ---------- Pontuação ----------
 function Get-Pontos($n) {
   $d = Get-Data $n.data
@@ -272,6 +280,7 @@ function Get-Pontos($n) {
   $tg = @($n.tags)
   if ($tg -contains 'emergencia') { $p += 10 }
   if ($tg -contains 'pediatria') { $p += 6 }
+  if ($tg -contains 'intensiva') { $p += 8 }
   if ($tg -contains 'clinica') { $p += 5 }
   $p += [Math]::Min(4, (@($n.fontes).Count - 1)) * 6
   if ($n.resumo) { $p += 3 }
@@ -287,7 +296,7 @@ $ult48 = @($ordenadas | Where-Object { (Get-Data $_.data) -gt $agora.AddHours(-4
 if ($ult48.Count -lt 5) { $ult48 = $ordenadas }
 $semana = @($ordenadas | Where-Object { (Get-Data $_.data) -gt $agora.AddDays(-7) })
 
-function Select-Diverso($cands, [int]$qtd) {
+function Select-Diverso($cands, [int]$qtd, [bool]$semTag = $false) {
   $esc = @(); $usados = @{}
   $porFonte = @{}; $porTag = @{}; $intl = 0
   foreach ($c in $cands) {
@@ -295,8 +304,14 @@ function Select-Diverso($cands, [int]$qtd) {
     $principal = [string](@($c.tags)[0])
     $fonte = [string]$c.fonte
     if ([int]$porFonte[$fonte] -ge 2) { continue }
-    if ($principal -ne 'geral' -and [int]$porTag[$principal] -ge 2) { continue }
+    if (-not $semTag -and $principal -ne 'geral' -and [int]$porTag[$principal] -ge 2) { continue }
     if ($c.pais -ne 'BR' -and $intl -ge 1) { continue }
+    $parecida = $false
+    foreach ($x in $esc) {
+      $inter = @($c._tok | Where-Object { $x._tok -contains $_ }).Count
+      if ($inter -ge 3 -or ($c._tok.Count -gt 0 -and $inter / [Math]::Max(1, [Math]::Min($c._tok.Count, $x._tok.Count)) -ge 0.5)) { $parecida = $true; break }
+    }
+    if ($parecida) { continue }
     $esc += $c; $usados[$c.id] = 1
     $porFonte[$fonte] = 1 + [int]$porFonte[$fonte]
     $porTag[$principal] = 1 + [int]$porTag[$principal]
@@ -312,6 +327,13 @@ $nomesFormato = @{ 'Carrossel' = 'Carrossel'; 'Debate' = 'Debate'; 'Reels' = 'Re
 $curadoria = 'regras'
 $destaques = @()
 $temas = @()
+$especialidades = @('emergencia', 'pediatria', 'clinica', 'intensiva')
+$porEspecialidade = [ordered]@{}
+$curadoriaEsp = 'regras'
+
+function ConvertTo-Destaque($d) {
+  return [ordered]@{ id = [string]$d.id; chamada = [string]$d.chamada; por_que_importa = [string]$d.por_que_importa; formato = [string]$d.formato; gancho = [string]$d.gancho }
+}
 
 # Se a curadoria com IA do dia já foi feita (pela API ou pela tarefa agendada do Claude), mantém
 $arqHoje = Join-Path $pastaDados 'hoje.json'
@@ -324,9 +346,16 @@ if (Test-Path $arqHoje) {
         if ($porId.ContainsKey($d.id)) { $destaques += [ordered]@{ id = $d.id; chamada = $d.chamada; por_que_importa = $d.por_que_importa; formato = $d.formato; gancho = $d.gancho } }
       }
       foreach ($t in @($prev.temas_semana)) {
-        $temas += [ordered]@{ tema = $t.tema; resumo = $t.resumo; ids = @($t.ids | Where-Object { $porId.ContainsKey($_) }); ideias = @($t.ideias | ForEach-Object { [ordered]@{ formato = $_.formato; ideia = $_.ideia } }) }
+        $temas += [ordered]@{ tema = $t.tema; resumo = $t.resumo; ids = @($t.ids | Where-Object { $porId.ContainsKey($_) }); ideias = @($t.ideias | ForEach-Object { [ordered]@{ formato = $_.formato; ideia = $_.ideia } }); especialidade = [string]$t.especialidade }
       }
       if ($destaques.Count -ge 3) { $curadoria = 'claude'; Write-Log 'Mantendo a curadoria com IA já feita hoje.' } else { $destaques = @(); $temas = @() }
+    }
+    if ([string]$pd -eq $hojeBR -and $prev.curadoria_especialidades -eq 'claude' -and $prev.por_especialidade) {
+      foreach ($e in $especialidades) {
+        $lst = @(@($prev.por_especialidade.$e) | Where-Object { $_ -and $porId.ContainsKey($_.id) } | ForEach-Object { ConvertTo-Destaque $_ })
+        if ($lst.Count -gt 0) { $porEspecialidade[$e] = $lst }
+      }
+      if ($porEspecialidade.Count -eq $especialidades.Count) { $curadoriaEsp = 'claude'; Write-Log 'Mantendo as pautas por especialidade feitas pela IA hoje.' } else { $porEspecialidade = [ordered]@{} }
     }
   } catch { Write-Log "Não deu para ler o hoje.json anterior: $($_.Exception.Message)" }
 }
@@ -402,15 +431,34 @@ if ($curadoria -eq 'regras') {
     if ($ch.Length -gt 180) { $ch = $ch.Substring(0, 177).TrimEnd() + '...' }
     $destaques += [ordered]@{ id = $n.id; chamada = $ch; por_que_importa = ''; formato = $nomesFormato[$n.formato]; gancho = '' }
   }
-  $rotulos = @{ emergencia = 'Medicina de emergência'; pediatria = 'Pediatria'; clinica = 'Clínica médica'; geral = 'Medicina e saúde no Brasil' }
-  foreach ($tag in @('emergencia', 'pediatria', 'clinica', 'geral')) {
-    $doTema = @($semana | Where-Object { (@($_.tags)[0]) -eq $tag } | Select-Object -First 4)
+  $rotulos = @{ emergencia = 'Medicina de emergência'; pediatria = 'Pediatria'; clinica = 'Clínica médica'; intensiva = 'Medicina intensiva' }
+  foreach ($tag in $especialidades) {
+    $doTema = @($semana | Where-Object { @($_.tags) -contains $tag } | Select-Object -First 4)
     if ($doTema.Count -eq 0) { continue }
     $temas += [ordered]@{
       tema = $rotulos[$tag]; resumo = "As notícias de $($rotulos[$tag].ToLower()) que mais apareceram nas fontes nesta semana."
       ids = @($doTema | ForEach-Object { $_.id })
       ideias = @(@($doTema | Select-Object -First 2) | ForEach-Object { [ordered]@{ formato = $nomesFormato[$_.formato]; ideia = $_.titulo } })
+      especialidade = $tag
     }
+  }
+}
+
+# Pautas por especialidade (as 5 de cada área). Feitas por regras, a menos que a IA já tenha feito hoje.
+if ($curadoriaEsp -eq 'regras') {
+  $porEspecialidade = [ordered]@{}
+  $iaPorId = @{}; foreach ($d in $destaques) { $iaPorId[$d.id] = $d }
+  foreach ($e in $especialidades) {
+    $cands = @($ult48 | Where-Object { @($_.tags) -contains $e })
+    if ($cands.Count -lt 5) { $cands = @($cands + @($semana | Where-Object { @($_.tags) -contains $e -and $cands -notcontains $_ })) }
+    $lst = @()
+    foreach ($n in (Select-Diverso $cands 5 $true)) {
+      if ($iaPorId.ContainsKey($n.id)) { $lst += $iaPorId[$n.id]; continue }
+      $ch = [string]$n.resumo
+      if ($ch.Length -gt 180) { $ch = $ch.Substring(0, 177).TrimEnd() + '...' }
+      $lst += [ordered]@{ id = $n.id; chamada = $ch; por_que_importa = ''; formato = $nomesFormato[[string]$n.formato]; gancho = '' }
+    }
+    $porEspecialidade[$e] = $lst
   }
 }
 
@@ -422,7 +470,7 @@ function ConvertTo-Saida($n) {
 foreach ($n in $lista) { $f = [string]$n.formato; foreach ($k in @($nomesFormato.Keys)) { if ($nomesFormato[$k] -eq $f) { $n.formato = $k } } }
 
 $saidaNoticias = [ordered]@{ atualizado = $agora.ToString('o'); noticias = @($ordenadas | ForEach-Object { ConvertTo-Saida $_ }) }
-$saidaHoje = [ordered]@{ data = $hojeBR; atualizado = $agora.ToString('o'); curadoria = $curadoria; destaques = @($destaques); temas_semana = @($temas) }
+$saidaHoje = [ordered]@{ data = $hojeBR; atualizado = $agora.ToString('o'); curadoria = $curadoria; curadoria_especialidades = $curadoriaEsp; destaques = @($destaques); por_especialidade = $porEspecialidade; temas_semana = @($temas) }
 
 [IO.File]::WriteAllText($arqNoticias, (ConvertTo-Json -InputObject $saidaNoticias -Depth 8), $utf8)
 [IO.File]::WriteAllText((Join-Path $pastaDados 'hoje.json'), (ConvertTo-Json -InputObject $saidaHoje -Depth 8), $utf8)
@@ -431,6 +479,7 @@ $saidaHoje = [ordered]@{ data = $hojeBR; atualizado = $agora.ToString('o'); cura
 $citadas = @{}
 foreach ($d in $destaques) { $citadas[$d.id] = 1 }
 foreach ($t in $temas) { foreach ($i in $t.ids) { $citadas[$i] = 1 } }
+foreach ($e in @($porEspecialidade.Keys)) { foreach ($d in @($porEspecialidade[$e])) { $citadas[$d.id] = 1 } }
 $doDia = [ordered]@{ pauta = $saidaHoje; noticias = @($ordenadas | Where-Object { $citadas.ContainsKey($_.id) } | ForEach-Object { ConvertTo-Saida $_ }) }
 [IO.File]::WriteAllText((Join-Path $pastaArquivo "$hojeBR.json"), (ConvertTo-Json -InputObject $doDia -Depth 8), $utf8)
 

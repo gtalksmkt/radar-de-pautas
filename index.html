@@ -102,18 +102,30 @@ button:focus-visible,a:focus-visible{outline:3px solid rgba(245,22,39,.6);outlin
 import { html, render, useState, useEffect, useMemo } from 'https://unpkg.com/htm@3.1.1/preact/standalone.module.js';
 
 /* ===================== Constantes ===================== */
+/* Cada especialidade tem a sua cor: emergência vermelho, pediatria azul, clínica médica amarelo, medicina intensiva verde.
+   txt = cor do texto sobre fundo claro (o amarelo e o verde puros não têm contraste no tema claro). */
 const TAGS = {
-  emergencia: { label: 'Emergência', cor: '#F51627', fg: '#FFFFFF' },
-  pediatria:  { label: 'Pediatria',  cor: '#0074F2', fg: '#FFFFFF' },
-  clinica:    { label: 'Clínica',    cor: '#92FF29', fg: '#1A1A1A' },
-  geral:      { label: 'Geral',      cor: '#6B6B6B', fg: '#FFFFFF' }
+  emergencia: { label: 'Emergência',         nome: 'Medicina de emergência', cor: '#F51627', fg: '#FFFFFF', txt: '#C8101F' },
+  pediatria:  { label: 'Pediatria',          nome: 'Pediatria',              cor: '#0074F2', fg: '#FFFFFF', txt: '#0060C9' },
+  clinica:    { label: 'Clínica médica',     nome: 'Clínica médica',         cor: '#F5EE16', fg: '#1A1A1A', txt: '#7A7300' },
+  intensiva:  { label: 'Medicina intensiva', nome: 'Medicina intensiva',     cor: '#92FF29', fg: '#1A1A1A', txt: '#3A7A00' },
+  geral:      { label: 'Geral',              nome: 'Medicina em geral',      cor: '#6B6B6B', fg: '#FFFFFF', txt: '#5E5E5E' }
 };
+const ESPECIALIDADES = ['emergencia', 'pediatria', 'clinica', 'intensiva'];
+const DESCR = {
+  emergencia: 'Pronto-socorro, trauma, AVC, infarto, intoxicações',
+  pediatria: 'Crianças, recém-nascidos, vacinação, adolescentes',
+  clinica: 'Doenças crônicas, novos tratamentos, diretrizes',
+  intensiva: 'UTI, sepse, ventilação mecânica, paciente crítico'
+};
+const corTexto = (tag, dark) => { const t = TAGS[tag] || TAGS.geral; return dark ? t.cor : t.txt; };
+const tagPrincipal = (n, perfil) => (n.tags || []).find((t) => perfil && perfil.includes(t)) || (n.tags || []).find((t) => t !== 'geral') || 'geral';
 const FORMATOS = {
-  'Reels':          { cor: '#F51627', fg: '#FFFFFF', dica: 'Vídeo curto, direto ao ponto' },
-  'Carrossel':      { cor: '#0074F2', fg: '#FFFFFF', dica: 'Explicar o estudo em cards' },
-  'Debate':         { cor: '#FF6700', fg: '#FFFFFF', dica: 'Abrir discussão com o público' },
-  'Opinião':        { cor: '#F5EE16', fg: '#1A1A1A', dica: 'Posicionamento de um professor' },
-  'Notícia rápida': { cor: '#00E9F4', fg: '#1A1A1A', dica: 'Stories ou post informativo' }
+  'Reels':          { icone: '🎬', dica: 'Vídeo curto, direto ao ponto' },
+  'Carrossel':      { icone: '🗂️', dica: 'Explicar o estudo em cards' },
+  'Debate':         { icone: '💬', dica: 'Abrir discussão com o público' },
+  'Opinião':        { icone: '🎙️', dica: 'Posicionamento de um professor' },
+  'Notícia rápida': { icone: '⚡', dica: 'Stories ou post informativo' }
 };
 const VIEWS = [
   { id: 'hoje', label: 'Pautas do dia', curto: 'Hoje' },
@@ -197,10 +209,14 @@ function textoNoticia(n, d, comLink = true) {
   if (comLink) linhas.push(`🔗 ${n.link}`);
   return linhas.join('\n');
 }
-function textoDia(pauta, mapa) {
+// grupos: [{ titulo, itens: [{ d }] }]
+function textoDia(pauta, mapa, grupos) {
   const cab = [`🩺 *PAUTAS DO DIA · Grupo Talks*`, `_${fmtDia(pauta.data)}_`, ''];
-  const corpo = pauta.destaques.map((d, i) => { const n = mapa[d.id]; return n ? `*${i + 1}.* ${textoNoticia(n, d, false)}` : ''; }).filter(Boolean);
-  return cab.concat(corpo.join('\n\n'), '', `🔗 Links, fontes e mais notícias: ${linkPortal()}`).join('\n');
+  const blocos = grupos.map((g) => {
+    const corpo = g.itens.map((d, i) => { const n = mapa[d.id]; return n ? `*${i + 1}.* ${textoNoticia(n, d, false)}` : ''; }).filter(Boolean);
+    return (grupos.length > 1 || g.titulo ? `▶️ *${(g.titulo || '').toUpperCase()}*\n\n` : '') + corpo.join('\n\n');
+  });
+  return cab.concat(blocos.join('\n\n'), '', `🔗 Links, fontes e mais notícias: ${linkPortal()}`).join('\n');
 }
 function textoTema(t, i, mapa) {
   const l = [`*${i + 1}. ${t.tema}*`, t.resumo];
@@ -229,7 +245,8 @@ function textoRoteiro(t, mapa) {
 const Chip = ({ tag, small }) => { const t = TAGS[tag]; if (!t) return null;
   return html`<span style=${`display: inline-flex; align-items: center; height: ${small ? 22 : 26}px; padding: 0 ${small ? 8 : 10}px; border-radius: 999px; background: ${t.cor}; color: ${t.fg}; font-size: ${small ? 10 : 11}px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap`}>${t.label}</span>`; };
 const FormatoBadge = ({ f }) => { const x = FORMATOS[f]; if (!x) return null;
-  return html`<span title=${x.dica} style=${`display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; background: ${x.cor}; color: ${x.fg}; font-size: 12px; font-weight: 800; white-space: nowrap`}>🎬 ${f}</span>`; };
+  return html`<span title=${x.dica} style="display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; background: var(--inv); color: var(--inv-fg); font-size: 12px; font-weight: 800; white-space: nowrap">${x.icone} ${f}</span>`; };
+const ordenaTags = (n, perfil) => { const t = (n.tags || []).filter((x) => x !== 'geral'); return perfil ? [...t.filter((x) => perfil.includes(x)), ...t.filter((x) => !perfil.includes(x))] : t; };
 const Selo = ({ n }) => html`
   ${n.nivel === 1 && html`<span title="Órgão oficial, sociedade médica ou revista científica" style="display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px; border-radius: 999px; background: var(--chip); box-shadow: inset 0 0 0 1px var(--line); font-size: 11px; font-weight: 700; color: var(--ink)">${I.shield} Fonte oficial</span>`}
   ${n.pais !== 'BR' && html`<span style="display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px; border-radius: 999px; background: var(--chip); box-shadow: inset 0 0 0 1px var(--line); font-size: 11px; font-weight: 700; color: var(--ink)">${I.globe} Internacional</span>`}`;
@@ -248,18 +265,20 @@ function Acoes({ n, d, salvo, onSalvar, toast, compacto }) {
 }
 
 /* ===================== Cartões ===================== */
-function PautaCard({ i, n, d, salvo, onSalvar, toast }) {
-  return html`<article class="card rise glass pauta" style=${`animation-delay: ${80 + i * 70}ms; display: grid; grid-template-columns: 84px 1fr; gap: 6px 18px; padding: 24px; border-radius: 28px; background: var(--card)`}>
-    <div class="pauta-num" aria-hidden="true" style="font-size: 56px; font-weight: 800; letter-spacing: -0.06em; line-height: .9; color: #F51627">${String(i + 1).padStart(2, '0')}</div>
+function PautaCard({ i, n, d, salvo, onSalvar, toast, dark, perfil, cor }) {
+  const tag = cor || tagPrincipal(n, perfil);
+  const corT = corTexto(tag, dark);
+  return html`<article class="card rise glass pauta" style=${`animation-delay: ${80 + i * 70}ms; display: grid; grid-template-columns: 84px 1fr; gap: 6px 18px; padding: 24px; border-radius: 28px; background: var(--card); box-shadow: inset 5px 0 0 ${TAGS[tag].cor}, inset 0 0 0 1px var(--glass-border), 0 10px 30px var(--glass-shadow)`}>
+    <div class="pauta-num" aria-hidden="true" style=${`font-size: 56px; font-weight: 800; letter-spacing: -0.06em; line-height: .9; color: ${corT}`}>${String(i + 1).padStart(2, '0')}</div>
     <div style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
       <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center">
+        ${ordenaTags(n, perfil).slice(0, 2).map((t) => html`<${Chip} tag=${t} />`)}
         <${FormatoBadge} f=${d.formato || n.formato} />
-        ${(n.tags || []).filter((t) => t !== 'geral').slice(0, 2).map((t) => html`<${Chip} tag=${t} />`)}
         <${Selo} n=${n} />
       </div>
       <h3 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.25"><a class="titlelink" href=${n.link} target="_blank" rel="noopener">${n.titulo}</a></h3>
       ${(d.chamada || n.resumo) && html`<p style="margin: 0; font-size: 16px; line-height: 1.55; color: var(--soft)">${d.chamada || n.resumo}</p>`}
-      ${d.por_que_importa && html`<div style="padding: 12px 14px; border-radius: 16px; background: var(--card2); box-shadow: inset 3px 0 0 #F51627; font-size: 14px; line-height: 1.5"><strong>Por que importa: </strong>${d.por_que_importa}</div>`}
+      ${d.por_que_importa && html`<div style="padding: 12px 14px; border-radius: 16px; background: var(--card2); box-shadow: inset 3px 0 0 ${TAGS[tag].cor}; font-size: 14px; line-height: 1.5"><strong>Por que importa: </strong>${d.por_que_importa}</div>`}
       ${d.gancho && html`<div style="font-size: 14px; line-height: 1.5; color: var(--muted)"><strong style="color: var(--ink)">🎙️ Gancho: </strong>“${d.gancho}”</div>`}
       <${Fonte} n=${n} />
       <${Acoes} n=${n} d=${d} salvo=${salvo} onSalvar=${onSalvar} toast=${toast} />
@@ -267,11 +286,13 @@ function PautaCard({ i, n, d, salvo, onSalvar, toast }) {
   </article>`;
 }
 
-function NoticiaCard({ n, salvo, onSalvar, toast, delay = 0 }) {
-  return html`<article class="card rise glass" style=${`animation-delay: ${delay}ms; display: flex; flex-direction: column; gap: 10px; padding: 18px; border-radius: 24px; background: var(--card)`}>
+function NoticiaCard({ n, salvo, onSalvar, toast, delay = 0, perfil }) {
+  const tg = ordenaTags(n, perfil);
+  const faixa = TAGS[tg[0] || 'geral'].cor;
+  return html`<article class="card rise glass" style=${`animation-delay: ${delay}ms; display: flex; flex-direction: column; gap: 10px; padding: 18px 18px 18px 22px; border-radius: 24px; background: var(--card); box-shadow: inset 4px 0 0 ${faixa}, inset 0 0 0 1px var(--glass-border), 0 10px 30px var(--glass-shadow)`}>
     <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center">
-      ${(n.tags || []).filter((t) => t !== 'geral').slice(0, 2).map((t) => html`<${Chip} tag=${t} small />`)}
-      ${(n.tags || []).length === 1 && html`<${Chip} tag="geral" small />`}
+      ${tg.slice(0, 2).map((t) => html`<${Chip} tag=${t} small />`)}
+      ${tg.length === 0 && html`<${Chip} tag="geral" small />`}
       <${Selo} n=${n} />
     </div>
     <h3 style="margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3"><a class="titlelink" href=${n.link} target="_blank" rel="noopener">${n.titulo}</a></h3>
@@ -294,7 +315,13 @@ function App() {
   const [dia, setDia] = useState(null);        // data de um dia anterior escolhida
   const [diaPauta, setDiaPauta] = useState(null);
   const [salvos, setSalvos] = useState(ls.get('rp-salvos', []));
-  const [tags, setTags] = useState(ls.get('rp-tags', ['emergencia', 'pediatria', 'clinica', 'geral']));
+  // perfil: null = ainda não escolheu (abre o pop-up), 'todas' = quer ver tudo, ou lista de especialidades
+  const [perfil, setPerfil] = useState(ls.get('rp-perfil', null));
+  const [perfilAberto, setPerfilAberto] = useState(false);
+  const [escolha, setEscolha] = useState([]);
+  const [verTodas, setVerTodas] = useState(false);
+  const minhas = Array.isArray(perfil) && perfil.length ? perfil : null;
+  const [tags, setTags] = useState(() => { const t = ls.get('rp-tags', null); const p = ls.get('rp-perfil', null); return Array.isArray(t) && t.every((x) => ESPECIALIDADES.includes(x)) && t.length ? t : (Array.isArray(p) && p.length ? p : ESPECIALIDADES); });
   const [origem, setOrigem] = useState(ls.get('rp-origem', 'todas'));
   const [periodo, setPeriodo] = useState(3);
   const [soOficiais, setSoOficiais] = useState(false);
@@ -308,6 +335,13 @@ function App() {
   useEffect(() => { document.body.classList.toggle('light', !dark); document.querySelector('meta[name=theme-color]').content = dark ? '#1A1A1A' : '#F1F1F1'; ls.set('rp-tema', dark ? 'dark' : 'light'); }, [dark]);
   useEffect(() => { ls.set('rp-salvos', salvos); }, [salvos]);
   useEffect(() => { ls.set('rp-tags', tags); }, [tags]);
+  useEffect(() => { if (perfil !== null) ls.set('rp-perfil', perfil); }, [perfil]);
+  const abrirPerfil = () => { setEscolha(minhas || []); setPerfilAberto(true); };
+  const salvarPerfil = (p) => {
+    setPerfil(p); setPerfilAberto(false); setVerTodas(false);
+    setTags(p === 'todas' ? ESPECIALIDADES : p);
+    toast(p === 'todas' ? 'Mostrando todas as áreas' : 'Pronto! Suas pautas aparecem primeiro');
+  };
   useEffect(() => { ls.set('rp-origem', origem); }, [origem]);
   useEffect(() => {
     const onHash = () => { setView((location.hash || '#hoje').slice(1)); window.scrollTo(0, 0); };
@@ -360,7 +394,7 @@ function App() {
       new Date(n.data).getTime() >= desde &&
       (origem === 'todas' || (origem === 'br' ? n.pais === 'BR' : n.pais !== 'BR')) &&
       (!soOficiais || n.nivel === 1) &&
-      (tags.length === 4 || n.tags.some((t) => tags.includes(t) && (t !== 'geral' || n.tags.length === 1))) &&
+      (ESPECIALIDADES.every((t) => tags.includes(t)) || n.tags.some((t) => tags.includes(t))) &&
       (!q || semAcento(n.titulo + ' ' + n.resumo + ' ' + n.fonte).includes(q))
     );
   }, [base, busca, periodo, origem, soOficiais, tags]);
@@ -376,6 +410,10 @@ function App() {
       ${VIEWS.map((v) => html`<button type="button" onClick=${() => go(v.id)} aria-current=${v.id === view ? 'page' : 'false'} class=${'navbtn' + (v.id === view ? ' glass' : '')}
         style=${`display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: ${v.id === view ? 'var(--chip)' : 'transparent'}; color: ${v.id === view ? 'var(--ink)' : 'var(--muted)'}; font: inherit; font-size: 15px; font-weight: ${v.id === view ? 700 : 500}; cursor: pointer; white-space: nowrap`}>${v.label}${v.id === 'salvos' && salvos.length ? html`<span style="min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 999px; background: #F51627; color: #fff; font-size: 11px; font-weight: 800; display: grid; place-items: center">${salvos.length}</span>` : ''}</button>`)}
     </nav>
+    <button type="button" onClick=${abrirPerfil} aria-label="Trocar minha especialidade" title="Minha especialidade" class="press glass" style=${S.pill + ' flex: none; height: 46px; padding: 0 14px; background: var(--chip); color: var(--ink); font-size: 14px; font-weight: 700'}>
+      <span style="display: flex">${(minhas || ESPECIALIDADES).map((t, i) => html`<span style=${`width: 14px; height: 14px; border-radius: 50%; background: ${TAGS[t].cor}; box-shadow: 0 0 0 2px var(--solid); margin-left: ${i ? -4 : 0}px`}></span>`)}</span>
+      <span class="only-desk" style="white-space: nowrap">${minhas ? (minhas.length === 1 ? TAGS[minhas[0]].label : `${minhas.length} áreas`) : 'Todas as áreas'}</span>
+    </button>
     <button type="button" onClick=${() => setDark(!dark)} aria-label=${dark ? 'Ativar modo claro' : 'Ativar modo escuro'} title=${dark ? 'Ativar modo claro' : 'Ativar modo escuro'} class="press glass" style=${S.round + ' flex: none; width: 46px; height: 46px; background: var(--chip); color: var(--ink)'}>
       <span class="spin" key=${dark ? 'sun' : 'moon'}>${dark ? I.sun : I.moon}</span>
     </button>
@@ -393,33 +431,73 @@ function App() {
   const viewHoje = () => {
     if (erro) return erroBox;
     if (!pauta || !base) return carregando;
-    const itens = pauta.destaques.map((d) => ({ d, n: mapa[d.id] })).filter((x) => x.n);
-    const usados = new Set(pauta.destaques.map((d) => d.id));
-    const mais = diaPauta ? [] : base.noticias.filter((n) => !usados.has(n.id) && Date.now() - new Date(n.data) < 864e5 * 1.5).slice(0, 6);
+    // As 5 de uma especialidade: as que a IA (ou o robô) escolheu; sem isso, monta a partir das notícias
+    const daArea = (e) => {
+      const pe = pauta.por_especialidade && pauta.por_especialidade[e];
+      let lst = (pe || []).filter((d) => mapa[d.id]);
+      if (lst.length < 5) {
+        const ja = new Set(lst.map((d) => d.id));
+        const extra = [...pauta.destaques.filter((d) => mapa[d.id] && mapa[d.id].tags.includes(e)),
+          ...base.noticias.filter((n) => n.tags.includes(e) && Date.now() - new Date(n.data) < 864e5 * 2).map((n) => ({ id: n.id, chamada: n.resumo, formato: n.formato }))];
+        for (const d of extra) { if (lst.length >= 5) break; if (!ja.has(d.id)) { ja.add(d.id); lst.push(d); } }
+      }
+      return lst;
+    };
+    const focado = minhas && !verTodas && !diaPauta;
+    let grupos, outras = [];
+    if (focado) {
+      const vistos = new Set();
+      grupos = minhas.map((e) => ({ e, titulo: TAGS[e].nome, itens: daArea(e).filter((d) => !vistos.has(d.id) && vistos.add(d.id)) }));
+      outras = pauta.destaques.filter((d) => !vistos.has(d.id) && mapa[d.id]);
+    } else {
+      grupos = [{ e: null, titulo: '', itens: pauta.destaques.filter((d) => mapa[d.id]) }];
+    }
+    const usados = new Set(grupos.flatMap((g) => g.itens.map((d) => d.id)));
+    const mais = diaPauta || focado ? [] : base.noticias.filter((n) => !usados.has(n.id) && Date.now() - new Date(n.data) < 864e5 * 1.5).slice(0, 6);
+    const corHero = focado ? TAGS[minhas[0]].cor : '#F51627';
+    const rgba = (hex, a) => `rgba(${parseInt(hex.slice(1, 3), 16)},${parseInt(hex.slice(3, 5), 16)},${parseInt(hex.slice(5, 7), 16)},${a})`;
+    const txtWhats = () => textoDia(pauta, mapa, grupos.map((g) => ({ titulo: g.titulo, itens: g.itens })));
     return html`
-      <section class="rise glass hero" style="display: flex; flex-direction: column; gap: 16px; padding: 30px; border-radius: 30px; background: linear-gradient(135deg, rgba(245,22,39,.22), transparent 60%), var(--card)">
+      <section class="rise glass hero" style=${`display: flex; flex-direction: column; gap: 16px; padding: 30px; border-radius: 30px; background: linear-gradient(135deg, ${rgba(corHero, .24)}, transparent 60%), var(--card)`}>
         <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">${seloCuradoria(pauta)}</div>
         <div>
-          <p style="margin: 0 0 6px; font-size: 14px; font-weight: 700; color: #F51627; text-transform: uppercase; letter-spacing: .08em">${fmtDia(pauta.data)}</p>
-          <h1 class="h1" style=${S.h1}>${diaPauta ? 'Pautas desse dia' : 'As 5 pautas de hoje'}</h1>
-          <p style="margin: 10px 0 0; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--muted)">As notícias de medicina mais relevantes, com prioridade para o Brasil e fontes confiáveis. Escolha o que vira vídeo, carrossel ou debate.</p>
+          <p style=${`margin: 0 0 6px; font-size: 14px; font-weight: 700; color: ${focado ? corTexto(minhas[0], dark) : (dark ? '#F51627' : '#C8101F')}; text-transform: uppercase; letter-spacing: .08em`}>${fmtDia(pauta.data)}</p>
+          <h1 class="h1" style=${S.h1}>${diaPauta ? 'Pautas desse dia' : focado ? 'Suas pautas de hoje' : 'As 5 pautas de hoje'}</h1>
+          <p style="margin: 10px 0 0; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--muted)">${focado
+            ? html`As notícias mais relevantes de ${minhas.map((e, i) => html`${i ? (i === minhas.length - 1 ? ' e ' : ', ') : ''}<strong style=${`color: ${corTexto(e, dark)}`}>${TAGS[e].nome.toLowerCase()}</strong>`)}, com prioridade para o Brasil e fontes confiáveis.`
+            : 'As notícias de medicina mais relevantes, com prioridade para o Brasil e fontes confiáveis. Escolha o que vira vídeo, carrossel ou debate.'}</p>
         </div>
         <div class="hero-actions">
-          ${btnPrim('Enviar no WhatsApp', I.chat, () => abrirWhats(textoDia(pauta, mapa)))}
-          ${btnSec('Copiar texto', I.copy, async () => toast((await copiar(textoDia(pauta, mapa))) ? 'Pautas copiadas. É só colar no grupo.' : 'Não deu para copiar'))}
-          ${navigator.share && btnSec('Compartilhar', I.share, () => navigator.share({ title: 'Pautas do dia', text: textoDia(pauta, mapa) }).catch(() => {}))}
+          ${btnPrim('Enviar no WhatsApp', I.chat, () => abrirWhats(txtWhats()))}
+          ${btnSec('Copiar texto', I.copy, async () => toast((await copiar(txtWhats())) ? 'Pautas copiadas. É só colar no grupo.' : 'Não deu para copiar'))}
+          ${navigator.share && btnSec('Compartilhar', I.share, () => navigator.share({ title: 'Pautas do dia', text: txtWhats() }).catch(() => {}))}
         </div>
+        ${minhas && !diaPauta && html`<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+          ${seg([[false, minhas.length === 1 ? `Só ${TAGS[minhas[0]].label}` : 'Minhas áreas'], [true, 'Todas as áreas']], verTodas, setVerTodas)}
+          <button type="button" onClick=${abrirPerfil} class="press" style=${S.pill + ' min-height: 36px; padding: 0 12px; background: transparent; color: var(--muted); font-size: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px'}>Trocar especialidade</button>
+        </div>`}
         ${indice.length > 1 && html`<div class="rail" style="display: flex; gap: 6px; overflow-x: auto; padding: 2px">
           ${indice.slice(0, 14).map((d, i) => { const ativo = (dia || indice[0]) === d; return html`<button type="button" onClick=${() => setDia(i === 0 ? null : d)} class="press" style=${S.pill + ` flex: none; min-height: 36px; padding: 0 14px; font-size: 13px; font-weight: 700; background: ${ativo ? 'var(--inv)' : 'var(--chip)'}; color: ${ativo ? 'var(--inv-fg)' : 'var(--ink)'}`}>${i === 0 ? 'Hoje' : fmtCurto(d)}</button>`; })}
         </div>`}
       </section>
-      <div style="display: flex; flex-direction: column; gap: 16px">
-        ${itens.map(({ d, n }, i) => html`<${PautaCard} key=${n.id} i=${i} n=${n} d=${d} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}
-      </div>
+      ${grupos.map((g) => html`<section style="display: flex; flex-direction: column; gap: 16px">
+        ${g.e && html`<div style="display: flex; align-items: center; gap: 12px; padding: 4px 6px 0">
+          <span style=${`width: 14px; height: 14px; border-radius: 50%; background: ${TAGS[g.e].cor}; box-shadow: 0 0 0 5px ${rgba(TAGS[g.e].cor, .2)}`}></span>
+          <h2 style=${S.h2 + `; color: ${corTexto(g.e, dark)}`}>${g.titulo}</h2>
+          <span style="font-size: 14px; color: var(--muted); font-weight: 600">${g.itens.length} ${g.itens.length === 1 ? 'pauta' : 'pautas'}</span>
+        </div>`}
+        ${g.itens.length === 0 && html`<div class="glass" style="padding: 22px; border-radius: 24px; background: var(--card); font-size: 15px; color: var(--muted)">Nenhuma notícia nova dessa área nas últimas 48 horas. Veja as outras áreas abaixo ou a aba Notícias.</div>`}
+        ${g.itens.map((d, i) => html`<${PautaCard} key=${d.id} i=${i} n=${mapa[d.id]} d=${d} cor=${g.e} dark=${dark} perfil=${minhas} salvo=${ehSalvo(d.id)} onSalvar=${onSalvar} toast=${toast} />`)}
+      </section>`)}
+      ${outras.length > 0 && html`<section style="display: flex; flex-direction: column; gap: 14px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 6px; flex-wrap: wrap"><h2 style=${S.h2}>Pautas do dia de outras áreas</h2>
+          <button type="button" onClick=${() => setVerTodas(true)} class="press nudge" style=${S.pill + ' min-height: 40px; padding: 0 14px; background: transparent; color: var(--ink); font-size: 14px; font-weight: 700'}>Ver todas as áreas ${I.arrow}</button></div>
+        <div class="grid-news">${outras.map((d, i) => html`<${NoticiaCard} key=${d.id} n=${mapa[d.id]} delay=${i * 50} perfil=${minhas} salvo=${ehSalvo(d.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>
+      </section>`}
       ${mais.length > 0 && html`<section style="display: flex; flex-direction: column; gap: 14px">
         <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 6px"><h2 style=${S.h2}>Também em destaque</h2>
           <button type="button" onClick=${() => go('explorar')} class="press nudge" style=${S.pill + ' min-height: 40px; padding: 0 14px; background: transparent; color: var(--ink); font-size: 14px; font-weight: 700'}>Ver todas ${I.arrow}</button></div>
-        <div class="grid-news">${mais.map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} delay=${i * 50} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>
+        <div class="grid-news">${mais.map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} delay=${i * 50} perfil=${minhas} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>
       </section>`}`;
   };
 
@@ -427,7 +505,15 @@ function App() {
   const viewSemana = () => {
     if (erro) return erroBox;
     if (!pauta || !base) return carregando;
-    const temas = pauta.temas_semana || [];
+    const espDoTema = (t) => {
+      if (ESPECIALIDADES.includes(t.especialidade)) return t.especialidade;
+      const cont = {};
+      (t.ids || []).forEach((id) => (mapa[id] ? mapa[id].tags : []).forEach((g) => { if (ESPECIALIDADES.includes(g)) cont[g] = (cont[g] || 0) + 1; }));
+      const top = Object.entries(cont).sort((a, b) => b[1] - a[1])[0];
+      return top ? top[0] : 'geral';
+    };
+    const temas = (pauta.temas_semana || []).map((t, k) => ({ ...t, esp: espDoTema(t), k }))
+      .sort((a, b) => (minhas ? (minhas.includes(b.esp) ? 1 : 0) - (minhas.includes(a.esp) ? 1 : 0) : 0) || a.k - b.k);
     return html`
       <section class="rise glass hero" style="display: flex; flex-direction: column; gap: 16px; padding: 30px; border-radius: 30px; background: linear-gradient(135deg, rgba(0,116,242,.22), transparent 60%), var(--card)">
         <div>${seloCuradoria(pauta)}</div>
@@ -442,8 +528,10 @@ function App() {
       </section>
       <div class="grid-temas">
         ${temas.map((t, i) => { const fontes = (t.ids || []).map((id) => mapa[id]).filter(Boolean); const aberto = abertos[i];
-          return html`<article class="card rise glass" style=${`animation-delay: ${80 + i * 70}ms; display: flex; flex-direction: column; gap: 14px; padding: 24px; border-radius: 28px; background: var(--card)`}>
-            <div style="display: flex; gap: 14px; align-items: baseline"><span aria-hidden="true" style="font-size: 40px; font-weight: 800; letter-spacing: -0.06em; color: #0074F2; line-height: .9">${String(i + 1).padStart(2, '0')}</span><h2 style=${S.h2}>${t.tema}</h2></div>
+          const meu = minhas && minhas.includes(t.esp);
+          return html`<article class="card rise glass" style=${`animation-delay: ${80 + i * 70}ms; display: flex; flex-direction: column; gap: 14px; padding: 24px 24px 24px 28px; border-radius: 28px; background: var(--card); box-shadow: inset 5px 0 0 ${TAGS[t.esp].cor}, inset 0 0 0 ${meu ? 2 : 1}px ${meu ? TAGS[t.esp].cor : 'var(--glass-border)'}, 0 10px 30px var(--glass-shadow)`}>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center"><${Chip} tag=${t.esp} small />${meu && html`<span style="font-size: 12px; font-weight: 700; color: var(--muted)">Sua área</span>`}</div>
+            <div style="display: flex; gap: 14px; align-items: baseline"><span aria-hidden="true" style=${`font-size: 40px; font-weight: 800; letter-spacing: -0.06em; color: ${corTexto(t.esp, dark)}; line-height: .9`}>${String(i + 1).padStart(2, '0')}</span><h2 style=${S.h2}>${t.tema}</h2></div>
             <p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--soft)">${t.resumo}</p>
             ${(t.ideias || []).length > 0 && html`<div style="display: flex; flex-direction: column; gap: 8px">
               <span style="font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted)">Ideias de conteúdo</span>
@@ -470,8 +558,8 @@ function App() {
   const viewExplorar = () => {
     if (erro) return erroBox;
     if (!base) return carregando;
-    const todas = tags.length === 4;
-    const togTag = (t) => { if (todas) setTags([t]); else if (tags.includes(t)) setTags(tags.length === 1 ? ['emergencia', 'pediatria', 'clinica', 'geral'] : tags.filter((x) => x !== t)); else setTags([...tags, t]); setLimite(30); };
+    const todas = ESPECIALIDADES.every((t) => tags.includes(t));
+    const togTag = (t) => { if (todas) setTags([t]); else if (tags.includes(t)) setTags(tags.length === 1 ? ESPECIALIDADES : tags.filter((x) => x !== t)); else setTags([...tags, t]); setLimite(30); };
     return html`
       <section class="rise glass" style="display: flex; flex-direction: column; gap: 16px; padding: 24px; border-radius: 30px; background: var(--card)">
         <div><h1 class="h1" style=${S.h1}>Notícias</h1><p style="margin: 8px 0 0; font-size: 15px; color: var(--muted)">Tudo o que o radar coletou. Escolha as especialidades que interessam: a escolha fica salva neste aparelho.</p></div>
@@ -481,9 +569,9 @@ function App() {
           <input class="field" type="search" value=${busca} onInput=${(e) => { setBusca(e.target.value); setLimite(30); }} placeholder="Buscar por assunto, fonte ou palavra…" style="padding-left: 42px" />
         </label>
         <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
-          <button type="button" onClick=${() => setTags(['emergencia', 'pediatria', 'clinica', 'geral'])} aria-pressed=${todas} class="press" style=${S.pill + ` min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 700; background: ${todas ? 'var(--inv)' : 'var(--chip)'}; color: ${todas ? 'var(--inv-fg)' : 'var(--ink)'}; box-shadow: inset 0 0 0 1px var(--line)`}>Todas</button>
-          ${Object.entries(TAGS).map(([k, t]) => { const on = !todas && tags.includes(k); return html`<button type="button" onClick=${() => togTag(k)} aria-pressed=${on} class="press" style=${S.pill + ` min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 700; background: ${on ? t.cor : 'var(--chip)'}; color: ${on ? t.fg : 'var(--ink)'}; box-shadow: inset 0 0 0 1px ${on ? 'transparent' : 'var(--line)'}`}>
-            <span style=${`width: 10px; height: 10px; border-radius: 50%; background: ${on ? t.fg : t.cor}`}></span>${k === 'emergencia' ? 'Medicina de emergência' : k === 'pediatria' ? 'Pediatria' : k === 'clinica' ? 'Clínica médica' : 'Medicina geral'}</button>`; })}
+          <button type="button" onClick=${() => setTags(ESPECIALIDADES)} aria-pressed=${todas} class="press" style=${S.pill + ` min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 700; background: ${todas ? 'var(--inv)' : 'var(--chip)'}; color: ${todas ? 'var(--inv-fg)' : 'var(--ink)'}; box-shadow: inset 0 0 0 1px var(--line)`}>Todas</button>
+          ${ESPECIALIDADES.map((k) => [k, TAGS[k]]).map(([k, t]) => { const on = !todas && tags.includes(k); return html`<button type="button" onClick=${() => togTag(k)} aria-pressed=${on} class="press" style=${S.pill + ` min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 700; background: ${on ? t.cor : 'var(--chip)'}; color: ${on ? t.fg : 'var(--ink)'}; box-shadow: inset 0 0 0 1px ${on ? 'transparent' : 'var(--line)'}`}>
+            <span style=${`width: 10px; height: 10px; border-radius: 50%; background: ${on ? t.fg : t.cor}`}></span>${t.nome}</button>`; })}
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
           ${seg([['br', 'Brasil'], ['int', 'Internacional'], ['todas', 'Todas']], origem, (v) => { setOrigem(v); setLimite(30); })}
@@ -493,7 +581,7 @@ function App() {
       </section>
       <p style="margin: -10px 8px; font-size: 14px; color: var(--muted)">${filtradas.length} ${filtradas.length === 1 ? 'notícia' : 'notícias'} · ordenadas por relevância</p>
       ${filtradas.length === 0 ? html`<div class="glass" style="padding: 28px; border-radius: 24px; background: var(--card); font-size: 15px; color: var(--muted)">Nada com esses filtros. Tente aumentar o período ou incluir outras especialidades.</div>`
-        : html`<div class="grid-news">${filtradas.slice(0, limite).map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} delay=${Math.min(i, 8) * 40} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>`}
+        : html`<div class="grid-news">${filtradas.slice(0, limite).map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} perfil=${minhas} delay=${Math.min(i, 8) * 40} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>`}
       ${filtradas.length > limite && html`<button type="button" onClick=${() => setLimite(limite + 30)} class="press" style=${S.pill + ' align-self: center; min-height: 50px; padding: 0 26px; background: var(--chip); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); font-size: 15px; font-weight: 700'}>Carregar mais</button>`}`;
   };
 
@@ -579,6 +667,33 @@ function App() {
 
   const corpo = { hoje: viewHoje, semana: viewSemana, explorar: viewExplorar, salvos: viewSalvos, app: viewApp }[view] || viewHoje;
 
+  /* ---------- Pop-up: qual é a sua especialidade? ---------- */
+  const primeiraVez = perfil === null;
+  const togEscolha = (e) => setEscolha(escolha.includes(e) ? escolha.filter((x) => x !== e) : [...escolha, e]);
+  const modalPerfil = (primeiraVez || perfilAberto) && html`<div style="position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 16px; box-sizing: border-box; overflow-y: auto">
+    <div class="fade" onClick=${() => { if (!primeiraVez) setPerfilAberto(false); }} style="position: fixed; inset: 0; background: rgba(10,10,10,.62); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px)"></div>
+    <div role="dialog" aria-modal="true" aria-labelledby="perfil-titulo" class="drop glass" style="position: relative; width: min(560px, 100%); display: flex; flex-direction: column; gap: 18px; padding: 26px; box-sizing: border-box; border-radius: 30px; background: var(--card-strong); box-shadow: 0 40px 90px rgba(0,0,0,.5)">
+      ${!primeiraVez && html`<button type="button" onClick=${() => setPerfilAberto(false)} aria-label="Fechar" class="press" style=${S.round + ' position: absolute; top: 16px; right: 16px; width: 38px; height: 38px; background: var(--chip); color: var(--ink); font-size: 20px; font-weight: 700'}>×</button>`}
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        ${primeiraVez && html`<span style="font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted)">Bem-vindo ao Radar de Pautas</span>`}
+        <h2 id="perfil-titulo" style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.04em; line-height: 1.15">Qual é a sua especialidade?</h2>
+        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: var(--muted)">As pautas da sua área aparecem primeiro. Pode marcar mais de uma e trocar quando quiser.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px">
+        ${ESPECIALIDADES.map((e) => { const t = TAGS[e]; const on = escolha.includes(e);
+          return html`<button type="button" onClick=${() => togEscolha(e)} aria-pressed=${on} class="press"
+            style=${`position: relative; display: flex; gap: 12px; align-items: flex-start; padding: 16px; border: 0; border-radius: 20px; text-align: left; font: inherit; cursor: pointer; background: ${on ? t.cor : 'var(--card2)'}; color: ${on ? t.fg : 'var(--ink)'}; box-shadow: inset 0 0 0 ${on ? 0 : 1}px var(--line)`}>
+            <span style=${`flex: none; width: 22px; height: 22px; margin-top: 1px; border-radius: 50%; display: grid; place-items: center; background: ${on ? t.fg : t.cor}; color: ${on ? t.cor : t.fg}`}>${on ? ic(html`<path d="M20 6 9 17l-5-5"/>`, 14) : ''}</span>
+            <span style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 16px; letter-spacing: -0.02em">${t.nome}</strong><span style=${`font-size: 13px; line-height: 1.4; opacity: ${on ? .85 : .7}`}>${DESCR[e]}</span></span>
+          </button>`; })}
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px">
+        <button type="button" onClick=${() => salvarPerfil('todas')} class="press" style=${S.pill + ' flex: 1 1 160px; min-height: 52px; background: var(--chip); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); font-size: 15px; font-weight: 700'}>Quero ver todas</button>
+        <button type="button" disabled=${escolha.length === 0} onClick=${() => salvarPerfil(ESPECIALIDADES.filter((e) => escolha.includes(e)))} class="press nudge" style=${S.pill + ` flex: 2 1 200px; min-height: 52px; background: ${escolha.length ? 'var(--inv)' : 'var(--chip)'}; color: ${escolha.length ? 'var(--inv-fg)' : 'var(--muted)'}; font-size: 15px; font-weight: 700; ${escolha.length ? '' : 'cursor: not-allowed'}`}>${escolha.length ? html`Ver minhas pautas ${I.arrow}` : 'Escolha pelo menos uma'}</button>
+      </div>
+    </div>
+  </div>`;
+
   return html`<div onPointerMove=${spec} class=${'theme ' + (dark ? 'theme-dark' : 'theme-light')} style="min-height: 100vh; box-sizing: border-box; padding: max(16px, env(safe-area-inset-top)) 16px 40px; background: var(--bg); color: var(--ink); font-family: 'Plus Jakarta Sans', system-ui, sans-serif">
     <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
       ${header}
@@ -593,6 +708,7 @@ function App() {
           ${id === 'salvos' && salvos.length > 0 && html`<span style="position: absolute; top: 2px; right: calc(50% - 22px); min-width: 18px; height: 18px; padding: 0 5px; box-sizing: border-box; border-radius: 999px; background: #F51627; color: #fff; font-size: 10px; font-weight: 800; display: grid; place-items: center">${salvos.length}</span>`}</button>`; })}
     </nav>
 
+    ${modalPerfil}
     ${msg && html`<div key=${msg.k} role="status" aria-live="polite" class="toast toast-box glass" style="position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 80; display: flex; align-items: center; gap: 10px; padding: 12px 18px 12px 12px; border-radius: 999px; background: var(--card-strong); color: var(--ink); font-size: 14px; font-weight: 700; box-shadow: 0 20px 50px var(--shadow); white-space: nowrap">
       <span class="pop" style="display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #F51627; color: #fff">${I.check}</span>${msg.t}</div>`}
   </div>`;

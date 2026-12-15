@@ -15,10 +15,11 @@
     { "tag": "emergencia", "q": "(\"medicina de emergência\" OR \"pronto-socorro\" OR SAMU OR UPA OR \"parada cardíaca\" OR AVC OR infarto OR sepse OR trauma OR intoxicação)" },
     { "tag": "pediatria", "q": "(pediatria OR pediatra OR \"saúde infantil\" OR recém-nascido OR \"vacinação infantil\" OR bronquiolite)" },
     { "tag": "clinica", "q": "(\"clínica médica\" OR hipertensão OR diabetes OR cardiologia OR \"novo tratamento\" OR diretriz OR \"estudo clínico\" OR Anvisa aprova)" },
+    { "tag": "intensiva", "q": "(UTI OR \"terapia intensiva\" OR intensivista OR \"leitos de UTI\" OR AMIB OR \"medicina intensiva\" OR \"ventilação mecânica\" OR \"choque séptico\")" },
     { "tag": "geral", "q": "(médicos OR medicina OR \"Ministério da Saúde\" OR CFM OR \"residência médica\" OR SUS)" }
   ],
   "confiaveis": {
-    "1": ["Agência Brasil", "Ministério da Saúde", "gov.br", "Fiocruz", "Anvisa", "CFM", "Conselho Federal de Medicina", "Instituto Butantan", "Butantan", "SBP", "Sociedade Brasileira", "AMB", "Associação Médica Brasileira", "Abramede", "INCA", "Hospital Israelita Albert Einstein", "Einstein", "Hospital Sírio-Libanês", "HCor", "USP", "Jornal da USP", "Unicamp", "Unifesp", "UFMG", "Agência FAPESP", "Portal PEBMED", "PEBMED", "Medscape", "Afya", "Opas", "OPAS", "Organização Pan-Americana da Saúde"],
+    "1": ["Agência Brasil", "Ministério da Saúde", "gov.br", "Fiocruz", "Anvisa", "CFM", "Conselho Federal de Medicina", "Instituto Butantan", "Butantan", "SBP", "Sociedade Brasileira", "AMB", "Associação Médica Brasileira", "Abramede", "AMIB", "Associação de Medicina Intensiva Brasileira", "INCA", "Hospital Israelita Albert Einstein", "Einstein", "Hospital Sírio-Libanês", "HCor", "USP", "Jornal da USP", "Unicamp", "Unifesp", "UFMG", "Agência FAPESP", "Portal PEBMED", "PEBMED", "Medscape", "Afya", "Opas", "OPAS", "Organização Pan-Americana da Saúde"],
     "2": ["G1", "g1", "Folha de S.Paulo", "Folha", "Estadão", "O Globo", "CNN Brasil", "BBC", "UOL", "Veja", "VEJA", "Veja Saúde", "Exame", "Valor", "Agência Senado", "Agência Câmara", "Câmara dos Deputados", "Senado Federal", "Correio Braziliense", "Metrópoles", "Drauzio Varella", "Portal Drauzio Varella", "Medicina S/A", "Saúde Business", "Futuro da Saúde", "JOTA", "Poder360", "Terra", "R7", "Band", "SBT News", "Jornal Nacional", "Estado de Minas", "Zero Hora", "GZH", "O Povo", "Diário do Nordeste", "Jornal do Commercio", "A Tarde", "Gazeta do Povo"]
   }
 }
