@@ -416,7 +416,7 @@ foreach ($t in $temas) { foreach ($i in $t.ids) { $citadas[$i] = 1 } }
 $doDia = [ordered]@{ pauta = $saidaHoje; noticias = @($ordenadas | Where-Object { $citadas.ContainsKey($_.id) } | ForEach-Object { ConvertTo-Saida $_ }) }
 [IO.File]::WriteAllText((Join-Path $pastaArquivo "$hojeBR.json"), (ConvertTo-Json -InputObject $doDia -Depth 8), $utf8)
 
-$dias = @(Get-ChildItem $pastaArquivo -Filter '*.json' | Sort-Object Name -Descending | ForEach-Object { $_.BaseName })
+$dias = @(Get-ChildItem $pastaArquivo -Filter '*.json' | Where-Object { $_.BaseName -match '^\d{4}-\d{2}-\d{2}$' } | Sort-Object Name -Descending | ForEach-Object { $_.BaseName })
 [IO.File]::WriteAllText((Join-Path $pastaArquivo 'indice.json'), (ConvertTo-Json -InputObject @($dias) -Compress), $utf8)
 
 Write-Log "Pronto: $($destaques.Count) pautas do dia, $($temas.Count) temas da semana (curadoria: $curadoria)."
