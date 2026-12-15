@@ -317,10 +317,10 @@ function App() {
   }, []);
   useEffect(() => {
     const sem = (u) => u + (u.includes('?') ? '&' : '?') + 't=' + Math.floor(Date.now() / 300000);
-    Promise.all([fetch(sem('dados/hoje.json')).then((r) => r.json()), fetch(sem('dados/noticias.json')).then((r) => r.json())])
+    Promise.all([fetch(sem('dados/hoje.json'), { cache: 'no-cache' }).then((r) => r.json()), fetch(sem('dados/noticias.json'), { cache: 'no-cache' }).then((r) => r.json())])
       .then(([h, b]) => { setHoje(h); setBase(b); })
       .catch(() => setErro('Não foi possível carregar as notícias. Confira a conexão e tente de novo.'));
-    fetch(sem('dados/arquivo/indice.json')).then((r) => r.json()).then((l) => setIndice(l.filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)))).catch(() => {});
+    fetch(sem('dados/arquivo/indice.json'), { cache: 'no-cache' }).then((r) => r.json()).then((l) => setIndice(l.filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)))).catch(() => {});
   }, []);
   useEffect(() => {
     if (!dia) { setDiaPauta(null); return; }
