@@ -1,124 +1,124 @@
 {
-    "data":  "2026-12-15",
-    "atualizado":  "2026-12-15T16:42:18.2092603+00:00",
-    "curadoria":  "regras",
-    "destaques":  [
-                      {
-                          "id":  "136a9e5f10ea",
-                          "chamada":  "",
-                          "por_que_importa":  "",
-                          "formato":  "Debate",
-                          "gancho":  ""
-                      },
-                      {
-                          "id":  "fd0b552ae69d",
-                          "chamada":  "",
-                          "por_que_importa":  "",
-                          "formato":  null,
-                          "gancho":  ""
-                      },
-                      {
-                          "id":  "0bc85b608ef9",
-                          "chamada":  "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segund...",
-                          "por_que_importa":  "",
-                          "formato":  "Reels",
-                          "gancho":  ""
-                      },
-                      {
-                          "id":  "39c09e4e150e",
-                          "chamada":  "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições...",
-                          "por_que_importa":  "",
-                          "formato":  null,
-                          "gancho":  ""
-                      },
-                      {
-                          "id":  "23abd529f9b3",
-                          "chamada":  "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
-                          "por_que_importa":  "",
-                          "formato":  null,
-                          "gancho":  ""
-                      }
-                  ],
-    "temas_semana":  [
-                         {
-                             "tema":  "Medicina de emergência",
-                             "resumo":  "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
-                             "ids":  [
-                                         "fd0b552ae69d",
-                                         "5ac25e8e1f0d",
-                                         "31f4819897ea",
-                                         "5d64b9f3b1e5"
-                                     ],
-                             "ideias":  [
-                                            {
-                                                "formato":  null,
-                                                "ideia":  "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico"
-                                            },
-                                            {
-                                                "formato":  null,
-                                                "ideia":  "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste"
-                                            }
-                                        ]
-                         },
-                         {
-                             "tema":  "Pediatria",
-                             "resumo":  "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
-                             "ids":  [
-                                         "39c09e4e150e",
-                                         "23abd529f9b3",
-                                         "7a3d69698642",
-                                         "d3d357c16c68"
-                                     ],
-                             "ideias":  [
-                                            {
-                                                "formato":  null,
-                                                "ideia":  "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?"
-                                            },
-                                            {
-                                                "formato":  null,
-                                                "ideia":  "Farmácia Popular terá remédio manipulado em versões pediátricas"
-                                            }
-                                        ]
-                         },
-                         {
-                             "tema":  "Clínica médica",
-                             "resumo":  "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
-                             "ids":  [
-                                         "136a9e5f10ea",
-                                         "0bc85b608ef9",
-                                         "1062c5966339",
-                                         "5f875009c2ab"
-                                     ],
-                             "ideias":  [
-                                            {
-                                                "formato":  "Debate",
-                                                "ideia":  "Anvisa aprova medicamento para hemofilia A com aplicação mensal"
-                                            },
-                                            {
-                                                "formato":  "Reels",
-                                                "ideia":  "São Paulo tem primeira morte por Mpox em 2026"
-                                            }
-                                        ]
-                         },
-                         {
-                             "tema":  "Medicina e saúde no Brasil",
-                             "resumo":  "As notícias de medicina e saúde no brasil que mais apareceram nas fontes nesta semana.",
-                             "ids":  [
-                                         "3132185d0e9a",
-                                         "030dbbaf70bb",
-                                         "56a595876841",
-                                         "956d2af43443"
-                                     ],
-                             "ideias":  [
-                                            {
-                                                "formato":  null,
-                                                "ideia":  "Norte concentra médicos nas capitais, enquanto Sul e Sudeste têm maioria no interior"
-                                            },
-                                            {
-                                                "formato":  null,
-                                                "ideia":  "Equipes da Força Nacional do SUS percorrem comunidades de Santarém para atender população afetada pelas queimadas"
-                                            }
-                                        ]
-                         }
-                     ]
+  "data": "2026-12-15",
+  "atualizado": "2026-12-15T16:45:55.4499078+00:00",
+  "curadoria": "regras",
+  "destaques": [
+    {
+      "id": "136a9e5f10ea",
+      "chamada": "",
+      "por_que_importa": "",
+      "formato": "Debate",
+      "gancho": ""
+    },
+    {
+      "id": "fd0b552ae69d",
+      "chamada": "",
+      "por_que_importa": "",
+      "formato": null,
+      "gancho": ""
+    },
+    {
+      "id": "0bc85b608ef9",
+      "chamada": "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segund...",
+      "por_que_importa": "",
+      "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "39c09e4e150e",
+      "chamada": "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições...",
+      "por_que_importa": "",
+      "formato": null,
+      "gancho": ""
+    },
+    {
+      "id": "23abd529f9b3",
+      "chamada": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
+      "por_que_importa": "",
+      "formato": null,
+      "gancho": ""
+    }
+  ],
+  "temas_semana": [
+    {
+      "tema": "Medicina de emergência",
+      "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+      "ids": [
+        "fd0b552ae69d",
+        "5ac25e8e1f0d",
+        "31f4819897ea",
+        "5d64b9f3b1e5"
+      ],
+      "ideias": [
+        {
+          "formato": null,
+          "ideia": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico"
+        },
+        {
+          "formato": null,
+          "ideia": "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste"
+        }
+      ]
+    },
+    {
+      "tema": "Pediatria",
+      "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+      "ids": [
+        "39c09e4e150e",
+        "23abd529f9b3",
+        "7a3d69698642",
+        "d3d357c16c68"
+      ],
+      "ideias": [
+        {
+          "formato": null,
+          "ideia": "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?"
+        },
+        {
+          "formato": null,
+          "ideia": "Farmácia Popular terá remédio manipulado em versões pediátricas"
+        }
+      ]
+    },
+    {
+      "tema": "Clínica médica",
+      "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+      "ids": [
+        "136a9e5f10ea",
+        "0bc85b608ef9",
+        "1062c5966339",
+        "5f875009c2ab"
+      ],
+      "ideias": [
+        {
+          "formato": "Debate",
+          "ideia": "Anvisa aprova medicamento para hemofilia A com aplicação mensal"
+        },
+        {
+          "formato": "Reels",
+          "ideia": "São Paulo tem primeira morte por Mpox em 2026"
+        }
+      ]
+    },
+    {
+      "tema": "Medicina e saúde no Brasil",
+      "resumo": "As notícias de medicina e saúde no brasil que mais apareceram nas fontes nesta semana.",
+      "ids": [
+        "3132185d0e9a",
+        "030dbbaf70bb",
+        "56a595876841",
+        "956d2af43443"
+      ],
+      "ideias": [
+        {
+          "formato": null,
+          "ideia": "Norte concentra médicos nas capitais, enquanto Sul e Sudeste têm maioria no interior"
+        },
+        {
+          "formato": null,
+          "ideia": "Equipes da Força Nacional do SUS percorrem comunidades de Santarém para atender população afetada pelas queimadas"
+        }
+      ]
+    }
+  ]
 }

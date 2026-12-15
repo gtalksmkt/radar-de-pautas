@@ -1,461 +1,461 @@
 {
-    "pauta":  {
-                  "data":  "2026-12-15",
-                  "atualizado":  "2026-12-15T16:42:18.2092603+00:00",
-                  "curadoria":  "regras",
-                  "destaques":  [
-                                    {
-                                        "id":  "136a9e5f10ea",
-                                        "chamada":  "",
-                                        "por_que_importa":  "",
-                                        "formato":  "Debate",
-                                        "gancho":  ""
-                                    },
-                                    {
-                                        "id":  "fd0b552ae69d",
-                                        "chamada":  "",
-                                        "por_que_importa":  "",
-                                        "formato":  null,
-                                        "gancho":  ""
-                                    },
-                                    {
-                                        "id":  "0bc85b608ef9",
-                                        "chamada":  "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segund...",
-                                        "por_que_importa":  "",
-                                        "formato":  "Reels",
-                                        "gancho":  ""
-                                    },
-                                    {
-                                        "id":  "39c09e4e150e",
-                                        "chamada":  "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições...",
-                                        "por_que_importa":  "",
-                                        "formato":  null,
-                                        "gancho":  ""
-                                    },
-                                    {
-                                        "id":  "23abd529f9b3",
-                                        "chamada":  "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
-                                        "por_que_importa":  "",
-                                        "formato":  null,
-                                        "gancho":  ""
-                                    }
-                                ],
-                  "temas_semana":  [
-                                       {
-                                           "tema":  "Medicina de emergência",
-                                           "resumo":  "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
-                                           "ids":  [
-                                                       "fd0b552ae69d",
-                                                       "5ac25e8e1f0d",
-                                                       "31f4819897ea",
-                                                       "5d64b9f3b1e5"
-                                                   ],
-                                           "ideias":  [
-                                                          {
-                                                              "formato":  null,
-                                                              "ideia":  "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico"
-                                                          },
-                                                          {
-                                                              "formato":  null,
-                                                              "ideia":  "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste"
-                                                          }
-                                                      ]
-                                       },
-                                       {
-                                           "tema":  "Pediatria",
-                                           "resumo":  "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
-                                           "ids":  [
-                                                       "39c09e4e150e",
-                                                       "23abd529f9b3",
-                                                       "7a3d69698642",
-                                                       "d3d357c16c68"
-                                                   ],
-                                           "ideias":  [
-                                                          {
-                                                              "formato":  null,
-                                                              "ideia":  "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?"
-                                                          },
-                                                          {
-                                                              "formato":  null,
-                                                              "ideia":  "Farmácia Popular terá remédio manipulado em versões pediátricas"
-                                                          }
-                                                      ]
-                                       },
-                                       {
-                                           "tema":  "Clínica médica",
-                                           "resumo":  "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
-                                           "ids":  [
-                                                       "136a9e5f10ea",
-                                                       "0bc85b608ef9",
-                                                       "1062c5966339",
-                                                       "5f875009c2ab"
-                                                   ],
-                                           "ideias":  [
-                                                          {
-                                                              "formato":  "Debate",
-                                                              "ideia":  "Anvisa aprova medicamento para hemofilia A com aplicação mensal"
-                                                          },
-                                                          {
-                                                              "formato":  "Reels",
-                                                              "ideia":  "São Paulo tem primeira morte por Mpox em 2026"
-                                                          }
-                                                      ]
-                                       },
-                                       {
-                                           "tema":  "Medicina e saúde no Brasil",
-                                           "resumo":  "As notícias de medicina e saúde no brasil que mais apareceram nas fontes nesta semana.",
-                                           "ids":  [
-                                                       "3132185d0e9a",
-                                                       "030dbbaf70bb",
-                                                       "56a595876841",
-                                                       "956d2af43443"
-                                                   ],
-                                           "ideias":  [
-                                                          {
-                                                              "formato":  null,
-                                                              "ideia":  "Norte concentra médicos nas capitais, enquanto Sul e Sudeste têm maioria no interior"
-                                                          },
-                                                          {
-                                                              "formato":  null,
-                                                              "ideia":  "Equipes da Força Nacional do SUS percorrem comunidades de Santarém para atender população afetada pelas queimadas"
-                                                          }
-                                                      ]
-                                       }
-                                   ]
-              },
-    "noticias":  [
-                     {
-                         "id":  "136a9e5f10ea",
-                         "titulo":  "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
-                         "resumo":  "",
-                         "link":  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS1U3RmJlRW8xVkZQVG5GbEIzVElENUlQNi10anhRd0MzVHVkdEFONG96TWc0dlo3T3FNMkl6QkdiaFA2eVNxT3ZKeU5FSzVPa2FHaWtBVF9RZXdBNVdLSG90dWlURGNUeU01MEwwRkFaaXhic0xnUVhTQzBTZ0ozS0FobFNsazd0cmVvSGI0RkdPNnVoY2JtaTFoMGFLbFBp?oc=5",
-                         "fonte":  "CNN Brasil",
-                         "fontes":  [
-                                        "CNN Brasil",
-                                        "O GLOBO",
-                                        "Terra",
-                                        "UOL Notícias",
-                                        "Correio Braziliense",
-                                        "A TARDE"
-                                    ],
-                         "nivel":  2,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T13:48:59.0000000+00:00",
-                         "tags":  [
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Debate",
-                         "pontos":  105.3,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "fd0b552ae69d",
-                         "titulo":  "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-                         "resumo":  "",
-                         "link":  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2NQVzktVVRWMDNiOTZSRlpwQ0R3MGZpdTJPbm53Z1hTdGdGN2pIaGFLempqWTQ5bVZHUTA0T2VIaE44ZEJCN2RkTG1ycVVwSHRuR2dpTFZMZGg1TWpIaFJ0N0M4TDdnMUJuWkJ4d25OWFpydFZPMGQtWC1tWE0xTFk1dFAwcEEtanA3bXBLQ0dFR0RNSnREa2tzS0dLY08zRF9iXzRYZTMwTFN3dnFGM1ptWm9PVTZidXc?oc=5",
-                         "fonte":  "Afya",
-                         "fontes":  [
-                                        "Afya"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T15:04:31.0000000+00:00",
-                         "tags":  [
-                                      "emergencia",
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  98.9,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "0bc85b608ef9",
-                         "titulo":  "São Paulo tem primeira morte por Mpox em 2026",
-                         "resumo":  "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segundo informa a Secretaria de Estado da Saúde de São Paulo. O paciente foi internado no Instituto de Infectologia Emílio Ribas no dia 24 de novembro e morreu no dia 11 de dezembro. Após a análise laboratorial, constatou-se que se tratava do vír...",
-                         "link":  "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
-                         "fonte":  "Agência Brasil · Saúde",
-                         "fontes":  [
-                                        "Agência Brasil · Saúde",
-                                        "Agência Brasil"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T11:40:00.0000000+00:00",
-                         "tags":  [
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Reels",
-                         "pontos":  96.2,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "39c09e4e150e",
-                         "titulo":  "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?",
-                         "resumo":  "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições uniformemente letais, mas afirma que essa caracterização não reflete adequadamente a evolução clínica documentada atualmente e recomenda avaliação individualizada de intervenções médicas e cirúrgicas em vez de retirada […] O post A Trissom...",
-                         "link":  "https://www.sbp.com.br/a-trissomia-18-sindrome-de-edwards-e-incompativel-com-a-vida/",
-                         "fonte":  "Sociedade Brasileira de Pediatria",
-                         "fontes":  [
-                                        "Sociedade Brasileira de Pediatria"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T11:25:01.0000000+00:00",
-                         "tags":  [
-                                      "pediatria",
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  96.2,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "23abd529f9b3",
-                         "titulo":  "Farmácia Popular terá remédio manipulado em versões pediátricas",
-                         "resumo":  "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
-                         "link":  "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/farmacia-popular-tera-remedio-manipulado-em-versoes-pediatricas.shtml",
-                         "fonte":  "Folha · Equilíbrio e Saúde",
-                         "fontes":  [
-                                        "Folha · Equilíbrio e Saúde"
-                                    ],
-                         "nivel":  2,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T14:34:00.0000000+00:00",
-                         "tags":  [
-                                      "pediatria",
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  90.9,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "5ac25e8e1f0d",
-                         "titulo":  "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste",
-                         "resumo":  "",
-                         "link":  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZm1SU0R2TEFEV3g1aGNNX3V2Q3dIcER2RnE0NFVpT0JrNUwwT2NyUWYxOWJXSmpaNl85eHhUSFNYMGVSOHJkbk91aE9HR1NQeGNPVG9GWnJ2aFFoSkpKTDBzbjNhRkFLUmRGUFA4WUp3THp6UXZmanphaUJTVURVZ0ttQ3pCSEZQVlp5UC1jR0gwQlpBUl85SUVJZTNMZXZ0NC1vR0U0NW5lYXJOUlJ4WGQtNVFYZjNMMzQ5a0hHd2xkcXBSaktn?oc=5",
-                         "fonte":  "UOL",
-                         "fontes":  [
-                                        "UOL"
-                                    ],
-                         "nivel":  2,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T12:30:00.0000000+00:00",
-                         "tags":  [
-                                      "emergencia",
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  90.8,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "31f4819897ea",
-                         "titulo":  "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
-                         "resumo":  "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas. Os profissionais têm experiência no atendimento a comunidades tradicionais e populações de áreas...",
-                         "link":  "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
-                         "fonte":  "Agência Brasil · Saúde",
-                         "fontes":  [
-                                        "Agência Brasil · Saúde",
-                                        "Agência Brasil"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-13T20:25:00.0000000+00:00",
-                         "tags":  [
-                                      "emergencia",
-                                      "pediatria",
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  90.6,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "5d64b9f3b1e5",
-                         "titulo":  "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio do sofrimento",
-                         "resumo":  "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para respirar e de uma sonda para se alimentar. Quando chegou ao Hospital Casa de Retiro São Francisco, em Salvador, em setembro, seu maior sonho era conseguir ficar 12 horas longe da ventilação mecânica. Leia mais (12/15/2026 - 04h00)",
-                         "link":  "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/pacientes-chegam-tarde-aos-cuidados-paliativos-e-perdem-chance-de-alivio-do-sofrimento.shtml",
-                         "fonte":  "Folha · Equilíbrio e Saúde",
-                         "fontes":  [
-                                        "Folha · Equilíbrio e Saúde"
-                                    ],
-                         "nivel":  2,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T07:00:00.0000000+00:00",
-                         "tags":  [
-                                      "emergencia",
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Reels",
-                         "pontos":  90.4,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "1062c5966339",
-                         "titulo":  "Novo tratamento preventivo para hemofilia A é aprovado pela Anvisa",
-                         "resumo":  "",
-                         "link":  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1hoTnNRVGZud01XdWYzbVlqR18taUh4R1ZBX0FYQ1U4Q2t1bGdYZU1yVVo3dS1jMXZWZ3VVdWdyNDlYek9NSWZoMmRQNnJTV3JEUXBKUnBuRHNqNHJNRkN2Q0ZFMVFIcG5FLVZyZkZ2LWZkTFlJTVQzSEZoS2NtNDdxZW1TRlA5NTdsU0Q3cVFpajkxaGhuTGROUVhSRWlzV1FGZEdESDJXcGcz?oc=5",
-                         "fonte":  "Afya",
-                         "fontes":  [
-                                        "Afya"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T15:44:48.0000000+00:00",
-                         "tags":  [
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Debate",
-                         "pontos":  89.4,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "3132185d0e9a",
-                         "titulo":  "Norte concentra médicos nas capitais, enquanto Sul e Sudeste têm maioria no interior",
-                         "resumo":  "Mais da metade dos médicos especialistas do Brasil (57%) e 46% dos generalistas atuam nas capitais . A concentração é mais desigual no Norte do país, onde há estados com praticamente todos os especialistas trabalhando na capital, enquanto no Sul e no Sudeste a maioria dos médicos atua no interior. Leia mais (12/15/2026 - 10h44)",
-                         "link":  "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/norte-concentra-medicos-nas-capitais-enquanto-sul-e-sudeste-tem-maioria-no-interior.shtml",
-                         "fonte":  "Folha · Equilíbrio e Saúde",
-                         "fontes":  [
-                                        "Folha · Equilíbrio e Saúde",
-                                        "Folha de S.Paulo"
-                                    ],
-                         "nivel":  2,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T13:44:00.0000000+00:00",
-                         "tags":  [
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  85.3,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "030dbbaf70bb",
-                         "titulo":  "Equipes da Força Nacional do SUS percorrem comunidades de Santarém para atender população afetada pelas queimadas",
-                         "resumo":  "",
-                         "link":  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNM3MweE1lYWtoSUluRU8zNF9JVGVzZk1BaENrcnZ3NjNUZkFtUFAwcXZWZWJpbThtV2JtaUVxRjZHU2NvWnlkNU5aVHoycXdnRExxZmRnWjhqbnN6QUhzYlNBWW1rUjZiVkVEYXFjeDczbG9KNmVGWkEtaXlDMkszam55N2xqT2Npb3NZQUhXTmVKVWZnMWxlbW5ZRWdGUUtFSUl2ZC1kOHhNOHNNUlRnYlRuT1pNdGFGeGlOY2h5cE9UanhfRUIwLWtPTms3aW9hOGc5Z3drdmJfLURUXzk4Q0JPaFIxeDZHQW1yRjkxWnlyTEFjOFpITGRqb0FreDBDQ01kSHdBX0pUM1k?oc=5",
-                         "fonte":  "Governo Federal (gov.br)",
-                         "fontes":  [
-                                        "Governo Federal (gov.br)"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-14T22:28:03.0000000+00:00",
-                         "tags":  [
-                                      "geral",
-                                      "emergencia"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  85,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "5f875009c2ab",
-                         "titulo":  "Redes de fast-food dos EUA reduzem porções diante do avanço dos remédios GLP-1",
-                         "resumo":  "Michael Donnelly-Boylen adora hambúrgueres, mas, desde que começou um tratamento com GLP-1, reduziu consideravelmente seu consumo, uma tendência cada vez mais comum entre os americanos. Leia mais (12/15/2026 - 10h36)",
-                         "link":  "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/redes-de-fast-food-dos-eua-reduzem-porcoes-diante-do-avanco-dos-remedios-glp-1.shtml",
-                         "fonte":  "Folha · Equilíbrio e Saúde",
-                         "fontes":  [
-                                        "Folha · Equilíbrio e Saúde"
-                                    ],
-                         "nivel":  2,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T13:36:00.0000000+00:00",
-                         "tags":  [
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  84.3,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "56a595876841",
-                         "titulo":  "Fiocruz Brasília e Ministério da Saúde lançam publicação sobre atenção psicossocial em desastres socioambientais",
-                         "resumo":  "",
-                         "link":  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY3I0cTRVT2NVQXRpdEd3NTFlcHRWQ0VaVkVpQnpPdUQxcjlxWmNPdW9KTTNWeFVpbnk5QXNlT3dZMzVfYnlEd0lWcmZsa2hhTGhSaTRTQkQwVzVReXFQM25qenFkMi1QTjNJc09aWXJnUlQtSm1VQUVIc3pQQm5BTklVYl9FcldVWmgwMFFIdGtxaVBFY1N4QzZHOWdKd3NUV0kxY0k4UzNVUzlHRHdBTlk4OXphUExyaWY5bVQxQW9QS19KRTlNdjJEQnlWSUFZQ3B4TXBaWGNYN29vY0VVZFp1X29BLUU?oc=5",
-                         "fonte":  "Fiocruz Brasília",
-                         "fontes":  [
-                                        "Fiocruz Brasília"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T14:52:45.0000000+00:00",
-                         "tags":  [
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  83.9,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "7a3d69698642",
-                         "titulo":  "Broncoaspiração eleva o risco de pneumonia em crianças",
-                         "resumo":  "",
-                         "link":  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQW5iWWFUbWMxYW1WMU5iaHZRbnBPNGViTkgxYlE4MlFIa3NYXzU2alp5NVF3NGJ0R0tSdTRIRnkzU29hbHBqdjZwZG9MR3Y4V0c3YlJXZ2RITGhIM3VDUGlDNW1WWThxUGQ4ZXNtX09ZVG9kQ1V6OG53cHpxQ3dPYU1IcHdfTE8wMi1JX0NoT09sVzdUVFE?oc=5",
-                         "fonte":  "Afya",
-                         "fontes":  [
-                                        "Afya"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-14T18:17:20.0000000+00:00",
-                         "tags":  [
-                                      "pediatria",
-                                      "clinica",
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  83.8,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "956d2af43443",
-                         "titulo":  "53% dos médicos são especialistas e desigualdades marcam a distribuição no Brasil",
-                         "resumo":  "",
-                         "link":  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1U5QVJ1OHFNX1FWeEs5ci1HdEZTRXNyQ1B4NHN4RzhrU3FCRWhDQUJmdUZTWGVyZ1k4blFaeFF1VXFxNjlWMHJJeC1yMFpvUS1uNjFSZzM0aUhReWY1YmNORldlUmNxN3NnbEhHY1AtWjh3ZkFkazhBNzBUVGNWOTdkbW1EZHVLanBaZUdxU2JvX2NTczBrMUc4VG5Ock5TUW5yV1lUOTJpbVhZdWRoU0JjTFd5NTg?oc=5",
-                         "fonte":  "Conselho Federal de Medicina",
-                         "fontes":  [
-                                        "Conselho Federal de Medicina"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T13:11:00.0000000+00:00",
-                         "tags":  [
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  82.8,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     },
-                     {
-                         "id":  "d3d357c16c68",
-                         "titulo":  "Mensagem",
-                         "resumo":  "",
-                         "link":  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVNCRXFCcVdOSE00UU5uSDdNaFNiQUJKVkdDMjdnRl95S1hXRkZQSVYxejdvSkpmRWE3VlNSRzg5VVVxdnJ0YUs3VkZxQVNoWUtNeWpiSmRtWHJuLWVxNS05NDUxZVRoMlFIc3V0b2pnalFia3QxY3dwSWlXUGFjTS1lWmVuQm5OTUdwTEEyODk2LUhxM1VJMXVGSTNtM0RxWWo0?oc=5",
-                         "fonte":  "Sociedade Brasileira de Pediatria",
-                         "fontes":  [
-                                        "Sociedade Brasileira de Pediatria"
-                                    ],
-                         "nivel":  1,
-                         "pais":  "BR",
-                         "data":  "2026-12-15T00:59:55.0000000+00:00",
-                         "tags":  [
-                                      "pediatria",
-                                      "geral"
-                                  ],
-                         "formato":  "Notícia rápida",
-                         "pontos":  82.1,
-                         "coletada":  "2026-12-15T16:34:22.1119513+00:00"
-                     }
-                 ]
+  "pauta": {
+    "data": "2026-12-15",
+    "atualizado": "2026-12-15T16:45:55.4499078+00:00",
+    "curadoria": "regras",
+    "destaques": [
+      {
+        "id": "136a9e5f10ea",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "fd0b552ae69d",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": null,
+        "gancho": ""
+      },
+      {
+        "id": "0bc85b608ef9",
+        "chamada": "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segund...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "39c09e4e150e",
+        "chamada": "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições...",
+        "por_que_importa": "",
+        "formato": null,
+        "gancho": ""
+      },
+      {
+        "id": "23abd529f9b3",
+        "chamada": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
+        "por_que_importa": "",
+        "formato": null,
+        "gancho": ""
+      }
+    ],
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "fd0b552ae69d",
+          "5ac25e8e1f0d",
+          "31f4819897ea",
+          "5d64b9f3b1e5"
+        ],
+        "ideias": [
+          {
+            "formato": null,
+            "ideia": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico"
+          },
+          {
+            "formato": null,
+            "ideia": "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste"
+          }
+        ]
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "39c09e4e150e",
+          "23abd529f9b3",
+          "7a3d69698642",
+          "d3d357c16c68"
+        ],
+        "ideias": [
+          {
+            "formato": null,
+            "ideia": "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?"
+          },
+          {
+            "formato": null,
+            "ideia": "Farmácia Popular terá remédio manipulado em versões pediátricas"
+          }
+        ]
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "136a9e5f10ea",
+          "0bc85b608ef9",
+          "1062c5966339",
+          "5f875009c2ab"
+        ],
+        "ideias": [
+          {
+            "formato": "Debate",
+            "ideia": "Anvisa aprova medicamento para hemofilia A com aplicação mensal"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "São Paulo tem primeira morte por Mpox em 2026"
+          }
+        ]
+      },
+      {
+        "tema": "Medicina e saúde no Brasil",
+        "resumo": "As notícias de medicina e saúde no brasil que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "3132185d0e9a",
+          "030dbbaf70bb",
+          "56a595876841",
+          "956d2af43443"
+        ],
+        "ideias": [
+          {
+            "formato": null,
+            "ideia": "Norte concentra médicos nas capitais, enquanto Sul e Sudeste têm maioria no interior"
+          },
+          {
+            "formato": null,
+            "ideia": "Equipes da Força Nacional do SUS percorrem comunidades de Santarém para atender população afetada pelas queimadas"
+          }
+        ]
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "136a9e5f10ea",
+      "titulo": "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS1U3RmJlRW8xVkZQVG5GbEIzVElENUlQNi10anhRd0MzVHVkdEFONG96TWc0dlo3T3FNMkl6QkdiaFA2eVNxT3ZKeU5FSzVPa2FHaWtBVF9RZXdBNVdLSG90dWlURGNUeU01MEwwRkFaaXhic0xnUVhTQzBTZ0ozS0FobFNsazd0cmVvSGI0RkdPNnVoY2JtaTFoMGFLbFBp?oc=5",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil",
+        "O GLOBO",
+        "Terra",
+        "UOL Notícias",
+        "Correio Braziliense",
+        "A TARDE"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T13:48:59.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 105.3,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "fd0b552ae69d",
+      "titulo": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2NQVzktVVRWMDNiOTZSRlpwQ0R3MGZpdTJPbm53Z1hTdGdGN2pIaGFLempqWTQ5bVZHUTA0T2VIaE44ZEJCN2RkTG1ycVVwSHRuR2dpTFZMZGg1TWpIaFJ0N0M4TDdnMUJuWkJ4d25OWFpydFZPMGQtWC1tWE0xTFk1dFAwcEEtanA3bXBLQ0dFR0RNSnREa2tzS0dLY08zRF9iXzRYZTMwTFN3dnFGM1ptWm9PVTZidXc?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T15:04:31.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 98.9,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "0bc85b608ef9",
+      "titulo": "São Paulo tem primeira morte por Mpox em 2026",
+      "resumo": "O estado de São Paulo confirmou a primeira morte por mpox em 2026. A vítima é um homem de 30 anos, que morava na cidade de São Paulo, com histórico de viagem ao exterior, segundo informa a Secretaria de Estado da Saúde de São Paulo. O paciente foi internado no Instituto de Infectologia Emílio Ribas no dia 24 de novembro e morreu no dia 11 de dezembro. Após a análise laboratorial, constatou-se que se tratava do vír...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T11:40:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 96.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "39c09e4e150e",
+      "titulo": "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?",
+      "resumo": "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições uniformemente letais, mas afirma que essa caracterização não reflete adequadamente a evolução clínica documentada atualmente e recomenda avaliação individualizada de intervenções médicas e cirúrgicas em vez de retirada […] O post A Trissom...",
+      "link": "https://www.sbp.com.br/a-trissomia-18-sindrome-de-edwards-e-incompativel-com-a-vida/",
+      "fonte": "Sociedade Brasileira de Pediatria",
+      "fontes": [
+        "Sociedade Brasileira de Pediatria"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T11:25:01.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 96.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "23abd529f9b3",
+      "titulo": "Farmácia Popular terá remédio manipulado em versões pediátricas",
+      "resumo": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/farmacia-popular-tera-remedio-manipulado-em-versoes-pediatricas.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T14:34:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.9,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "5ac25e8e1f0d",
+      "titulo": "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZm1SU0R2TEFEV3g1aGNNX3V2Q3dIcER2RnE0NFVpT0JrNUwwT2NyUWYxOWJXSmpaNl85eHhUSFNYMGVSOHJkbk91aE9HR1NQeGNPVG9GWnJ2aFFoSkpKTDBzbjNhRkFLUmRGUFA4WUp3THp6UXZmanphaUJTVURVZ0ttQ3pCSEZQVlp5UC1jR0gwQlpBUl85SUVJZTNMZXZ0NC1vR0U0NW5lYXJOUlJ4WGQtNVFYZjNMMzQ5a0hHd2xkcXBSaktn?oc=5",
+      "fonte": "UOL",
+      "fontes": [
+        "UOL"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T12:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.8,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "31f4819897ea",
+      "titulo": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
+      "resumo": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas. Os profissionais têm experiência no atendimento a comunidades tradicionais e populações de áreas...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-13T20:25:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.6,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "5d64b9f3b1e5",
+      "titulo": "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio do sofrimento",
+      "resumo": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para respirar e de uma sonda para se alimentar. Quando chegou ao Hospital Casa de Retiro São Francisco, em Salvador, em setembro, seu maior sonho era conseguir ficar 12 horas longe da ventilação mecânica. Leia mais (12/15/2026 - 04h00)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/pacientes-chegam-tarde-aos-cuidados-paliativos-e-perdem-chance-de-alivio-do-sofrimento.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T07:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 90.4,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "1062c5966339",
+      "titulo": "Novo tratamento preventivo para hemofilia A é aprovado pela Anvisa",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1hoTnNRVGZud01XdWYzbVlqR18taUh4R1ZBX0FYQ1U4Q2t1bGdYZU1yVVo3dS1jMXZWZ3VVdWdyNDlYek9NSWZoMmRQNnJTV3JEUXBKUnBuRHNqNHJNRkN2Q0ZFMVFIcG5FLVZyZkZ2LWZkTFlJTVQzSEZoS2NtNDdxZW1TRlA5NTdsU0Q3cVFpajkxaGhuTGROUVhSRWlzV1FGZEdESDJXcGcz?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T15:44:48.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 89.4,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "3132185d0e9a",
+      "titulo": "Norte concentra médicos nas capitais, enquanto Sul e Sudeste têm maioria no interior",
+      "resumo": "Mais da metade dos médicos especialistas do Brasil (57%) e 46% dos generalistas atuam nas capitais . A concentração é mais desigual no Norte do país, onde há estados com praticamente todos os especialistas trabalhando na capital, enquanto no Sul e no Sudeste a maioria dos médicos atua no interior. Leia mais (12/15/2026 - 10h44)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/norte-concentra-medicos-nas-capitais-enquanto-sul-e-sudeste-tem-maioria-no-interior.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde",
+        "Folha de S.Paulo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T13:44:00.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 85.3,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "030dbbaf70bb",
+      "titulo": "Equipes da Força Nacional do SUS percorrem comunidades de Santarém para atender população afetada pelas queimadas",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNM3MweE1lYWtoSUluRU8zNF9JVGVzZk1BaENrcnZ3NjNUZkFtUFAwcXZWZWJpbThtV2JtaUVxRjZHU2NvWnlkNU5aVHoycXdnRExxZmRnWjhqbnN6QUhzYlNBWW1rUjZiVkVEYXFjeDczbG9KNmVGWkEtaXlDMkszam55N2xqT2Npb3NZQUhXTmVKVWZnMWxlbW5ZRWdGUUtFSUl2ZC1kOHhNOHNNUlRnYlRuT1pNdGFGeGlOY2h5cE9UanhfRUIwLWtPTms3aW9hOGc5Z3drdmJfLURUXzk4Q0JPaFIxeDZHQW1yRjkxWnlyTEFjOFpITGRqb0FreDBDQ01kSHdBX0pUM1k?oc=5",
+      "fonte": "Governo Federal (gov.br)",
+      "fontes": [
+        "Governo Federal (gov.br)"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-14T22:28:03.0000000+00:00",
+      "tags": [
+        "geral",
+        "emergencia"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 85.0,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "5f875009c2ab",
+      "titulo": "Redes de fast-food dos EUA reduzem porções diante do avanço dos remédios GLP-1",
+      "resumo": "Michael Donnelly-Boylen adora hambúrgueres, mas, desde que começou um tratamento com GLP-1, reduziu consideravelmente seu consumo, uma tendência cada vez mais comum entre os americanos. Leia mais (12/15/2026 - 10h36)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/redes-de-fast-food-dos-eua-reduzem-porcoes-diante-do-avanco-dos-remedios-glp-1.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T13:36:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.3,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "56a595876841",
+      "titulo": "Fiocruz Brasília e Ministério da Saúde lançam publicação sobre atenção psicossocial em desastres socioambientais",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY3I0cTRVT2NVQXRpdEd3NTFlcHRWQ0VaVkVpQnpPdUQxcjlxWmNPdW9KTTNWeFVpbnk5QXNlT3dZMzVfYnlEd0lWcmZsa2hhTGhSaTRTQkQwVzVReXFQM25qenFkMi1QTjNJc09aWXJnUlQtSm1VQUVIc3pQQm5BTklVYl9FcldVWmgwMFFIdGtxaVBFY1N4QzZHOWdKd3NUV0kxY0k4UzNVUzlHRHdBTlk4OXphUExyaWY5bVQxQW9QS19KRTlNdjJEQnlWSUFZQ3B4TXBaWGNYN29vY0VVZFp1X29BLUU?oc=5",
+      "fonte": "Fiocruz Brasília",
+      "fontes": [
+        "Fiocruz Brasília"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T14:52:45.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 83.9,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "7a3d69698642",
+      "titulo": "Broncoaspiração eleva o risco de pneumonia em crianças",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQW5iWWFUbWMxYW1WMU5iaHZRbnBPNGViTkgxYlE4MlFIa3NYXzU2alp5NVF3NGJ0R0tSdTRIRnkzU29hbHBqdjZwZG9MR3Y4V0c3YlJXZ2RITGhIM3VDUGlDNW1WWThxUGQ4ZXNtX09ZVG9kQ1V6OG53cHpxQ3dPYU1IcHdfTE8wMi1JX0NoT09sVzdUVFE?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-14T18:17:20.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 83.8,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "956d2af43443",
+      "titulo": "53% dos médicos são especialistas e desigualdades marcam a distribuição no Brasil",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1U5QVJ1OHFNX1FWeEs5ci1HdEZTRXNyQ1B4NHN4RzhrU3FCRWhDQUJmdUZTWGVyZ1k4blFaeFF1VXFxNjlWMHJJeC1yMFpvUS1uNjFSZzM0aUhReWY1YmNORldlUmNxN3NnbEhHY1AtWjh3ZkFkazhBNzBUVGNWOTdkbW1EZHVLanBaZUdxU2JvX2NTczBrMUc4VG5Ock5TUW5yV1lUOTJpbVhZdWRoU0JjTFd5NTg?oc=5",
+      "fonte": "Conselho Federal de Medicina",
+      "fontes": [
+        "Conselho Federal de Medicina"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T13:11:00.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 82.8,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "d3d357c16c68",
+      "titulo": "Mensagem",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVNCRXFCcVdOSE00UU5uSDdNaFNiQUJKVkdDMjdnRl95S1hXRkZQSVYxejdvSkpmRWE3VlNSRzg5VVVxdnJ0YUs3VkZxQVNoWUtNeWpiSmRtWHJuLWVxNS05NDUxZVRoMlFIc3V0b2pnalFia3QxY3dwSWlXUGFjTS1lWmVuQm5OTUdwTEEyODk2LUhxM1VJMXVGSTNtM0RxWWo0?oc=5",
+      "fonte": "Sociedade Brasileira de Pediatria",
+      "fontes": [
+        "Sociedade Brasileira de Pediatria"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T00:59:55.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 82.1,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    }
+  ]
 }
