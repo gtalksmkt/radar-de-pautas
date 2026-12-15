@@ -1,298 +1,299 @@
 {
   "pauta": {
     "data": "2026-12-15",
-    "atualizado": "2026-12-15T17:09:57.1833533+00:00",
+    "atualizado": "2026-12-15T17:11:38Z",
     "curadoria": "claude",
-    "curadoria_especialidades": "regras",
+    "curadoria_especialidades": "claude",
     "destaques": [
       {
-        "id": "0bc85b608ef9",
-        "chamada": "São Paulo confirma a primeira morte por mpox em 2026: homem de 30 anos com histórico de viagem",
-        "por_que_importa": "Um óbito por mpox em paciente jovem lembra que a doença segue circulando e exige suspeita clínica diante de lesões compatíveis e história de viagem. Vale revisar critérios de notificação e isolamento.",
+        "id": "136a9e5f10ea",
+        "chamada": "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
+        "por_que_importa": "Uma profilaxia com aplicação mensal pode mudar a adesão e a rotina de quem tem hemofilia A. Vale conhecer a novidade antes de o paciente perguntar.",
         "formato": "Reels",
-        "gancho": "Um homem de 30 anos morreu de mpox em São Paulo, a primeira morte do estado em 2026: você reconheceria o caso na sua porta de entrada?"
+        "gancho": "A Anvisa acaba de aprovar um medicamento para hemofilia A aplicado uma vez por mês."
+      },
+      {
+        "id": "94a29b4867fe",
+        "chamada": "AMIB publica diretrizes para avaliar o choque circulatório",
+        "por_que_importa": "Avaliar rápido o choque define conduta e prognóstico no pronto-socorro e na UTI. A diretriz da AMIB organiza essa avaliação à beira-leito.",
+        "formato": "Carrossel",
+        "gancho": "Card 1: Como a AMIB orienta avaliar o paciente em choque circulatório."
+      },
+      {
+        "id": "0bc85b608ef9",
+        "chamada": "São Paulo confirma a primeira morte por mpox em 2026",
+        "por_que_importa": "O caso, de um homem de 30 anos com histórico de viagem ao exterior, lembra que o mpox segue circulando e exige suspeita clínica.",
+        "formato": "Notícia rápida",
+        "gancho": "São Paulo confirmou a primeira morte por mpox de 2026: um homem de 30 anos, com histórico de viagem ao exterior."
       },
       {
         "id": "fd0b552ae69d",
         "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-        "por_que_importa": "A pressão arterial após o AVC isquêmico é alvo de decisão diária no pronto-socorro e na alta. O estudo reforça a importância do controle rigoroso na prevenção de novos eventos.",
-        "formato": "Carrossel",
-        "gancho": "Pós-AVC isquêmico: quanto mais intenso o controle da pressão, menos eventos cardiovasculares"
-      },
-      {
-        "id": "49d4c4bd2647",
-        "chamada": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
-        "por_que_importa": "Queimadas geram demanda de emergência com sintomas respiratórios e intoxicação em grande escala. O emergencista precisa reconhecer e manejar a exposição à fumaça em adultos e crianças.",
-        "formato": "Notícia rápida",
-        "gancho": "860 casos de intoxicação por fumaça em Santarém e três mortes sob investigação: o que o plantonista precisa saber."
-      },
-      {
-        "id": "136a9e5f10ea",
-        "chamada": "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
-        "por_que_importa": "A aprovação amplia as opções de profilaxia da hemofilia A com menos aplicações. O clínico deve conhecer a novidade para orientar pacientes e encaminhamentos.",
-        "formato": "Carrossel",
-        "gancho": "Hemofilia A: a Anvisa aprovou um medicamento preventivo com aplicação mensal."
-      },
-      {
-        "id": "39c09e4e150e",
-        "chamada": "Trissomia 18 é mesmo incompatível com a vida? A visão atual da pediatria",
-        "por_que_importa": "O relatório da AAP de 2025, comentado pela SBP, afirma que a descrição de T13 e T18 como condições uniformemente letais não reflete a evolução clínica documentada. Isso muda a conversa do pediatra com as famílias.",
+        "por_que_importa": "O estudo reforça a meta pressórica na prevenção secundária, tema do dia a dia de quem atende AVC no pronto-socorro e no ambulatório.",
         "formato": "Debate",
-        "gancho": "Durante anos se disse que a Síndrome de Edwards era incompatível com a vida: a literatura recente diz outra coisa?"
+        "gancho": "Depois de um AVC isquêmico, quão baixa deve ser a pressão arterial do seu paciente?"
+      },
+      {
+        "id": "4f569df6df89",
+        "chamada": "Bebê com milho de pipoca no pulmão se recupera na UTI após retirada do grão em SC",
+        "por_que_importa": "O caso do bebê vindo do Acre reacende o alerta sobre aspiração de corpo estranho e a orientação de alimentos seguros para cada idade.",
+        "formato": "Reels",
+        "gancho": "Um grão de milho de pipoca ficou uma semana no pulmão de um bebê: o que todo pai precisa saber."
       }
     ],
     "por_especialidade": {
       "emergencia": [
         {
           "id": "fd0b552ae69d",
-          "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-          "por_que_importa": "A pressão arterial após o AVC isquêmico é alvo de decisão diária no pronto-socorro e na alta. O estudo reforça a importância do controle rigoroso na prevenção de novos eventos.",
-          "formato": "Carrossel",
-          "gancho": "Pós-AVC isquêmico: quanto mais intenso o controle da pressão, menos eventos cardiovasculares"
-        },
-        {
-          "id": "5d64b9f3b1e5",
-          "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "64da289cf162",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
+          "chamada": "Controle pressórico intensivo reduz eventos após AVC isquêmico",
+          "por_que_importa": "Na alta do pronto-socorro, a meta pressórica faz parte da prevenção de um novo evento. Útil para quem conduz o AVC além da fase aguda.",
+          "formato": "Debate",
+          "gancho": "Qual meta de pressão você deixa anotada na alta do paciente com AVC isquêmico?"
         },
         {
           "id": "94a29b4867fe",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
+          "chamada": "AMIB publica diretrizes para avaliar o choque circulatório",
+          "por_que_importa": "Reconhecer o tipo de choque na sala de emergência orienta a ressuscitação nos primeiros minutos.",
+          "formato": "Carrossel",
+          "gancho": "Card 1: Choque circulatório na sala de emergência, o que a diretriz da AMIB recomenda avaliar."
         },
         {
-          "id": "5ac25e8e1f0d",
-          "chamada": "",
-          "por_que_importa": "",
+          "id": "9234e0514d88",
+          "chamada": "Solução salina resfriada na trombectomia melhora desfechos após AVC isquêmico",
+          "por_que_importa": "Novidade na fase endovascular do AVC isquêmico, que envolve o emergencista na seleção e no transporte do paciente.",
           "formato": "Notícia rápida",
-          "gancho": ""
+          "gancho": "Solução salina resfriada durante a trombectomia melhorou desfechos no AVC isquêmico."
+        },
+        {
+          "id": "49d4c4bd2647",
+          "chamada": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
+          "por_que_importa": "A exposição à fumaça de queimadas lota serviços de urgência e exige reconhecer precocemente os quadros respiratórios.",
+          "formato": "Reels",
+          "gancho": "Santarém já soma 860 casos de intoxicação por fumaça: como o emergencista deve se preparar."
+        },
+        {
+          "id": "0eddd87151b2",
+          "chamada": "Excessos das festas de fim de ano elevam risco de infarto",
+          "por_que_importa": "O período festivo costuma aumentar as visitas ao pronto-socorro; é hora de reforçar a orientação sobre sinais de alerta.",
+          "formato": "Reels",
+          "gancho": "Ceia, álcool e estresse: por que dezembro é época de atenção redobrada para o infarto."
         }
       ],
       "pediatria": [
         {
           "id": "39c09e4e150e",
-          "chamada": "Trissomia 18 é mesmo incompatível com a vida? A visão atual da pediatria",
-          "por_que_importa": "O relatório da AAP de 2025, comentado pela SBP, afirma que a descrição de T13 e T18 como condições uniformemente letais não reflete a evolução clínica documentada. Isso muda a conversa do pediatra com as famílias.",
-          "formato": "Debate",
-          "gancho": "Durante anos se disse que a Síndrome de Edwards era incompatível com a vida: a literatura recente diz outra coisa?"
-        },
-        {
-          "id": "e8706e764c7e",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "23abd529f9b3",
-          "chamada": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
+          "chamada": "Trissomia 18 é incompatível com a vida? O que mudou no relatório da AAP",
+          "por_que_importa": "A SBP destaca que a caracterização de letalidade uniforme não reflete a evolução clínica atual, o que muda o aconselhamento às famílias.",
+          "formato": "Opinião",
+          "gancho": "Chamar a trissomia 18 de incompatível com a vida ainda é correto?"
         },
         {
           "id": "4f569df6df89",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
+          "chamada": "Bebê com milho de pipoca no pulmão se recupera na UTI após retirada em SC",
+          "por_que_importa": "Aspiração de corpo estranho é emergência pediátrica e a prevenção é orientação do consultório.",
+          "formato": "Reels",
+          "gancho": "Um grão de milho ficou uma semana no pulmão de um bebê: o que orientar aos pais."
         },
         {
-          "id": "40b1fdec088d",
-          "chamada": "",
-          "por_que_importa": "",
+          "id": "23abd529f9b3",
+          "chamada": "Farmácia Popular terá remédio manipulado em versões pediátricas",
+          "por_que_importa": "O Ministério da Saúde prevê oferecer manipulados para crianças a partir do primeiro semestre de 2027, o que pode facilitar a dosagem pediátrica.",
           "formato": "Notícia rápida",
-          "gancho": ""
+          "gancho": "O Farmácia Popular vai oferecer medicamentos manipulados para crianças a partir de 2027."
+        },
+        {
+          "id": "a1aa9b1c51e8",
+          "chamada": "Antibiótico logo após o nascimento não muda desfechos em prematuros estáveis",
+          "por_que_importa": "Ensaio controlado não mostrou diferença em enterocolite necrosante, sepse tardia ou morte em prematuros extremos estáveis.",
+          "formato": "Carrossel",
+          "gancho": "Card 1: Antibiótico precoce em prematuro estável muda desfecho? O ensaio diz que não."
+        },
+        {
+          "id": "57e6de46eb1e",
+          "chamada": "Ritmo do ganho de peso na gravidez pode indicar riscos para o bebê",
+          "por_que_importa": "Estudo com 3.770 gestantes sugere que a velocidade do ganho de peso, além da quantidade, ajuda a identificar riscos para o bebê.",
+          "formato": "Carrossel",
+          "gancho": "Card 1: Não é só quanto, é com que velocidade a gestante ganha peso."
         }
       ],
       "clinica": [
         {
           "id": "136a9e5f10ea",
           "chamada": "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
-          "por_que_importa": "A aprovação amplia as opções de profilaxia da hemofilia A com menos aplicações. O clínico deve conhecer a novidade para orientar pacientes e encaminhamentos.",
-          "formato": "Carrossel",
-          "gancho": "Hemofilia A: a Anvisa aprovou um medicamento preventivo com aplicação mensal."
+          "por_que_importa": "A aprovação amplia opções de profilaxia e deve gerar dúvidas de pacientes no consultório.",
+          "formato": "Reels",
+          "gancho": "Hemofilia A agora tem uma opção de aplicação mensal aprovada pela Anvisa."
+        },
+        {
+          "id": "0bc85b608ef9",
+          "chamada": "São Paulo confirma a primeira morte por mpox em 2026",
+          "por_que_importa": "Homem de 30 anos com histórico de viagem ao exterior; o clínico precisa manter o mpox no diagnóstico diferencial.",
+          "formato": "Notícia rápida",
+          "gancho": "Primeira morte por mpox em 2026 em São Paulo: quando suspeitar."
+        },
+        {
+          "id": "5ac25e8e1f0d",
+          "chamada": "IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste",
+          "por_que_importa": "A notícia traz promessas de rastreamento por IA; vale discutir o que os resultados de teste significam na prática.",
+          "formato": "Debate",
+          "gancho": "Uma IA que prevê infarto 8 anos antes muda o rastreamento no consultório?"
         },
         {
           "id": "fd0b552ae69d",
           "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-          "por_que_importa": "A pressão arterial após o AVC isquêmico é alvo de decisão diária no pronto-socorro e na alta. O estudo reforça a importância do controle rigoroso na prevenção de novos eventos.",
+          "por_que_importa": "Reforça a importância da meta pressórica na prevenção secundária, rotina do clínico.",
           "formato": "Carrossel",
-          "gancho": "Pós-AVC isquêmico: quanto mais intenso o controle da pressão, menos eventos cardiovasculares"
+          "gancho": "Card 1: Pressão arterial após AVC isquêmico, o que o estudo mostra."
         },
         {
-          "id": "5d64b9f3b1e5",
-          "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "64da289cf162",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "0bc85b608ef9",
-          "chamada": "São Paulo confirma a primeira morte por mpox em 2026: homem de 30 anos com histórico de viagem",
-          "por_que_importa": "Um óbito por mpox em paciente jovem lembra que a doença segue circulando e exige suspeita clínica diante de lesões compatíveis e história de viagem. Vale revisar critérios de notificação e isolamento.",
-          "formato": "Reels",
-          "gancho": "Um homem de 30 anos morreu de mpox em São Paulo, a primeira morte do estado em 2026: você reconheceria o caso na sua porta de entrada?"
+          "id": "0fe26eb32aab",
+          "chamada": "Estudo investiga perfil imune e como suspender tratamento da leucemia mieloide crônica",
+          "por_que_importa": "Pesquisa sobre quais pacientes com LMC poderiam suspender o inibidor de tirosina quinase, tema de seguimento clínico.",
+          "formato": "Notícia rápida",
+          "gancho": "Dá para suspender o tratamento da leucemia mieloide crônica? Um estudo investiga quem pode."
         }
       ],
       "intensiva": [
         {
-          "id": "5d64b9f3b1e5",
-          "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "64da289cf162",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
           "id": "94a29b4867fe",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "e8706e764c7e",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
+          "chamada": "AMIB publica diretrizes para avaliar o choque circulatório",
+          "por_que_importa": "A diretriz da sociedade da própria especialidade orienta a avaliação do choque à beira-leito na UTI.",
+          "formato": "Carrossel",
+          "gancho": "Card 1: As diretrizes da AMIB para avaliar o choque circulatório."
         },
         {
           "id": "cb41a8c4717d",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
+          "chamada": "Quais as principais barreiras aos cuidados paliativos na UTI?",
+          "por_que_importa": "Identificar as barreiras é o primeiro passo para integrar paliação ao cuidado do paciente crítico.",
+          "formato": "Debate",
+          "gancho": "O que impede a sua UTI de oferecer cuidados paliativos mais cedo?"
+        },
+        {
+          "id": "5d64b9f3b1e5",
+          "chamada": "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio do sofrimento",
+          "por_que_importa": "Reportagem sobre o encaminhamento tardio, que dialoga com a decisão sobre suporte avançado na UTI.",
+          "formato": "Opinião",
+          "gancho": "Quando o paciente chega tarde demais aos cuidados paliativos, de quem é a responsabilidade?"
+        },
+        {
+          "id": "572be470b791",
+          "chamada": "Sedação inalatória na insuficiência respiratória aguda",
+          "por_que_importa": "Artigo da JAMA Network sobre sedação contínua em ventilação mecânica na insuficiência respiratória hipoxêmica aguda ou SDRA.",
+          "formato": "Carrossel",
+          "gancho": "Card 1: Sedação inalatória no paciente com SDRA, o que a JAMA discute."
+        },
+        {
+          "id": "5119465e7532",
+          "chamada": "48,5% dos médicos de UTI relatam esgotamento emocional elevado",
+          "por_que_importa": "Pesquisa mostra o peso emocional do trabalho na terapia intensiva, tema que toca toda a equipe.",
+          "formato": "Opinião",
+          "gancho": "Quase metade dos intensivistas relata esgotamento emocional elevado."
         }
       ]
     },
     "temas_semana": [
       {
-        "tema": "Mpox volta ao radar",
-        "resumo": "São Paulo confirmou a primeira morte por mpox em 2026, o Rio de Janeiro soma três óbitos e a família do cineasta Caio Vieira atribui a morte a uma reação imune rara após a infecção. O Ministério da Saúde recebeu 25 mil doses da vacina para o SUS.",
+        "tema": "Queimadas em Santarém e a resposta do SUS",
+        "resumo": "A cidade do oeste do Pará soma 860 casos de intoxicação por fumaça e investiga 3 mortes. A Força Nacional do SUS enviou 34 profissionais, totalizando 44 pessoas na missão.",
         "ids": [
-          "0bc85b608ef9",
-          "c9f320d817e1",
-          "6a23f7fbce62",
-          "7cbe11c17f54"
+          "49d4c4bd2647",
+          "030dbbaf70bb",
+          "ff5de4c05ebe",
+          "31f4819897ea"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "Em 60 segundos: o que o médico precisa lembrar sobre mpox agora que os óbitos voltaram ao noticiário."
+            "ideia": "Mostre como reconhecer rapidamente a intoxicação por fumaça no pronto atendimento."
           },
           {
             "formato": "Carrossel",
-            "ideia": "Mpox: vacina chegando ao SUS, quem é o público e o que se sabe sobre complicações graves."
+            "ideia": "Monte um passo a passo do atendimento a vítimas de queimadas em desastres."
           }
         ],
-        "especialidade": ""
+        "especialidade": "emergencia"
       },
       {
-        "tema": "Queimadas e intoxicação por fumaça em Santarém",
-        "resumo": "Santarém, no Pará, registra centenas de casos de intoxicação por fumaça, com mortes em investigação. A Força Nacional do SUS ampliou o efetivo na região para apoiar o atendimento.",
+        "tema": "Aspiração de corpo estranho em crianças",
+        "resumo": "O bebê do Acre com milho de pipoca no pulmão foi transferido a Santa Catarina e se recupera na UTI após a retirada do grão. A Afya também destaca que a broncoaspiração eleva o risco de pneumonia em crianças.",
         "ids": [
-          "49d4c4bd2647",
-          "7c8944185151",
-          "31f4819897ea",
-          "ebcd9c43f5ab"
+          "e8706e764c7e",
+          "4f569df6df89",
+          "a8a28be6dd2d",
+          "7a3d69698642"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "Intoxicação por fumaça no pronto-socorro: o que avaliar e quando preocupar."
+            "ideia": "Explique aos pais quais alimentos oferecem risco de engasgo em cada idade."
           },
           {
             "formato": "Debate",
-            "ideia": "Como o SUS deve se preparar para emergências de saúde causadas por queimadas?"
+            "ideia": "Discuta quando suspeitar de corpo estranho em vias aéreas na criança com sintomas persistentes."
           }
         ],
-        "especialidade": ""
+        "especialidade": "pediatria"
       },
       {
-        "tema": "Onde estão os médicos do Brasil",
-        "resumo": "Estudo do CFM mostra que 53% dos médicos são especialistas e que mais da metade deles atua nas capitais. O Norte concentra apenas 4% dos especialistas do país.",
+        "tema": "Mpox volta ao noticiário",
+        "resumo": "São Paulo confirmou a primeira morte por mpox em 2026, de um homem de 30 anos com histórico de viagem. A família do cineasta Caio Vieira atribuiu a morte a uma reação rara do sistema imunológico desencadeada por mpox.",
+        "ids": [
+          "0bc85b608ef9",
+          "4aa21fd3be05",
+          "6a23f7fbce62"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Resuma o caso de SP e a importância de manter o mpox no diagnóstico diferencial."
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Dez respostas que a medicina já tem sobre o mpox."
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Cuidados paliativos e o paciente crítico",
+        "resumo": "Reportagem mostra pacientes que chegam tarde aos cuidados paliativos. Um artigo discute as barreiras à paliação na UTI e uma pesquisa aponta 48,5% de médicos de UTI com esgotamento emocional elevado.",
+        "ids": [
+          "5d64b9f3b1e5",
+          "cb41a8c4717d",
+          "5119465e7532"
+        ],
+        "ideias": [
+          {
+            "formato": "Debate",
+            "ideia": "Quais barreiras impedem a paliação precoce na sua UTI?"
+          },
+          {
+            "formato": "Opinião",
+            "ideia": "Por que o cuidado de quem cuida precisa entrar na pauta da terapia intensiva."
+          }
+        ],
+        "especialidade": "intensiva"
+      },
+      {
+        "tema": "Distribuição dos médicos no Brasil",
+        "resumo": "Estudo do CFM mostra que 53% dos médicos são especialistas e que 57% dos especialistas atuam nas capitais. A desigualdade é maior no Norte, que concentra apenas 4% dos especialistas do país.",
         "ids": [
           "956d2af43443",
           "3132185d0e9a",
-          "192a91c947f8",
-          "a9d21e3026c0"
+          "a9d21e3026c0",
+          "192a91c947f8"
         ],
         "ideias": [
           {
             "formato": "Opinião",
-            "ideia": "A má distribuição de médicos é um problema de formação, de salário ou de infraestrutura?"
+            "ideia": "Reflita sobre o que levaria o médico a atuar no interior e no Norte do país."
           },
           {
             "formato": "Carrossel",
-            "ideia": "Os números da demografia médica brasileira: capitais, interior e a distância do Norte."
+            "ideia": "Mostre em números como se distribuem os especialistas pelas regiões brasileiras."
           }
         ],
-        "especialidade": ""
-      },
-      {
-        "tema": "AVC isquêmico: pressão e trombectomia",
-        "resumo": "Dois estudos divulgados esta semana tratam do AVC isquêmico: o controle pressórico intensivo reduz eventos cardiovasculares e a solução salina resfriada na trombectomia melhora desfechos.",
-        "ids": [
-          "fd0b552ae69d",
-          "9234e0514d88"
-        ],
-        "ideias": [
-          {
-            "formato": "Reels",
-            "ideia": "Pós-AVC: por que o alvo de pressão importa depois da fase aguda."
-          },
-          {
-            "formato": "Debate",
-            "ideia": "Resfriar durante a trombectomia: promessa ou mudança de prática?"
-          }
-        ],
-        "especialidade": ""
-      },
-      {
-        "tema": "Pediatria: infecções respiratórias e neonatologia",
-        "resumo": "Crianças hospitalizadas por VSR têm mais episódios de sibilância no ano seguinte, a broncoaspiração eleva o risco de pneumonia, e um ensaio não encontrou benefício de antibiótico precoce em prematuros estáveis.",
-        "ids": [
-          "817ad6da963a",
-          "7a3d69698642",
-          "a1aa9b1c51e8"
-        ],
-        "ideias": [
-          {
-            "formato": "Reels",
-            "ideia": "Criança que internou por VSR e sibila depois: o que esperar no seguimento."
-          },
-          {
-            "formato": "Carrossel",
-            "ideia": "Antibiótico logo após o nascimento em prematuros estáveis: o que o ensaio mostrou."
-          }
-        ],
-        "especialidade": ""
+        "especialidade": "geral"
       }
     ]
   },
@@ -323,69 +324,25 @@
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "fd0b552ae69d",
-      "titulo": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+      "id": "94a29b4867fe",
+      "titulo": "AMIB publica diretrizes para avaliar o choque circulatório",
       "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2NQVzktVVRWMDNiOTZSRlpwQ0R3MGZpdTJPbm53Z1hTdGdGN2pIaGFLempqWTQ5bVZHUTA0T2VIaE44ZEJCN2RkTG1ycVVwSHRuR2dpTFZMZGg1TWpIaFJ0N0M4TDdnMUJuWkJ4d25OWFpydFZPMGQtWC1tWE0xTFk1dFAwcEEtanA3bXBLQ0dFR0RNSnREa2tzS0dLY08zRF9iXzRYZTMwTFN3dnFGM1ptWm9PVTZidXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVS11ZnViamRJSHM3X0hlY3N2SkUtZUoyM1FHRVozZ2IyX282b0NhUlJweXVDRGVyWDNsQW9rUlFmdGpWUWxfWEZzY1lFSHExSVR2azV6ZWVpYkVaYnk3NzhZdUtOcmk2WERJZGVwS3JNaFJHOXpxby1XNWQ1Z1V4NmIwVFd2eVpwNnRlcGhfTUpON0dZZVZzQVhOWHpCOEVzeC1jMzZR?oc=5",
       "fonte": "Afya",
       "fontes": [
         "Afya"
       ],
       "nivel": 1,
       "pais": "BR",
-      "data": "2026-12-15T15:04:31.0000000+00:00",
+      "data": "2026-12-14T16:36:23.0000000+00:00",
       "tags": [
         "emergencia",
         "clinica",
+        "intensiva",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 98.9,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "5d64b9f3b1e5",
-      "titulo": "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio do sofrimento",
-      "resumo": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para respirar e de uma sonda para se alimentar. Quando chegou ao Hospital Casa de Retiro São Francisco, em Salvador, em setembro, seu maior sonho era conseguir ficar 12 horas longe da ventilação mecânica. Leia mais (12/15/2026 - 04h00)",
-      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/pacientes-chegam-tarde-aos-cuidados-paliativos-e-perdem-chance-de-alivio-do-sofrimento.shtml",
-      "fonte": "Folha · Equilíbrio e Saúde",
-      "fontes": [
-        "Folha · Equilíbrio e Saúde"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-15T07:00:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "clinica",
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 98.4,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "64da289cf162",
-      "titulo": "Cacique Raoni morre por choque séptico e insuficiência renal",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0REZ0JjRFBXNmYxZF9WRFpGZzdlekNuSkp2ZzU3VzNFbGlBTmRxTlVsUkxfa2Fqbi1mSTdDZWo3ZjN1OE5TMGJ2R3VIb0JkOUZZQ2hSaDJpenZBdjU2U0p5WVNieDRpOFRpYV8yU3JPdzF1RXlrWU9PYVhYSlpQWGViQV9QWDAyQkpWSngwdTlaRG8xNnQ2ZEFmUDRQeXZH?oc=5",
-      "fonte": "Jornal Brasil em Folhas",
-      "fontes": [
-        "Jornal Brasil em Folhas",
-        "FOLHAMAX"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-14T22:29:04.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "clinica",
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 96.4,
+      "pontos": 94.1,
       "coletada": "2026-12-15T17:09:57.1833533+00:00"
     },
     {
@@ -410,130 +367,25 @@
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "39c09e4e150e",
-      "titulo": "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?",
-      "resumo": "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições uniformemente letais, mas afirma que essa caracterização não reflete adequadamente a evolução clínica documentada atualmente e recomenda avaliação individualizada de intervenções médicas e cirúrgicas em vez de retirada […] O post A Trissom...",
-      "link": "https://www.sbp.com.br/a-trissomia-18-sindrome-de-edwards-e-incompativel-com-a-vida/",
-      "fonte": "Sociedade Brasileira de Pediatria",
-      "fontes": [
-        "Sociedade Brasileira de Pediatria"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-15T11:25:01.0000000+00:00",
-      "tags": [
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 95.7,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "94a29b4867fe",
-      "titulo": "AMIB publica diretrizes para avaliar o choque circulatório",
+      "id": "fd0b552ae69d",
+      "titulo": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
       "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVS11ZnViamRJSHM3X0hlY3N2SkUtZUoyM1FHRVozZ2IyX282b0NhUlJweXVDRGVyWDNsQW9rUlFmdGpWUWxfWEZzY1lFSHExSVR2azV6ZWVpYkVaYnk3NzhZdUtOcmk2WERJZGVwS3JNaFJHOXpxby1XNWQ1Z1V4NmIwVFd2eVpwNnRlcGhfTUpON0dZZVZzQVhOWHpCOEVzeC1jMzZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2NQVzktVVRWMDNiOTZSRlpwQ0R3MGZpdTJPbm53Z1hTdGdGN2pIaGFLempqWTQ5bVZHUTA0T2VIaE44ZEJCN2RkTG1ycVVwSHRuR2dpTFZMZGg1TWpIaFJ0N0M4TDdnMUJuWkJ4d25OWFpydFZPMGQtWC1tWE0xTFk1dFAwcEEtanA3bXBLQ0dFR0RNSnREa2tzS0dLY08zRF9iXzRYZTMwTFN3dnFGM1ptWm9PVTZidXc?oc=5",
       "fonte": "Afya",
       "fontes": [
         "Afya"
       ],
       "nivel": 1,
       "pais": "BR",
-      "data": "2026-12-14T16:36:23.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "clinica",
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 94.1,
-      "coletada": "2026-12-15T17:09:57.1833533+00:00"
-    },
-    {
-      "id": "e8706e764c7e",
-      "titulo": "O que se sabe sobre o bebê que engasgou com milho de pipoca no Acre e está na UTI",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSUdBdDREdDVDNVVFMUZER1dqRjkxRldUaEp5ZFVKcmpxZHBadFNzaFRHNndfYVlWcFl0VnhZX3NYVzM1b1VaUXU2ZkFjTGlmaWYwT0xfRjhGY1Zyc01FR0xCQm9aZVhsblE1Y1pBUG9vbkRkREI5bkFab2xzZTZ0TG9fRVQtRmNDWWgzQ0Z5WktTQnVLUFR5dFdoV1Q2aDhSVk1KSHVYQXpGcGw1SHlwWGpuMGd5Unhtb05SVE9fZWx4OVF4a3BzMGVabWpmVEJOWTVJQ1VrbHNYdkVCUnREN2VEeUhBazJmQ21MX2RPNjRhRlVzNWcyZ2tiYTlIRWdycTg1TC1wZw?oc=5",
-      "fonte": "Terra",
-      "fontes": [
-        "Terra"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-15T15:47:00.0000000+00:00",
-      "tags": [
-        "pediatria",
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 91.4,
-      "coletada": "2026-12-15T17:09:57.1833533+00:00"
-    },
-    {
-      "id": "23abd529f9b3",
-      "titulo": "Farmácia Popular terá remédio manipulado em versões pediátricas",
-      "resumo": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
-      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/farmacia-popular-tera-remedio-manipulado-em-versoes-pediatricas.shtml",
-      "fonte": "Folha · Equilíbrio e Saúde",
-      "fontes": [
-        "Folha · Equilíbrio e Saúde"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-15T14:34:00.0000000+00:00",
-      "tags": [
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 90.3,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "5ac25e8e1f0d",
-      "titulo": "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZm1SU0R2TEFEV3g1aGNNX3V2Q3dIcER2RnE0NFVpT0JrNUwwT2NyUWYxOWJXSmpaNl85eHhUSFNYMGVSOHJkbk91aE9HR1NQeGNPVG9GWnJ2aFFoSkpKTDBzbjNhRkFLUmRGUFA4WUp3THp6UXZmanphaUJTVURVZ0ttQ3pCSEZQVlp5UC1jR0gwQlpBUl85SUVJZTNMZXZ0NC1vR0U0NW5lYXJOUlJ4WGQtNVFYZjNMMzQ5a0hHd2xkcXBSaktn?oc=5",
-      "fonte": "UOL",
-      "fontes": [
-        "UOL"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-15T12:30:00.0000000+00:00",
+      "data": "2026-12-15T15:04:31.0000000+00:00",
       "tags": [
         "emergencia",
         "clinica",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 90.2,
+      "pontos": 98.9,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "cb41a8c4717d",
-      "titulo": "Quais as principais barreiras aos cuidados paliativos na UTI?",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFBhbkRoT0IzZjBnLTg3MmRCMGVqclRuMGlwZ0dfeVY1LWQ4MzVJVGYtc2hMMlRIdW9RNXVFWUhENGgwTTc4M1ZLSFByWVpodm8wSDFyaTU0YnF3SDFFTWQxZnVlMVhDalY3YXY4dVRhVHFaTWFqNldscFRQaDR3TnZydFBTRzd0TzdMa2ZLekM3dVhXYzBPaTF2ZlhST0hXVXRoUE91emJ3Qzg?oc=5",
-      "fonte": "Afya",
-      "fontes": [
-        "Afya"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-15T12:04:47.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 90.2,
-      "coletada": "2026-12-15T17:09:57.1833533+00:00"
     },
     {
       "id": "4f569df6df89",
@@ -557,25 +409,24 @@
       "coletada": "2026-12-15T17:09:57.1833533+00:00"
     },
     {
-      "id": "40b1fdec088d",
-      "titulo": "Dose certa: SUS terá medicamentos líquidos manipulados para crianças",
+      "id": "9234e0514d88",
+      "titulo": "Solução salina resfriada na trombectomia melhora desfechos após AVC isquêmico",
       "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeUxTbml6bGptTVhzOEMyMXBpTEVKTWhDaGo1RFRpRlY2Uk51MUNxbXRwZ1BISlc3Rkh6RzRRUzE1YVdlT1dlSGNCSVBmbkpwVWFmTVN6SzkwQ1FBVVJRaEhMVGo1Q1k3X0t5elNFZzE0aFNDZGZsQVlBZGtjMlEtS25CNEZmRFZFeWd4aDlET3hMdGZRZDJ2TTROLWpRbkFxRXc?oc=5",
-      "fonte": "Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNXzZiTTV3RDE0SnFTS2pSMHd5a2dQZlhhd3NQYkNEeXZxbU1IS3dSdFJNNFNqTnBMRjZQbl9yREVCaWdfdEdURFBxaENxLVl0cDU2dG5tWmhMSVdNR2dMLUJUWG5YWnhZNTZja09ETlA2WXFNM0p4UTFFUFVpa29vQ3lRVnY3UFhTazFpWmJvQ0pNRzBEUVpFSVl4YVhIVU9SSXVsdHhhSU5IeXY4WjVzdFhZSEpHQQ?oc=5",
+      "fonte": "Afya",
       "fontes": [
-        "Metrópoles"
+        "Afya"
       ],
-      "nivel": 2,
+      "nivel": 1,
       "pais": "BR",
-      "data": "2026-12-15T16:54:00.0000000+00:00",
+      "data": "2026-12-14T15:31:55.0000000+00:00",
       "tags": [
-        "geral",
-        "pediatria",
-        "clinica"
+        "emergencia",
+        "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 89.0,
-      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+      "pontos": 80.6,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
       "id": "49d4c4bd2647",
@@ -598,23 +449,65 @@
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "3132185d0e9a",
-      "titulo": "Norte concentra médicos nas capitais, enquanto Sul e Sudeste têm maioria no interior",
-      "resumo": "Mais da metade dos médicos especialistas do Brasil (57%) e 46% dos generalistas atuam nas capitais . A concentração é mais desigual no Norte do país, onde há estados com praticamente todos os especialistas trabalhando na capital, enquanto no Sul e no Sudeste a maioria dos médicos atua no interior. Leia mais (12/15/2026 - 10h44)",
-      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/norte-concentra-medicos-nas-capitais-enquanto-sul-e-sudeste-tem-maioria-no-interior.shtml",
-      "fonte": "Folha · Equilíbrio e Saúde",
+      "id": "0eddd87151b2",
+      "titulo": "Excessos nas festas de fim de ano elevam risco de infarto e acendem alerta médico",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQV085cXVad2pIeFdVSWhrZTIyNkVROVpsWk9XNG5CcGJEVG9sYlBPdVNxbTlEeEx2ZlFZUV9KWkE1TmYzZ3hvSHUzTjRFWUczWV9vOHNGTGZCNmtidzA5SjU4QUFWVG5FQUdLSG5BcDNWdG9xc1dGZVhvbThtNmI4RGFUQ1dsMUd5LXVxNUgtRjd1LTlLRzhvamRuQXdQMFY2Vm1HYThlN3lKeG05ak1OQjFtdWJDLWZZUmx0Wl9EN0dHemcybE50bGZ5VjJvOVpHSmpkTWZzOWFBZEtSZzRTblZWT3diMkdQMW5yOGRSUUNpSF80akZwWWhvTnZrZG5GY0MwbkhFYmlVZ1l50gGbAkFVX3lxTE85eC1nQ1pUVlhSUDhiZC1tTWN1S3BuM0NtaXQ3dktMTTl3NWcyWXlPYjdBcmJIeDJySHYxLXROM25sRGF2WTMxNnM0YkZiNHRRVjhVX2k0RkIxNlhITzdQWnk4UWp3YkJKbURuRFVWNTZfY1I5Q2lELU8tdHc4MTFtS2ZWdkZLcU1QQ3BjVkRpZVBUX254YUZVUHZzVktVNHpVZDRIYnhnZHlDSUxGSXF6YjhyWGY1VWM3cTlITnFtRjljMHBsb1N5OWV2b0UxRFo0dHl1UGFUZk9BSnI1NnNjQ29pMnV2V01aTFN3SWJ1Tzc3a0ZrZ3otWHpZMGg5ZlJzTFRGTWFiazVMZmhLenJGZW9JQUVwc2pQUmM?oc=5",
+      "fonte": "G1",
       "fontes": [
-        "Folha · Equilíbrio e Saúde",
-        "Folha de S.Paulo"
+        "G1"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-15T13:44:00.0000000+00:00",
+      "data": "2026-12-15T11:46:17.0000000+00:00",
       "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 85.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "39c09e4e150e",
+      "titulo": "A Trissomia 18 (Síndrome de Edwards) é incompatível com a vida?",
+      "resumo": "O relatório clínico da American Academy of Pediatrics, publicado em 2025, reconhece que a Trissomia 13 (T13) e a Trissomia 18 (T18) foram historicamente descritas como condições uniformemente letais, mas afirma que essa caracterização não reflete adequadamente a evolução clínica documentada atualmente e recomenda avaliação individualizada de intervenções médicas e cirúrgicas em vez de retirada […] O post A Trissom...",
+      "link": "https://www.sbp.com.br/a-trissomia-18-sindrome-de-edwards-e-incompativel-com-a-vida/",
+      "fonte": "Sociedade Brasileira de Pediatria",
+      "fontes": [
+        "Sociedade Brasileira de Pediatria"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T11:25:01.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 85.3,
+      "pontos": 95.7,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "23abd529f9b3",
+      "titulo": "Farmácia Popular terá remédio manipulado em versões pediátricas",
+      "resumo": "O Ministério da Saúde prevê começar a oferecer medicamentos manipulados para crianças pelo Programa Farmácia Popular no primeiro semestre de 2027. Leia mais (12/15/2026 - 11h34)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/farmacia-popular-tera-remedio-manipulado-em-versoes-pediatricas.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T14:34:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.3,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
@@ -641,6 +534,258 @@
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
+      "id": "57e6de46eb1e",
+      "titulo": "Ritmo do ganho de peso na gravidez pode indicar riscos para o bebê",
+      "resumo": "Não é só a quantidade de quilos que a mulher ganha na gravidez que importa: a velocidade com que isso acontece também pode ajudar a identificar riscos para a saúde do bebê. Um estudo com 3.770 gestantes acompanhadas em duas cidades do interior de São Paulo constatou que o ganho de peso abaixo do esperado […] The post Ritmo do ganho de peso na gravidez pode indicar riscos para o bebê appeared first on Medicina S/A .",
+      "link": "https://medicinasa.com.br/peso-gravidez-riscos/",
+      "fonte": "Medicina S/A",
+      "fontes": [
+        "Medicina S/A",
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-14T08:04:50.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 79.7,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "5ac25e8e1f0d",
+      "titulo": "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZm1SU0R2TEFEV3g1aGNNX3V2Q3dIcER2RnE0NFVpT0JrNUwwT2NyUWYxOWJXSmpaNl85eHhUSFNYMGVSOHJkbk91aE9HR1NQeGNPVG9GWnJ2aFFoSkpKTDBzbjNhRkFLUmRGUFA4WUp3THp6UXZmanphaUJTVURVZ0ttQ3pCSEZQVlp5UC1jR0gwQlpBUl85SUVJZTNMZXZ0NC1vR0U0NW5lYXJOUlJ4WGQtNVFYZjNMMzQ5a0hHd2xkcXBSaktn?oc=5",
+      "fonte": "UOL",
+      "fontes": [
+        "UOL"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T12:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "0fe26eb32aab",
+      "titulo": "Estudo investiga perfil imune e como suspender tratamento da leucemia mieloide crônica",
+      "resumo": "A leucemia mieloide crônica (LMC) está associada, na maioria dos casos, a uma alteração genética conhecida como cromossomo Filadélfia, que resulta na formação do gene BCR-ABL1 e leva à produção excessiva de células da linhagem mieloide. O tratamento é frequentemente realizado com inibidores de tirosina quinase (ITQ), medicamentos fornecidos pelo Sistema Único de Saúde (SUS) […] The post Estudo investiga perfil imu...",
+      "link": "https://medicinasa.com.br/perfil-imune-leucemia/",
+      "fonte": "Medicina S/A",
+      "fontes": [
+        "Medicina S/A"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T08:07:55.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 81.0,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "cb41a8c4717d",
+      "titulo": "Quais as principais barreiras aos cuidados paliativos na UTI?",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFBhbkRoT0IzZjBnLTg3MmRCMGVqclRuMGlwZ0dfeVY1LWQ4MzVJVGYtc2hMMlRIdW9RNXVFWUhENGgwTTc4M1ZLSFByWVpodm8wSDFyaTU0YnF3SDFFTWQxZnVlMVhDalY3YXY4dVRhVHFaTWFqNldscFRQaDR3TnZydFBTRzd0TzdMa2ZLekM3dVhXYzBPaTF2ZlhST0hXVXRoUE91emJ3Qzg?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-15T12:04:47.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.2,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
+      "id": "5d64b9f3b1e5",
+      "titulo": "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio do sofrimento",
+      "resumo": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para respirar e de uma sonda para se alimentar. Quando chegou ao Hospital Casa de Retiro São Francisco, em Salvador, em setembro, seu maior sonho era conseguir ficar 12 horas longe da ventilação mecânica. Leia mais (12/15/2026 - 04h00)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/pacientes-chegam-tarde-aos-cuidados-paliativos-e-perdem-chance-de-alivio-do-sofrimento.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T07:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 98.4,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "572be470b791",
+      "titulo": "Inhaled Sedation in Acute Respiratory Failure",
+      "resumo": "Critically ill patients receiving invasive mechanical ventilation for acute hypoxemic respiratory failure or acute respiratory distress syndrome often require continuous sedation to ensure comfort, facilitate lung-protective ventilation, and prevent self-inflicted lung injury. However, conventional intravenous sedatives carry a high burden of adverse events: benzodiazepines are linked to delirium and coma, propofo...",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2855467",
+      "fonte": "JAMA Network",
+      "fontes": [
+        "JAMA Network"
+      ],
+      "nivel": 1,
+      "pais": "INT",
+      "data": "2026-12-15T00:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 71.6,
+      "coletada": "2026-12-15T16:45:55.4499078+00:00"
+    },
+    {
+      "id": "5119465e7532",
+      "titulo": "48,5% dos médicos de UTI relatam esgotamento emocional elevado, aponta pesquisa",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTDJGNklicnF0dnVObXpHeUp3ay1mZ0cxb201OHBxMGdRbk02aGxJYlpRQWtpMDNDTjczaHdpZlQxb0VuazJiek40emdlWEF5LVhkUjF4cm5SZ2FvN0dSU2FSWkQ5TnlyZl9uaE9LMkFZOS05VW9HclJMTVQ4dXZhQUtBWV9ETHdsamxmQkZBQm5paEtDdVNhQnZjaUw0eHNtUzFTRnFZbnVCTXB5b0oteXBmRG1kSTJJcnlhNHQ5bml3QWVZeTNHZXFGS3hmcTI4ZUtTZEJn?oc=5",
+      "fonte": "Estadão",
+      "fontes": [
+        "Estadão"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-13T08:55:49.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 59.9,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
+      "id": "030dbbaf70bb",
+      "titulo": "Equipes da Força Nacional do SUS percorrem comunidades de Santarém para atender população afetada pelas queimadas",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNM3MweE1lYWtoSUluRU8zNF9JVGVzZk1BaENrcnZ3NjNUZkFtUFAwcXZWZWJpbThtV2JtaUVxRjZHU2NvWnlkNU5aVHoycXdnRExxZmRnWjhqbnN6QUhzYlNBWW1rUjZiVkVEYXFjeDczbG9KNmVGWkEtaXlDMkszam55N2xqT2Npb3NZQUhXTmVKVWZnMWxlbW5ZRWdGUUtFSUl2ZC1kOHhNOHNNUlRnYlRuT1pNdGFGeGlOY2h5cE9UanhfRUIwLWtPTms3aW9hOGc5Z3drdmJfLURUXzk4Q0JPaFIxeDZHQW1yRjkxWnlyTEFjOFpITGRqb0FreDBDQ01kSHdBX0pUM1k?oc=5",
+      "fonte": "Governo Federal (gov.br)",
+      "fontes": [
+        "Governo Federal (gov.br)"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-14T22:28:03.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.4,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "ff5de4c05ebe",
+      "titulo": "Força Nacional do SUS envia 34 profissionais a Santarém para atender vítimas das queimadas",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaXJidDkxcnVnZkdZYXlWTWdENHJBaVdhY0RiWUotenFKb1BsYWc1bWR0bmp1aEVuMmZVSkdSd1BEM1Rld0hXdmxSQ2JqWTAtUDhKVGtsUVZoZW1CNHJVel9MYzhnbU5LX0dGbGVLbnJmWm1aeE9YaXFDeldjZ2Foc0RLMFRIb1E?oc=5",
+      "fonte": "Espaço do Povo",
+      "fontes": [
+        "Espaço do Povo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T05:35:56.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 81.3,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "31f4819897ea",
+      "titulo": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
+      "resumo": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas. Os profissionais têm experiência no atendimento a comunidades tradicionais e populações de áreas...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-13T20:25:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 79.0,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "e8706e764c7e",
+      "titulo": "O que se sabe sobre o bebê que engasgou com milho de pipoca no Acre e está na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSUdBdDREdDVDNVVFMUZER1dqRjkxRldUaEp5ZFVKcmpxZHBadFNzaFRHNndfYVlWcFl0VnhZX3NYVzM1b1VaUXU2ZkFjTGlmaWYwT0xfRjhGY1Zyc01FR0xCQm9aZVhsblE1Y1pBUG9vbkRkREI5bkFab2xzZTZ0TG9fRVQtRmNDWWgzQ0Z5WktTQnVLUFR5dFdoV1Q2aDhSVk1KSHVYQXpGcGw1SHlwWGpuMGd5Unhtb05SVE9fZWx4OVF4a3BzMGVabWpmVEJOWTVJQ1VrbHNYdkVCUnREN2VEeUhBazJmQ21MX2RPNjRhRlVzNWcyZ2tiYTlIRWdycTg1TC1wZw?oc=5",
+      "fonte": "Terra",
+      "fontes": [
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T15:47:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.4,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
+      "id": "a8a28be6dd2d",
+      "titulo": "Com milho de pipoca no pulmão há uma semana, criança do Acre viaja para Santa Catarina para retirada de caroço",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPXy15dUZuM2hUZ0NzUmE4akgxejJBV0tYLU5qcHJwQUZVSVBVa043d2kzeEdodFJxU25NUUlTTFVWa1hPUXVUS3VhcWo4MnVzT191WVFZRmNaOC1jTXRvS0lfOEJCYnNaNzU3dVJrWHd4Zk5BYUhxUDE4X3pMNWhvRzdEZzFwVTVyMFlKSjVBdWpZUkk0VWk3bERpVVU4TUZMcjByTkRyendVU29GNFZvajJKSDhPSzgtVHJ6RmpualNEaFpDVWxxVmFkaVhvdnNUVE1rX0xwQ1ZhdVpUakhvN2ctckVCZFBXbk9ucnk2aVlSbjFKdFpFVk85MmxTaUMyaGZFN9IBhAJBVV95cUxPXy15dUZuM2hUZ0NzUmE4akgxejJBV0tYLU5qcHJwQUZVSVBVa043d2kzeEdodFJxU25NUUlTTFVWa1hPUXVUS3VhcWo4MnVzT191WVFZRmNaOC1jTXRvS0lfOEJCYnNaNzU3dVJrWHd4Zk5BYUhxUDE4X3pMNWhvRzdEZzFwVTVyMFlKSjVBdWpZUkk0VWk3bERpVVU4TUZMcjByTkRyendVU29GNFZvajJKSDhPSzgtVHJ6RmpualNEaFpDVWxxVmFkaVhvdnNUVE1rX0xwQ1ZhdVpUakhvN2ctckVCZFBXbk9ucnk2aVlSbjFKdFpFVk85MmxTaUMyaGZFNw?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "Folha de Vilhena"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-13T20:31:39.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 73.0,
+      "coletada": "2026-12-15T17:09:57.1833533+00:00"
+    },
+    {
       "id": "7a3d69698642",
       "titulo": "Broncoaspiração eleva o risco de pneumonia em crianças",
       "resumo": "",
@@ -659,6 +804,45 @@
       ],
       "formato": "Notícia rápida",
       "pontos": 83.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "4aa21fd3be05",
+      "titulo": "Mpox: 10 respostas que a medicina já tem sobre a doença",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTJROU9LMEVlcGQ5M2dkbURvTjlRWXN3Vkx4VEVMUm9qVkRvcm1NNzFQWl9KcG1sOFBBekhuYnpvSlJtb1lwQVd1VTZkbVhZaWJ1UHZhbjlDRDlyamlKSmFoTU1SVzFSSlNSQ2t5SjBpMmZGN0o4QUlDY0VaWGlYbUgtdUk1TzI2VFdmTjM5c1R4Q0pURFl6dlA2MjEtU0VVTzJuRjJFVFp4Mi0zdVdkcmF5R25zbkpU?oc=5",
+      "fonte": "UOL",
+      "fontes": [
+        "UOL"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T11:50:27.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 80.2,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "6a23f7fbce62",
+      "titulo": "Cineasta Caio Vieira morreu de complicação neurológica após mpox, diz família",
+      "resumo": "Uma reação rara do sistema imunológico, desencadeada por uma infecção por mpox , causou a morte do diretor e cineasta mineiro Caio Vieira, aos 30 anos, na sexta-feira (11). A informação está em nota divulgada pela família nesta segunda-feira (14). Leia mais (12/15/2026 - 01h39)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/cineasta-caio-vieira-morreu-de-complicacao-neurologica-apos-mpox-diz-familia.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T04:39:00.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 73.8,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
@@ -681,44 +865,23 @@
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
-      "id": "9234e0514d88",
-      "titulo": "Solução salina resfriada na trombectomia melhora desfechos após AVC isquêmico",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNXzZiTTV3RDE0SnFTS2pSMHd5a2dQZlhhd3NQYkNEeXZxbU1IS3dSdFJNNFNqTnBMRjZQbl9yREVCaWdfdEdURFBxaENxLVl0cDU2dG5tWmhMSVdNR2dMLUJUWG5YWnhZNTZja09ETlA2WXFNM0p4UTFFUFVpa29vQ3lRVnY3UFhTazFpWmJvQ0pNRzBEUVpFSVl4YVhIVU9SSXVsdHhhSU5IeXY4WjVzdFhZSEpHQQ?oc=5",
-      "fonte": "Afya",
+      "id": "3132185d0e9a",
+      "titulo": "Norte concentra médicos nas capitais, enquanto Sul e Sudeste têm maioria no interior",
+      "resumo": "Mais da metade dos médicos especialistas do Brasil (57%) e 46% dos generalistas atuam nas capitais . A concentração é mais desigual no Norte do país, onde há estados com praticamente todos os especialistas trabalhando na capital, enquanto no Sul e no Sudeste a maioria dos médicos atua no interior. Leia mais (12/15/2026 - 10h44)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/norte-concentra-medicos-nas-capitais-enquanto-sul-e-sudeste-tem-maioria-no-interior.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
       "fontes": [
-        "Afya"
+        "Folha · Equilíbrio e Saúde",
+        "Folha de S.Paulo"
       ],
-      "nivel": 1,
+      "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-14T15:31:55.0000000+00:00",
+      "data": "2026-12-15T13:44:00.0000000+00:00",
       "tags": [
-        "emergencia",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 80.6,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "31f4819897ea",
-      "titulo": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
-      "resumo": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas. Os profissionais têm experiência no atendimento a comunidades tradicionais e populações de áreas...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde",
-        "Agência Brasil"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-13T20:25:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 79.0,
+      "pontos": 85.3,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     },
     {
@@ -757,128 +920,6 @@
       ],
       "formato": "Debate",
       "pontos": 75.2,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "6a23f7fbce62",
-      "titulo": "Cineasta Caio Vieira morreu de complicação neurológica após mpox, diz família",
-      "resumo": "Uma reação rara do sistema imunológico, desencadeada por uma infecção por mpox , causou a morte do diretor e cineasta mineiro Caio Vieira, aos 30 anos, na sexta-feira (11). A informação está em nota divulgada pela família nesta segunda-feira (14). Leia mais (12/15/2026 - 01h39)",
-      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/cineasta-caio-vieira-morreu-de-complicacao-neurologica-apos-mpox-diz-familia.shtml",
-      "fonte": "Folha · Equilíbrio e Saúde",
-      "fontes": [
-        "Folha · Equilíbrio e Saúde"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-15T04:39:00.0000000+00:00",
-      "tags": [
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 73.8,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "ebcd9c43f5ab",
-      "titulo": "Queimadas no Pará provocam mais uma morte por intoxicação",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMll6aHRsN2FUbDBBNFl4Tm55aDI4Y0VFRDhFelFud3ZmeElsWERycXFENHlBMElia0VPYUJZMVhCMW5QX09PeWxjOWNVOHhsYVVhUGNYWEJmWFNQX2tRR2tYRkM3Z3JzZ1BPbXZxTVo1V0wxNFRtMkprTUxrYWtZUTJSTFZkcHJKdFViM1NmVGdLZ19RZVluc1FCZ0lLdm9NTGFKQXBUeDRwdkc3ZEtiWENydXVNTVJrZTVqd0czTHN5VHhqNlo0d1NfY2pQZUNlNUdDbmc5UQ?oc=5",
-      "fonte": "Agência Brasil",
-      "fontes": [
-        "Agência Brasil"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-13T14:52:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 67.2,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "7c8944185151",
-      "titulo": "Santarém tem segunda morte por intoxicação causada por queimadas",
-      "resumo": "Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste sábado (12). Não há informações sobre a identidade da vítima. Uma pessoa está internada. Ainda segundo o boletim, 72 pessoas foram atendidas pelo sistema de saúde local no dia de hoje. O maior número de pacientes tinha entre 20 e 59 anos. Dez...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde",
-        "Agência Brasil"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-12T21:01:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 66.2,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "817ad6da963a",
-      "titulo": "RSV Admission Tied to More Wheezing Episodes in Children",
-      "resumo": "Children aged 2 years or younger hospitalized with respiratory syncytial virus infection have more wheezing episodes over the next year than those hospitalized for other conditions. Medscape Medical News",
-      "link": "https://www.medscape.com/viewarticle/rsv-related-admission-tied-more-wheezing-episodes-young-2026a1001cnm?src=rss",
-      "fonte": "Medscape",
-      "fontes": [
-        "Medscape"
-      ],
-      "nivel": 1,
-      "pais": "INT",
-      "data": "2026-12-15T12:00:38.0000000+00:00",
-      "tags": [
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Debate",
-      "pontos": 66.2,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "c9f320d817e1",
-      "titulo": "Prefeitura de Magé (RJ) confirma morte por mpox e total de óbitos sobe para três no estado",
-      "resumo": "A Prefeitura de Magé, na Baixada Fluminense, confirmou neste domingo (13) a morte de um morador diagnosticado com mpox, no sábado (12). Leia mais (12/13/2026 - 21h59)",
-      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/prefeitura-de-mage-rj-confirma-morte-por-mpox-e-total-de-obitos-sobe-para-tres-no-estado.shtml",
-      "fonte": "Folha · Equilíbrio e Saúde",
-      "fontes": [
-        "Folha · Equilíbrio e Saúde"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-14T00:59:00.0000000+00:00",
-      "tags": [
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 63.8,
-      "coletada": "2026-12-15T16:34:22.1119513+00:00"
-    },
-    {
-      "id": "7cbe11c17f54",
-      "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
-      "resumo": "O Ministério da Saúde recebeu, nesta quinta-feira (10), 25 mil doses da vacina contra a mpox para o Sistema Único de Saúde (SUS). Cada frasco permitirá até cinco aplicações, o que representa potencial para vacinar mais de 60 mil pessoas, considerando esquema vacinal de duas doses, com intervalo de 28 dias. A Organização Mundial da Saúde (OMS) recomenda a vacinação de grupos de risco, com prioridade para pacientes...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-10T22:44:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 63.0,
       "coletada": "2026-12-15T16:34:22.1119513+00:00"
     }
   ]
