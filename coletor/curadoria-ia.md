@@ -19,7 +19,7 @@ Leia `dados/hoje.json`. Se o campo `data` não for igual a `$HOJE`, a coleta do 
 10 minutos (`sleep 600`), faça `git pull --rebase origin main` e confira de novo. Tente no máximo 3 vezes. Se ainda
 assim não for o dia de hoje, pare sem alterar nada e explique no resumo final.
 
-Se `data` for hoje, `curadoria` já for `"claude"`, `curadoria_especialidades` também for `"claude"` **e** todos os destaques já tiverem `roteiro`, a curadoria já foi feita: pare sem alterar nada.
+Se `data` for hoje, `curadoria` já for `"claude"`, `curadoria_especialidades` também for `"claude"` **e** todos os destaques já tiverem `roteiro` e o campo `lido`, a curadoria já foi feita: pare sem alterar nada.
 
 ## 2. Ler as candidatas
 
@@ -79,6 +79,19 @@ dela, use só as que forem (mínimo 3) em vez de encher com notícias de outra �
 - `especialidade`: a área principal do tema, uma de `"emergencia"`, `"pediatria"`, `"clinica"`, `"intensiva"`
   ou `"geral"`. Tente cobrir as 4 especialidades ao longo dos 5 temas.
 
+**Tarefa 1b — ler a matéria das 5 pautas do dia.** Depois de escolher as 5 da Tarefa 1, rode para cada uma:
+
+```bash
+python3 coletor/ler-materia.py "<link da notícia>" 1500
+```
+
+- Se voltar `"ok": true`, reescreva o `resumo` (2 frases, até 280 caracteres) e o `roteiro` daquela pauta com base no
+  `texto` lido: agora pode citar números, nomes e resultados que **estejam no texto**. Marque `"lido": true`.
+- Se voltar `"ok": false` (link do Google News, paywall, site fora do ar), mantenha o resumo feito só com o título e
+  marque `"lido": false`. Não tente outro caminho para abrir a página.
+- Leia só essas 5 (não as das especialidades) e não mostre o texto lido inteiro no resumo final: ele só serve para
+  escrever o resumo. Se a mesma notícia estiver numa especialidade, copie para lá o `resumo` novo.
+
 ## 4. Gravar
 
 Use Python com `json.dump(..., ensure_ascii=False, indent=2)` e UTF-8 sem BOM.
@@ -104,6 +117,7 @@ Rode uma checagem em Python e corrija o que falhar:
 - todos os `formato` estão na lista permitida;
 - nenhuma `chamada` passa de 160 caracteres e nenhum texto está vazio;
 - todo destaque (nas 5 do dia e em cada especialidade) tem `resumo` de até 320 caracteres e `roteiro` com 4 etapas.
+- cada uma das 5 pautas do dia tem `lido` (true ou false).
 
 ## 6. Publicar
 

@@ -330,6 +330,7 @@ function PautaCard({ i, n, d, salvo, onSalvar, toast, dark, perfil, cor }) {
       <h3 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.25">${chamada || n.titulo}</h3>
       ${chamada && html`<p style="margin: -4px 0 0; font-size: 13px; color: var(--muted)">Manchete original: ${n.titulo}</p>`}
       ${resumo && html`<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--soft)">${resumo}</p>`}
+      ${d.lido === true && html`<span title="A IA leu o texto da matéria para escrever o resumo e o roteiro" style="align-self: flex-start; margin-top: -4px; font-size: 12px; font-weight: 700; color: var(--muted)">✓ Resumo feito a partir da matéria</span>`}
       ${d.por_que_importa && html`<div style=${`padding: 12px 14px; border-radius: 16px; background: var(--card2); box-shadow: inset 3px 0 0 ${TAGS[tag].cor}; font-size: 14px; line-height: 1.5`}><strong>💡 Por que importa: </strong>${d.por_que_importa}</div>`}
       <button type="button" onClick=${() => setAberto(!aberto)} aria-expanded=${aberto} class="press" style=${S.pill + ` align-self: flex-start; min-height: 42px; padding: 0 16px; background: ${aberto ? 'var(--chip)' : TAGS[tag].cor}; color: ${aberto ? 'var(--ink)' : TAGS[tag].fg}; font-size: 14px; font-weight: 700`}>${aberto ? '− Fechar mini-roteiro' : '🎬 Ver mini-roteiro'}</button>
       ${aberto && html`<${Roteiro} n=${n} d=${d} cor=${TAGS[tag].cor} toast=${toast} />`}

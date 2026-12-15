@@ -335,6 +335,7 @@ function ConvertTo-Destaque($d) {
   $o = [ordered]@{ id = [string]$d.id; chamada = [string]$d.chamada; por_que_importa = [string]$d.por_que_importa; formato = [string]$d.formato; gancho = [string]$d.gancho }
   # resumo e mini-roteiro escritos pela IA (quando houver)
   if ($d.resumo) { $o.resumo = [string]$d.resumo }
+  if ($null -ne $d.lido) { $o.lido = [bool]$d.lido }
   if ($d.roteiro) { $o.roteiro = @(@($d.roteiro) | ForEach-Object { [ordered]@{ etapa = [string]$_.etapa; texto = [string]$_.texto } }) }
   return $o
 }
