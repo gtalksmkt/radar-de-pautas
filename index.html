@@ -194,35 +194,65 @@ async function copiar(texto) {
   }
 }
 const abrirWhats = (texto) => window.open('https://wa.me/?text=' + encodeURIComponent(texto), '_blank', 'noopener');
-const linkPortal = () => location.origin + location.pathname;
+
 
 /* ===================== Textos para WhatsApp e roteiros ===================== */
-function textoNoticia(n, d, comLink = true) {
-  const linhas = [`*${n.titulo}*`];
-  const ch = d && d.chamada ? d.chamada : n.resumo;
-  if (ch) linhas.push(ch);
-  if (d && d.por_que_importa) linhas.push(`_Por que importa:_ ${d.por_que_importa}`);
+const linkPortal = () => location.origin + location.pathname.replace(/index\.html$/, '');
+// Link curto do próprio portal: .../l/#<id> redireciona para a notícia original
+const linkCurto = (n) => /^[0-9a-f]{8,}$/i.test(n.id || '') ? `${linkPortal()}l/#${n.id.slice(0, 8)}` : n.link;
+// Resumo: o da IA; sem ele, o texto do feed limpo (sem "Leia mais", "O post… apareceu primeiro em") e curto
+function limpaResumo(n) {
+  if (!n.resumo || n.pais !== 'BR') return '';
+  let t = n.resumo
+    .replace(/\s*(\[(…|\.\.\.)\]|\[&#8230;\]).*$/s, '…')
+    .replace(/\s*(The post|O post) .*?(appeared first on|apareceu primeiro em).*$/si, '')
+    .replace(/\s*(Leia mais|Continue lendo|Saiba mais)\b.*$/si, '')
+    .replace(/\s+/g, ' ').trim();
+  if (t.length > 240) { const c = t.slice(0, 240); const p = Math.max(c.lastIndexOf('. '), c.lastIndexOf('! '), c.lastIndexOf('? ')); t = p > 120 ? c.slice(0, p + 1) : c.slice(0, c.lastIndexOf(' ')) + '…'; }
+  return t.replace(/…+$/, '…');
+}
+const resumoDe = (n, d) => (d && d.resumo) || limpaResumo(n);
+// Mini-roteiro: o que a IA escreveu; sem isso, um esqueleto montado com o que temos
+function roteiroDe(n, d) {
+  if (d && Array.isArray(d.roteiro) && d.roteiro.length) return d.roteiro.map((x) => typeof x === 'string' ? { etapa: '', texto: x } : x);
+  return [
+    { etapa: 'Abertura', texto: (d && (d.gancho || d.chamada)) || n.titulo },
+    { etapa: 'O que aconteceu', texto: resumoDe(n, d) || 'Conte em uma frase o que foi anunciado (confira os dados na fonte).' },
+    { etapa: 'Na prática', texto: (d && d.por_que_importa) || 'O que isso muda no plantão ou no consultório?' },
+    { etapa: 'Fechamento', texto: 'Pergunte se o público já viveu isso e convide para comentar.' }
+  ];
+}
+function textoNoticia(n, d) {
+  const l = [`*${(d && d.chamada) || n.titulo}*`];
+  const r = resumoDe(n, d); if (r) l.push(r);
+  if (d && d.por_que_importa) l.push(`💡 _Por que importa:_ ${d.por_que_importa}`);
   const fmt = (d && d.formato) || n.formato;
-  if (fmt) linhas.push(`🎬 Formato: ${fmt}`);
-  if (d && d.gancho) linhas.push(`🎙️ Gancho: "${d.gancho}"`);
-  linhas.push(`📰 Fonte: ${n.fonte}${n.fontes && n.fontes.length > 1 ? ` (+${n.fontes.length - 1})` : ''}`);
-  if (comLink) linhas.push(`🔗 ${n.link}`);
-  return linhas.join('\n');
+  l.push('', `🎬 *Mini-roteiro${fmt ? ` (${fmt})` : ''}:*`);
+  roteiroDe(n, d).forEach((x, i) => l.push(`${i + 1}. ${x.etapa ? `_${x.etapa}:_ ` : ''}${x.texto}`));
+  l.push('', `📰 ${n.fonte}: ${linkCurto(n)}`);
+  return l.join('\n');
 }
 // grupos: [{ titulo, itens: [{ d }] }]
 function textoDia(pauta, mapa, grupos) {
   const cab = [`🩺 *PAUTAS DO DIA · Grupo Talks*`, `_${fmtDia(pauta.data)}_`, ''];
+  const item = (n, d, i) => {
+    const l = [`*${i + 1}. ${(d && d.chamada) || n.titulo}*`];
+    const r = resumoDe(n, d); if (r) l.push(r);
+    if (d && d.por_que_importa) l.push(`💡 ${d.por_que_importa}`);
+    l.push(`📰 ${n.fonte}: ${linkCurto(n)}`);
+    return l.join('\n');
+  };
   const blocos = grupos.map((g) => {
-    const corpo = g.itens.map((d, i) => { const n = mapa[d.id]; return n ? `*${i + 1}.* ${textoNoticia(n, d, false)}` : ''; }).filter(Boolean);
+    const corpo = g.itens.map((d, i) => { const n = mapa[d.id]; return n ? item(n, d, i) : ''; }).filter(Boolean);
     return (grupos.length > 1 || g.titulo ? `▶️ *${(g.titulo || '').toUpperCase()}*\n\n` : '') + corpo.join('\n\n');
   });
-  return cab.concat(blocos.join('\n\n'), '', `🔗 Links, fontes e mais notícias: ${linkPortal()}`).join('\n');
+  return cab.concat(blocos.join('\n\n'), '', `🎬 Mini-roteiros de cada pauta no portal: ${linkPortal()}`).join('\n');
 }
 function textoTema(t, i, mapa) {
   const l = [`*${i + 1}. ${t.tema}*`, t.resumo];
   if (t.ideias && t.ideias.length) { l.push('_Ideias de conteúdo:_'); t.ideias.forEach((x) => l.push(`• [${x.formato}] ${x.ideia}`)); }
-  const fontes = (t.ids || []).map((id) => mapa[id]).filter(Boolean);
-  if (fontes.length) { l.push('_Fontes:_'); fontes.forEach((n) => l.push(`- ${n.titulo} (${n.fonte})`)); }
+  const fontes = (t.ids || []).map((id) => mapa[id]).filter(Boolean).slice(0, 3);
+  if (fontes.length) { l.push('_Fontes:_'); fontes.forEach((n) => l.push(`📰 ${n.fonte}: ${linkCurto(n)}`)); }
   return l.join('\n');
 }
 function textoSemana(pauta, mapa) {
@@ -236,7 +266,7 @@ function textoRoteiro(t, mapa) {
     `Contexto: ${t.resumo}`, '',
     'Ideias de formato:', ...(t.ideias || []).map((x) => `- ${x.formato}: ${x.ideia}`), '',
     'Notícias de referência (confira os dados na fonte antes de gravar):',
-    ...fontes.map((n) => `- ${n.titulo} — ${n.fonte}, ${fmtCurto(n.data)}\n  ${n.resumo ? n.resumo + '\n  ' : ''}${n.link}`), '',
+    ...fontes.map((n) => `- ${n.titulo} — ${n.fonte}, ${fmtCurto(n.data)}\n  ${n.resumo ? n.resumo + '\n  ' : ''}${linkCurto(n)}`), '',
     'Estrutura sugerida: gancho (3 s) → o que aconteceu → o que muda na prática do médico → posição do Grupo Talks → chamada para comentar.'
   ].join('\n');
 }
@@ -264,10 +294,31 @@ function Acoes({ n, d, salvo, onSalvar, toast, compacto }) {
   </div>`;
 }
 
+// Mini-roteiro em etapas, aberto dentro do portal (sem sair para o site da notícia)
+function Roteiro({ n, d, cor, toast, compacto }) {
+  const passos = roteiroDe(n, d);
+  const daIA = d && Array.isArray(d.roteiro) && d.roteiro.length;
+  return html`<div class="drop" style=${`display: flex; flex-direction: column; gap: 10px; padding: ${compacto ? 12 : 16}px; border-radius: 18px; background: var(--card2); box-shadow: inset 0 0 0 1px var(--line)`}>
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap">
+      <strong style="font-size: 13px; letter-spacing: .06em; text-transform: uppercase">🎬 Mini-roteiro${(d && d.formato) || n.formato ? ` · ${(d && d.formato) || n.formato}` : ''}</strong>
+      <button type="button" onClick=${async () => toast((await copiar(textoNoticia(n, d))) ? 'Roteiro copiado' : 'Não deu para copiar')} class="press" style=${S.pill + ' min-height: 34px; padding: 0 12px; background: var(--inv); color: var(--inv-fg); font-size: 12px; font-weight: 700'}>${I.copy} Copiar roteiro</button>
+    </div>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+      ${passos.map((x, k) => html`<li style="display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; font-size: 14px; line-height: 1.5">
+        <span style=${`display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: ${cor}; color: ${cor === '#F5EE16' || cor === '#92FF29' ? '#1A1A1A' : '#FFFFFF'}; font-size: 12px; font-weight: 800`}>${k + 1}</span>
+        <span>${x.etapa && html`<strong>${x.etapa}: </strong>`}${x.texto}</span></li>`)}
+    </ol>
+    ${!daIA && html`<span style="font-size: 12px; color: var(--muted)">Esqueleto automático. A versão escrita pela IA chega com a curadoria das 7h.</span>`}
+  </div>`;
+}
+
 /* ===================== Cartões ===================== */
 function PautaCard({ i, n, d, salvo, onSalvar, toast, dark, perfil, cor }) {
+  const [aberto, setAberto] = useState(false);
   const tag = cor || tagPrincipal(n, perfil);
   const corT = corTexto(tag, dark);
+  const resumo = resumoDe(n, d);
+  const chamada = d.chamada && d.chamada !== n.titulo ? d.chamada : '';
   return html`<article class="card rise glass pauta" style=${`animation-delay: ${80 + i * 70}ms; display: grid; grid-template-columns: 84px 1fr; gap: 6px 18px; padding: 24px; border-radius: 28px; background: var(--card); box-shadow: inset 5px 0 0 ${TAGS[tag].cor}, inset 0 0 0 1px var(--glass-border), 0 10px 30px var(--glass-shadow)`}>
     <div class="pauta-num" aria-hidden="true" style=${`font-size: 56px; font-weight: 800; letter-spacing: -0.06em; line-height: .9; color: ${corT}`}>${String(i + 1).padStart(2, '0')}</div>
     <div style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
@@ -276,30 +327,37 @@ function PautaCard({ i, n, d, salvo, onSalvar, toast, dark, perfil, cor }) {
         <${FormatoBadge} f=${d.formato || n.formato} />
         <${Selo} n=${n} />
       </div>
-      <h3 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.25"><a class="titlelink" href=${n.link} target="_blank" rel="noopener">${n.titulo}</a></h3>
-      ${(d.chamada || n.resumo) && html`<p style="margin: 0; font-size: 16px; line-height: 1.55; color: var(--soft)">${d.chamada || n.resumo}</p>`}
-      ${d.por_que_importa && html`<div style="padding: 12px 14px; border-radius: 16px; background: var(--card2); box-shadow: inset 3px 0 0 ${TAGS[tag].cor}; font-size: 14px; line-height: 1.5"><strong>Por que importa: </strong>${d.por_que_importa}</div>`}
-      ${d.gancho && html`<div style="font-size: 14px; line-height: 1.5; color: var(--muted)"><strong style="color: var(--ink)">🎙️ Gancho: </strong>“${d.gancho}”</div>`}
+      <h3 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.25">${chamada || n.titulo}</h3>
+      ${chamada && html`<p style="margin: -4px 0 0; font-size: 13px; color: var(--muted)">Manchete original: ${n.titulo}</p>`}
+      ${resumo && html`<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--soft)">${resumo}</p>`}
+      ${d.por_que_importa && html`<div style=${`padding: 12px 14px; border-radius: 16px; background: var(--card2); box-shadow: inset 3px 0 0 ${TAGS[tag].cor}; font-size: 14px; line-height: 1.5`}><strong>💡 Por que importa: </strong>${d.por_que_importa}</div>`}
+      <button type="button" onClick=${() => setAberto(!aberto)} aria-expanded=${aberto} class="press" style=${S.pill + ` align-self: flex-start; min-height: 42px; padding: 0 16px; background: ${aberto ? 'var(--chip)' : TAGS[tag].cor}; color: ${aberto ? 'var(--ink)' : TAGS[tag].fg}; font-size: 14px; font-weight: 700`}>${aberto ? '− Fechar mini-roteiro' : '🎬 Ver mini-roteiro'}</button>
+      ${aberto && html`<${Roteiro} n=${n} d=${d} cor=${TAGS[tag].cor} toast=${toast} />`}
       <${Fonte} n=${n} />
       <${Acoes} n=${n} d=${d} salvo=${salvo} onSalvar=${onSalvar} toast=${toast} />
     </div>
   </article>`;
 }
 
-function NoticiaCard({ n, salvo, onSalvar, toast, delay = 0, perfil }) {
+function NoticiaCard({ n, d, salvo, onSalvar, toast, delay = 0, perfil }) {
+  const [aberto, setAberto] = useState(false);
   const tg = ordenaTags(n, perfil);
   const faixa = TAGS[tg[0] || 'geral'].cor;
+  const resumo = resumoDe(n, d);
   return html`<article class="card rise glass" style=${`animation-delay: ${delay}ms; display: flex; flex-direction: column; gap: 10px; padding: 18px 18px 18px 22px; border-radius: 24px; background: var(--card); box-shadow: inset 4px 0 0 ${faixa}, inset 0 0 0 1px var(--glass-border), 0 10px 30px var(--glass-shadow)`}>
     <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center">
       ${tg.slice(0, 2).map((t) => html`<${Chip} tag=${t} small />`)}
       ${tg.length === 0 && html`<${Chip} tag="geral" small />`}
       <${Selo} n=${n} />
     </div>
-    <h3 style="margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3"><a class="titlelink" href=${n.link} target="_blank" rel="noopener">${n.titulo}</a></h3>
-    ${n.resumo && html`<p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden">${n.resumo}</p>`}
+    <h3 style="margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3"><button type="button" onClick=${() => setAberto(!aberto)} aria-expanded=${aberto} class="titlelink" style="border: 0; padding: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer">${(d && d.chamada) || n.titulo}</button></h3>
+    ${resumo && html`<p style=${`margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted); ${aberto ? '' : 'display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden'}`}>${resumo}</p>`}
+    ${aberto && d && d.por_que_importa && html`<p style="margin: 0; font-size: 14px; line-height: 1.5"><strong>💡 Por que importa: </strong>${d.por_que_importa}</p>`}
+    ${aberto && html`<${Roteiro} n=${n} d=${d} cor=${faixa} toast=${toast} compacto />`}
     <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
-      <div style="display: flex; justify-content: space-between; gap: 8px; align-items: center; flex-wrap: wrap"><${Fonte} n=${n} /><span style="font-size: 12px; color: var(--muted)">Sugestão: <strong style="color: var(--ink)">${n.formato}</strong></span></div>
-      <${Acoes} n=${n} salvo=${salvo} onSalvar=${onSalvar} toast=${toast} compacto />
+      <div style="display: flex; justify-content: space-between; gap: 8px; align-items: center; flex-wrap: wrap"><${Fonte} n=${n} />
+        <button type="button" onClick=${() => setAberto(!aberto)} class="press" style=${S.pill + ' min-height: 34px; padding: 0 12px; background: transparent; color: var(--ink); font-size: 13px; font-weight: 700; box-shadow: inset 0 0 0 1px var(--line)'}>${aberto ? '− Fechar' : '🎬 Roteiro'}</button></div>
+      <${Acoes} n=${n} d=${d} salvo=${salvo} onSalvar=${onSalvar} toast=${toast} compacto />
     </div>
   </article>`;
 }
@@ -372,6 +430,8 @@ function App() {
     return m;
   }, [base, diaPauta, salvos]);
   const pauta = diaPauta ? diaPauta.pauta : hoje;
+  // texto da IA (resumo, roteiro) por id, para qualquer cartão que mostre a mesma notícia
+  const dmap = useMemo(() => { const m = {}; if (pauta) { Object.values(pauta.por_especialidade || {}).forEach((l) => (l || []).forEach((d) => { if (!m[d.id] || (d.roteiro && !m[d.id].roteiro)) m[d.id] = d; })); (pauta.destaques || []).forEach((d) => { m[d.id] = d; }); } return m; }, [pauta]);
   const ehSalvo = (id) => salvos.some((s) => s.n.id === id);
   const onSalvar = (n, d) => {
     if (ehSalvo(n.id)) { setSalvos(salvos.filter((s) => s.n.id !== n.id)); toast('Removido dos salvos'); }
@@ -492,12 +552,12 @@ function App() {
       ${outras.length > 0 && html`<section style="display: flex; flex-direction: column; gap: 14px">
         <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 6px; flex-wrap: wrap"><h2 style=${S.h2}>Pautas do dia de outras áreas</h2>
           <button type="button" onClick=${() => setVerTodas(true)} class="press nudge" style=${S.pill + ' min-height: 40px; padding: 0 14px; background: transparent; color: var(--ink); font-size: 14px; font-weight: 700'}>Ver todas as áreas ${I.arrow}</button></div>
-        <div class="grid-news">${outras.map((d, i) => html`<${NoticiaCard} key=${d.id} n=${mapa[d.id]} delay=${i * 50} perfil=${minhas} salvo=${ehSalvo(d.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>
+        <div class="grid-news">${outras.map((d, i) => html`<${NoticiaCard} key=${d.id} n=${mapa[d.id]} d=${d} delay=${i * 50} perfil=${minhas} salvo=${ehSalvo(d.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>
       </section>`}
       ${mais.length > 0 && html`<section style="display: flex; flex-direction: column; gap: 14px">
         <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 6px"><h2 style=${S.h2}>Também em destaque</h2>
           <button type="button" onClick=${() => go('explorar')} class="press nudge" style=${S.pill + ' min-height: 40px; padding: 0 14px; background: transparent; color: var(--ink); font-size: 14px; font-weight: 700'}>Ver todas ${I.arrow}</button></div>
-        <div class="grid-news">${mais.map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} delay=${i * 50} perfil=${minhas} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>
+        <div class="grid-news">${mais.map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} d=${dmap[n.id]} delay=${i * 50} perfil=${minhas} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>
       </section>`}`;
   };
 
@@ -581,7 +641,7 @@ function App() {
       </section>
       <p style="margin: -10px 8px; font-size: 14px; color: var(--muted)">${filtradas.length} ${filtradas.length === 1 ? 'notícia' : 'notícias'} · ordenadas por relevância</p>
       ${filtradas.length === 0 ? html`<div class="glass" style="padding: 28px; border-radius: 24px; background: var(--card); font-size: 15px; color: var(--muted)">Nada com esses filtros. Tente aumentar o período ou incluir outras especialidades.</div>`
-        : html`<div class="grid-news">${filtradas.slice(0, limite).map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} perfil=${minhas} delay=${Math.min(i, 8) * 40} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>`}
+        : html`<div class="grid-news">${filtradas.slice(0, limite).map((n, i) => html`<${NoticiaCard} key=${n.id} n=${n} d=${dmap[n.id]} perfil=${minhas} delay=${Math.min(i, 8) * 40} salvo=${ehSalvo(n.id)} onSalvar=${onSalvar} toast=${toast} />`)}</div>`}
       ${filtradas.length > limite && html`<button type="button" onClick=${() => setLimite(limite + 30)} class="press" style=${S.pill + ' align-self: center; min-height: 50px; padding: 0 26px; background: var(--chip); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); font-size: 15px; font-weight: 700'}>Carregar mais</button>`}`;
   };
 

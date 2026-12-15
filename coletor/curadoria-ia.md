@@ -19,7 +19,7 @@ Leia `dados/hoje.json`. Se o campo `data` não for igual a `$HOJE`, a coleta do 
 10 minutos (`sleep 600`), faça `git pull --rebase origin main` e confira de novo. Tente no máximo 3 vezes. Se ainda
 assim não for o dia de hoje, pare sem alterar nada e explique no resumo final.
 
-Se `data` for hoje, `curadoria` já for `"claude"` **e** `curadoria_especialidades` também for `"claude"`, a curadoria já foi feita: pare sem alterar nada.
+Se `data` for hoje, `curadoria` já for `"claude"`, `curadoria_especialidades` também for `"claude"` **e** todos os destaques já tiverem `roteiro`, a curadoria já foi feita: pare sem alterar nada.
 
 ## 2. Ler as candidatas
 
@@ -53,10 +53,20 @@ resumo cortado em 300 caracteres):
 - `por_que_importa`: até 2 frases, do ponto de vista do médico.
 - `formato`
 - `gancho`: a primeira frase de um vídeo ou o título do primeiro card do carrossel.
+- `resumo`: 2 frases (até 280 caracteres) que contem o que aconteceu, para o professor entender sem abrir a fonte.
+- `roteiro`: exatamente 4 itens `{ "etapa", "texto" }`, nesta ordem de etapas: `"Abertura"` (o gancho falado),
+  `"O que aconteceu"`, `"Na prática"` (o que muda no plantão ou no consultório) e `"Fechamento"` (pergunta ou
+  chamada para o público comentar). Cada `texto` com no máximo 140 caracteres: é um esqueleto, não um texto pronto.
+
+Seja enxuto: frases curtas, sem introduções, sem repetir a mesma ideia entre `chamada`, `resumo` e `roteiro`.
+**Não invente fatos.** O `resumo` e o `roteiro` só podem usar o que está no `titulo`, no `resumo` e nas `fontes` da
+notícia; não abra os links. Quando a informação for pouca, explique o contexto geral do tema e diga o que conferir na
+fonte (por exemplo: "Confira na fonte qual foi o critério usado"), sem criar números, nomes, datas ou resultados.
 
 **Tarefa 2 — 5 pautas de cada especialidade (das listas por especialidade).** Para `emergencia`, `pediatria`,
 `clinica` e `intensiva`, escolha as 5 notícias mais relevantes **para um professor daquela área**, na ordem de
-importância, com os mesmos campos da Tarefa 1. Escreva a chamada, o "por que importa" e o gancho com o olhar daquela
+importância, com os mesmos campos da Tarefa 1 (inclusive `resumo` e `roteiro`; se a notícia já está nas 5 do dia, pode
+reaproveitar o `resumo` e ajustar só o que mudar de ângulo). Escreva a chamada, o "por que importa", o gancho e o roteiro com o olhar daquela
 especialidade (o mesmo fato rende ângulos diferentes para o emergencista e para o intensivista). Uma notícia pode
 aparecer em mais de uma especialidade e também nas 5 do dia. Se uma área tiver menos de 5 notícias que sejam de fato
 dela, use só as que forem (mínimo 3) em vez de encher com notícias de outra área.
@@ -92,7 +102,8 @@ Rode uma checagem em Python e corrija o que falhar:
 - todo tema tem `especialidade` válida;
 - todo `id` citado existe em `noticias.json`;
 - todos os `formato` estão na lista permitida;
-- nenhuma `chamada` passa de 160 caracteres e nenhum texto está vazio.
+- nenhuma `chamada` passa de 160 caracteres e nenhum texto está vazio;
+- todo destaque (nas 5 do dia e em cada especialidade) tem `resumo` de até 320 caracteres e `roteiro` com 4 etapas.
 
 ## 6. Publicar
 

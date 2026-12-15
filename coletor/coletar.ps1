@@ -332,7 +332,11 @@ $porEspecialidade = [ordered]@{}
 $curadoriaEsp = 'regras'
 
 function ConvertTo-Destaque($d) {
-  return [ordered]@{ id = [string]$d.id; chamada = [string]$d.chamada; por_que_importa = [string]$d.por_que_importa; formato = [string]$d.formato; gancho = [string]$d.gancho }
+  $o = [ordered]@{ id = [string]$d.id; chamada = [string]$d.chamada; por_que_importa = [string]$d.por_que_importa; formato = [string]$d.formato; gancho = [string]$d.gancho }
+  # resumo e mini-roteiro escritos pela IA (quando houver)
+  if ($d.resumo) { $o.resumo = [string]$d.resumo }
+  if ($d.roteiro) { $o.roteiro = @(@($d.roteiro) | ForEach-Object { [ordered]@{ etapa = [string]$_.etapa; texto = [string]$_.texto } }) }
+  return $o
 }
 
 # Se a curadoria com IA do dia já foi feita (pela API ou pela tarefa agendada do Claude), mantém
@@ -343,7 +347,7 @@ if (Test-Path $arqHoje) {
     $pd = $prev.data; if ($pd -is [DateTime]) { $pd = $pd.ToString('yyyy-MM-dd') }
     if ([string]$pd -eq $hojeBR -and $prev.curadoria -eq 'claude') {
       foreach ($d in @($prev.destaques)) {
-        if ($porId.ContainsKey($d.id)) { $destaques += [ordered]@{ id = $d.id; chamada = $d.chamada; por_que_importa = $d.por_que_importa; formato = $d.formato; gancho = $d.gancho } }
+        if ($porId.ContainsKey($d.id)) { $destaques += ConvertTo-Destaque $d }
       }
       foreach ($t in @($prev.temas_semana)) {
         $temas += [ordered]@{ tema = $t.tema; resumo = $t.resumo; ids = @($t.ids | Where-Object { $porId.ContainsKey($_) }); ideias = @($t.ideias | ForEach-Object { [ordered]@{ formato = $_.formato; ideia = $_.ideia } }); especialidade = [string]$t.especialidade }
@@ -410,7 +414,7 @@ Regras:
     $texto = (@($resp.content) | Where-Object { $_.type -eq 'text' } | ForEach-Object { $_.text }) -join ''
     $out = $texto | ConvertFrom-Json
     foreach ($d in @($out.destaques)) {
-      if ($porId.ContainsKey($d.id)) { $destaques += [ordered]@{ id = $d.id; chamada = $d.chamada; por_que_importa = $d.por_que_importa; formato = $d.formato; gancho = $d.gancho } }
+      if ($porId.ContainsKey($d.id)) { $destaques += ConvertTo-Destaque $d }
     }
     foreach ($t in @($out.temas_semana)) {
       $ids = @($t.ids | Where-Object { $porId.ContainsKey($_) })

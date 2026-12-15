@@ -1,5 +1,5 @@
 // Radar de Pautas: o app abre offline com a última pauta baixada.
-const VERSAO = 'radar-v1';
+const VERSAO = 'radar-v2';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'logo-dark.png', 'logo-light.png', 'icons/icon-192.png', 'icons/icon-512.png',
   'https://unpkg.com/htm@3.1.1/preact/standalone.module.js'];
 
