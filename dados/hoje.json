@@ -1,778 +1,797 @@
 {
-    "data":  "2026-12-15",
-    "atualizado":  "2026-12-15T17:47:44.4386330+00:00",
-    "curadoria":  "regras",
-    "curadoria_especialidades":  "regras",
-    "destaques":  [
-                      {
-                          "id":  "136a9e5f10ea",
-                          "chamada":  "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
-                          "por_que_importa":  "Uma profilaxia mensal pode mudar adesão e rotina de quem vive com hemofilia A. Vale conhecer antes de o paciente perguntar.",
-                          "formato":  "Reels",
-                          "gancho":  "A Anvisa aprovou um medicamento para hemofilia A aplicado uma vez por mês.",
-                          "resumo":  "A Anvisa aprovou um medicamento para hemofilia A com aplicação mensal. A notícia saiu em vários veículos; confira na fonte o mecanismo e a indicação.",
-                          "lido":  false,
-                          "roteiro":  [
-                                          {
-                                              "etapa":  "Abertura",
-                                              "texto":  "Hemofilia A agora tem uma opção com aplicação mensal."
-                                          },
-                                          {
-                                              "etapa":  "O que aconteceu",
-                                              "texto":  "A Anvisa aprovou o medicamento, que é de uso preventivo e mensal."
-                                          },
-                                          {
-                                              "etapa":  "Na prática",
-                                              "texto":  "Confira na bula a população indicada e como se encaixa no seu serviço."
-                                          },
-                                          {
-                                              "etapa":  "Fechamento",
-                                              "texto":  "Seus pacientes com hemofilia já perguntaram sobre isso?"
-                                          }
-                                      ]
-                      },
-                      {
-                          "id":  "fd0b552ae69d",
-                          "chamada":  "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-                          "por_que_importa":  "Pressão arterial após o AVC é decisão de todo dia no pronto-socorro e no ambulatório. O alvo pressórico entra na conversa.",
-                          "formato":  "Carrossel",
-                          "gancho":  "Depois do AVC isquêmico, quão baixo deve ir a pressão?",
-                          "resumo":  "Reportagem da Afya indica que o controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico. Confira na fonte o desenho do estudo e as metas usadas.",
-                          "lido":  false,
-                          "roteiro":  [
-                                          {
-                                              "etapa":  "Abertura",
-                                              "texto":  "Depois do AVC isquêmico, quão baixo deve ir a pressão?"
-                                          },
-                                          {
-                                              "etapa":  "O que aconteceu",
-                                              "texto":  "O controle pressórico intensivo reduziu eventos cardiovasculares após AVC isquêmico."
-                                          },
-                                          {
-                                              "etapa":  "Na prática",
-                                              "texto":  "Revise a meta pressórica na alta e no seguimento; veja na fonte os critérios."
-                                          },
-                                          {
-                                              "etapa":  "Fechamento",
-                                              "texto":  "Você já aplica metas mais rígidas no seguimento pós-AVC?"
-                                          }
-                                      ]
-                      },
-                      {
-                          "id":  "94a29b4867fe",
-                          "chamada":  "AMIB publica diretrizes para avaliar o choque circulatório",
-                          "por_que_importa":  "Choque é rotina de UTI e sala de emergência. Uma diretriz brasileira organiza a avaliação à beira do leito.",
-                          "formato":  "Carrossel",
-                          "gancho":  "Choque circulatório: a AMIB publicou diretrizes para avaliá-lo.",
-                          "resumo":  "A AMIB publicou diretrizes para a avaliação do choque circulatório. A notícia não traz detalhes; confira na fonte as recomendações e o que muda na abordagem inicial.",
-                          "lido":  false,
-                          "roteiro":  [
-                                          {
-                                              "etapa":  "Abertura",
-                                              "texto":  "Choque circulatório: a AMIB acaba de publicar diretrizes."
-                                          },
-                                          {
-                                              "etapa":  "O que aconteceu",
-                                              "texto":  "A AMIB publicou diretrizes para avaliar o choque circulatório."
-                                          },
-                                          {
-                                              "etapa":  "Na prática",
-                                              "texto":  "Compare a avaliação do seu serviço com as recomendações; veja a fonte."
-                                          },
-                                          {
-                                              "etapa":  "Fechamento",
-                                              "texto":  "Qual parâmetro você mais usa para guiar a ressuscitação?"
-                                          }
-                                      ]
-                      },
-                      {
-                          "id":  "0bc85b608ef9",
-                          "chamada":  "São Paulo confirma primeira morte por mpox em 2026",
-                          "por_que_importa":  "Um caso grave em jovem adulto lembra que mpox pode evoluir mal e exige suspeita em quem viajou ao exterior.",
-                          "formato":  "Reels",
-                          "gancho":  "São Paulo confirmou a primeira morte por mpox de 2026.",
-                          "resumo":  "A Secretaria de Estado da Saúde de SP confirmou a primeira morte por mpox do ano: homem de 30 anos, com histórico de viagem ao exterior, internado em 24/11 e morto em 11/12.",
-                          "lido":  false,
-                          "roteiro":  [
-                                          {
-                                              "etapa":  "Abertura",
-                                              "texto":  "São Paulo registrou a primeira morte por mpox de 2026."
-                                          },
-                                          {
-                                              "etapa":  "O que aconteceu",
-                                              "texto":  "Homem de 30 anos, com viagem ao exterior, internado no Emílio Ribas em 24/11; morreu em 11/12."
-                                          },
-                                          {
-                                              "etapa":  "Na prática",
-                                              "texto":  "Lembre de investigar mpox em lesões compatíveis e história de viagem."
-                                          },
-                                          {
-                                              "etapa":  "Fechamento",
-                                              "texto":  "Seu serviço sabe como notificar e isolar um caso suspeito?"
-                                          }
-                                      ]
-                      },
-                      {
-                          "id":  "4f569df6df89",
-                          "chamada":  "Bebê engasgado com milho de pipoca se recupera na UTI após retirada do grão do pulmão",
-                          "por_que_importa":  "Aspiração de corpo estranho é emergência pediátrica clássica. O caso reforça orientação aos pais.",
-                          "formato":  "Reels",
-                          "gancho":  "Um grão de milho de pipoca ficou no pulmão de um bebê.",
-                          "resumo":  "Bebê do Acre engasgado com milho de pipoca foi transferido a Santa Catarina, passou por procedimento que retirou o grão do pulmão e se recupera na UTI.",
-                          "lido":  false,
-                          "roteiro":  [
-                                          {
-                                              "etapa":  "Abertura",
-                                              "texto":  "Um grão de pipoca pode parar no pulmão de um bebê."
-                                          },
-                                          {
-                                              "etapa":  "O que aconteceu",
-                                              "texto":  "Bebê do Acre se engasgou com milho e foi tratado em SC, onde o grão foi retirado do pulmão."
-                                          },
-                                          {
-                                              "etapa":  "Na prática",
-                                              "texto":  "Oriente os pais: alimentos duros e pequenos não são para bebês."
-                                          },
-                                          {
-                                              "etapa":  "Fechamento",
-                                              "texto":  "Você já orientou as famílias sobre engasgo?"
-                                          }
-                                      ]
-                      }
-                  ],
-    "por_especialidade":  {
-                              "emergencia":  [
-                                                 {
-                                                     "id":  "fd0b552ae69d",
-                                                     "chamada":  "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-                                                     "por_que_importa":  "Pressão após AVC é decisão diária do pronto-socorro; o alvo pressórico entra na conversa.",
-                                                     "formato":  "Carrossel",
-                                                     "gancho":  "Depois do AVC isquêmico, quão baixo deve ir a pressão?",
-                                                     "resumo":  "Reportagem da Afya indica que o controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico. Confira na fonte o desenho do estudo e as metas usadas.",
-                                                     "roteiro":  [
-                                                                     {
-                                                                         "etapa":  "Abertura",
-                                                                         "texto":  "Depois do AVC, qual alvo pressórico na emergência?"
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "O que aconteceu",
-                                                                         "texto":  "Controle pressórico intensivo reduziu eventos cardiovasculares após AVC isquêmico."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Na prática",
-                                                                         "texto":  "Revise as metas pressóricas do seu protocolo; veja a fonte."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Fechamento",
-                                                                         "texto":  "Seu protocolo de AVC tem meta pressórica clara?"
-                                                                     }
-                                                                 ]
-                                                 },
-                                                 {
-                                                     "id":  "94a29b4867fe",
-                                                     "chamada":  "AMIB publica diretrizes para avaliar o choque circulatório",
-                                                     "por_que_importa":  "Choque chega primeiro à sala de emergência; uma diretriz brasileira ajuda a padronizar a avaliação.",
-                                                     "formato":  "Carrossel",
-                                                     "gancho":  "Choque circulatório: a AMIB publicou diretrizes para avaliá-lo.",
-                                                     "resumo":  "A AMIB publicou diretrizes para a avaliação do choque circulatório. A notícia não traz detalhes; confira na fonte as recomendações e o que muda na abordagem inicial.",
-                                                     "roteiro":  [
-                                                                     {
-                                                                         "etapa":  "Abertura",
-                                                                         "texto":  "Paciente em choque na sala de emergência: por onde começar?"
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "O que aconteceu",
-                                                                         "texto":  "A AMIB publicou diretrizes para avaliar o choque circulatório."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Na prática",
-                                                                         "texto":  "Compare a avaliação inicial do seu serviço com a diretriz; veja a fonte."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Fechamento",
-                                                                         "texto":  "Qual sinal à beira do leito mais guia você?"
-                                                                     }
-                                                                 ]
-                                                 },
-                                                 {
-                                                     "id":  "9234e0514d88",
-                                                     "chamada":  "Solução salina resfriada na trombectomia melhora desfechos após AVC isquêmico",
-                                                     "por_que_importa":  "Pacientes submetidos à trombectomia chegam pelo pronto-socorro; novidades periprocedimento interessam à equipe.",
-                                                     "formato":  "Notícia rápida",
-                                                     "gancho":  "Resfriar a solução salina na trombectomia pode melhorar desfechos.",
-                                                     "resumo":  "Reportagem da Afya aponta que solução salina resfriada durante a trombectomia melhora desfechos após AVC isquêmico. Confira na fonte o tipo de estudo e os desfechos.",
-                                                     "roteiro":  [
-                                                                     {
-                                                                         "etapa":  "Abertura",
-                                                                         "texto":  "Solução salina gelada na trombectomia: qual o efeito?"
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "O que aconteceu",
-                                                                         "texto":  "Solução salina resfriada na trombectomia melhorou desfechos após AVC isquêmico."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Na prática",
-                                                                         "texto":  "Veja na fonte o desfecho avaliado antes de discutir mudança de protocolo."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Fechamento",
-                                                                         "texto":  "Seu serviço de AVC já discute neuroproteção?"
-                                                                     }
-                                                                 ]
-                                                 },
-                                                 {
-                                                     "id":  "49d4c4bd2647",
-                                                     "chamada":  "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
-                                                     "por_que_importa":  "Queimadas geram demanda aguda respiratória; o emergencista precisa reconhecer e manejar a exposição à fumaça.",
-                                                     "formato":  "Debate",
-                                                     "gancho":  "Santarém soma 860 casos de intoxicação por fumaça.",
-                                                     "resumo":  "Santarém (PA) chegou a 860 casos de intoxicação por fumaça e investiga 3 mortes. Confira na fonte o perfil dos pacientes.",
-                                                     "roteiro":  [
-                                                                     {
-                                                                         "etapa":  "Abertura",
-                                                                         "texto":  "860 casos de intoxicação por fumaça em uma só cidade."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "O que aconteceu",
-                                                                         "texto":  "Santarém registra 860 casos e investiga 3 mortes ligadas às queimadas."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Na prática",
-                                                                         "texto":  "Pergunte sobre exposição à fumaça em quadros respiratórios; veja a fonte."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Fechamento",
-                                                                         "texto":  "Seu pronto-socorro está preparado para um pico assim?"
-                                                                     }
-                                                                 ]
-                                                 },
-                                                 {
-                                                     "id":  "0eddd87151b2",
-                                                     "chamada":  "Excessos nas festas de fim de ano elevam risco de infarto e acendem alerta médico",
-                                                     "por_que_importa":  "Fim de ano costuma aumentar a procura por dor torácica; vale reforçar o alerta ao público.",
-                                                     "formato":  "Reels",
-                                                     "gancho":  "Festas de fim de ano também enchem o pronto-socorro de infarto.",
-                                                     "resumo":  "Reportagem do G1 alerta que excessos nas festas de fim de ano elevam o risco de infarto. Confira na fonte quais excessos são citados.",
-                                                     "roteiro":  [
-                                                                     {
-                                                                         "etapa":  "Abertura",
-                                                                         "texto":  "Fim de ano e infarto: o alerta que o médico precisa dar."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "O que aconteceu",
-                                                                         "texto":  "Excessos nas festas elevam o risco de infarto, alerta reportagem do G1."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Na prática",
-                                                                         "texto":  "Oriente pacientes de risco a procurar atendimento diante de dor torácica."
-                                                                     },
-                                                                     {
-                                                                         "etapa":  "Fechamento",
-                                                                         "texto":  "Quais cuidados você reforça aos seus pacientes nessa época?"
-                                                                     }
-                                                                 ]
-                                                 }
-                                             ],
-                              "pediatria":  [
-                                                {
-                                                    "id":  "4f569df6df89",
-                                                    "chamada":  "Bebê engasgado com milho de pipoca se recupera na UTI após retirada do grão do pulmão",
-                                                    "por_que_importa":  "Aspiração de corpo estranho é emergência pediátrica clássica; reforça a orientação preventiva.",
-                                                    "formato":  "Reels",
-                                                    "gancho":  "Um grão de milho de pipoca ficou no pulmão de um bebê.",
-                                                    "resumo":  "Bebê do Acre engasgado com milho de pipoca foi transferido a Santa Catarina, passou por procedimento que retirou o grão do pulmão e se recupera na UTI.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Bebê, pipoca e pulmão: um caso que todo pediatra conhece."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "Grão de milho retirado do pulmão em SC; o bebê, vindo do Acre, se recupera na UTI."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Orientar pais: alimentos duros e pequenos não são para bebês."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "Você já orientou as famílias sobre engasgo?"
-                                                                    }
-                                                                ]
-                                                },
-                                                {
-                                                    "id":  "39c09e4e150e",
-                                                    "chamada":  "Trissomia 18 é incompatível com a vida? Relatório da AAP pede avaliação individual",
-                                                    "por_que_importa":  "O discurso de letalidade universal mudou; o pediatra precisa orientar famílias sem fatalismo.",
-                                                    "formato":  "Debate",
-                                                    "gancho":  "Trissomia 18 é sempre incompatível com a vida?",
-                                                    "resumo":  "Citando relatório da AAP de 2025, a SBP afirma que T13 e T18 eram vistas como uniformemente letais, mas essa visão não reflete a evolução atual. Recomenda-se avaliar cada caso.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Trissomia 18 é incompatível com a vida? A resposta mudou."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "Relatório da AAP (2025) recomenda avaliar individualmente intervenções, em vez de retirá-las por regra."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Ao conversar com famílias, evite sentenças absolutas; veja a fonte."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "Como você conduz essa conversa difícil?"
-                                                                    }
-                                                                ]
-                                                },
-                                                {
-                                                    "id":  "23abd529f9b3",
-                                                    "chamada":  "Farmácia Popular terá remédios manipulados em versões pediátricas",
-                                                    "por_que_importa":  "Formulações adequadas para crianças podem facilitar dose e adesão; prescritores devem acompanhar a oferta.",
-                                                    "formato":  "Notícia rápida",
-                                                    "gancho":  "Remédio pediátrico manipulado vem aí no Farmácia Popular.",
-                                                    "resumo":  "O Ministério da Saúde prevê oferecer medicamentos manipulados para crianças no Farmácia Popular a partir do primeiro semestre de 2027. Confira na fonte quais medicamentos entram.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Farmácia Popular terá versões pediátricas manipuladas."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "O Ministério da Saúde prevê começar a oferta no primeiro semestre de 2027."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Acompanhe a lista de medicamentos para ajustar suas prescrições."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "Que remédio líquido pediátrico falta na sua rotina?"
-                                                                    }
-                                                                ]
-                                                },
-                                                {
-                                                    "id":  "7a3d69698642",
-                                                    "chamada":  "Broncoaspiração eleva o risco de pneumonia em crianças",
-                                                    "por_que_importa":  "Aspiração é causa evitável de pneumonia; ajuda a identificar crianças de risco no atendimento.",
-                                                    "formato":  "Carrossel",
-                                                    "gancho":  "Broncoaspiração pode virar pneumonia em crianças.",
-                                                    "resumo":  "Reportagem da Afya mostra que a broncoaspiração eleva o risco de pneumonia em crianças. Confira na fonte os grupos de maior risco.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Pneumonia em criança nem sempre é só infecção."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "A broncoaspiração eleva o risco de pneumonia em crianças."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Investigue engasgos e dificuldade de deglutição na anamnese."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "Você pergunta sobre engasgos na consulta?"
-                                                                    }
-                                                                ]
-                                                },
-                                                {
-                                                    "id":  "57e6de46eb1e",
-                                                    "chamada":  "Ritmo do ganho de peso na gravidez pode indicar riscos para o bebê",
-                                                    "por_que_importa":  "O pediatra acompanha o bebê desde o pré-natal; a velocidade de ganho materno ajuda a antecipar riscos.",
-                                                    "formato":  "Carrossel",
-                                                    "gancho":  "Não só quanto, mas quão rápido a gestante ganha peso importa.",
-                                                    "resumo":  "Estudo com 3.770 gestantes de duas cidades do interior de SP indica que a velocidade do ganho de peso, e não só o total, ajuda a identificar riscos para o bebê.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Quanto a gestante ganha importa; a velocidade também."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "Estudo com 3.770 gestantes em SP associou o ritmo do ganho de peso a riscos para o bebê."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Peça o histórico do pré-natal; veja na fonte quais riscos foram citados."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "O pré-natal faz parte da sua anamnese neonatal?"
-                                                                    }
-                                                                ]
-                                                }
-                                            ],
-                              "clinica":  [
-                                              {
-                                                  "id":  "136a9e5f10ea",
-                                                  "chamada":  "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
-                                                  "por_que_importa":  "O clínico ou o generalista acompanha o paciente crônico; saber da novidade ajuda na orientação.",
-                                                  "formato":  "Reels",
-                                                  "gancho":  "A Anvisa aprovou um medicamento para hemofilia A aplicado uma vez por mês.",
-                                                  "resumo":  "A Anvisa aprovou um medicamento para hemofilia A com aplicação mensal. A notícia saiu em vários veículos; confira na fonte o mecanismo e a indicação.",
-                                                  "roteiro":  [
-                                                                  {
-                                                                      "etapa":  "Abertura",
-                                                                      "texto":  "Hemofilia A ganha opção com aplicação mensal."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "O que aconteceu",
-                                                                      "texto":  "A Anvisa aprovou o medicamento para hemofilia A, de aplicação mensal."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Na prática",
-                                                                      "texto":  "Conheça a novidade para orientar pacientes e encaminhar corretamente."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Fechamento",
-                                                                      "texto":  "Você acompanha pacientes com hemofilia?"
-                                                                  }
-                                                              ]
-                                              },
-                                              {
-                                                  "id":  "0bc85b608ef9",
-                                                  "chamada":  "São Paulo confirma primeira morte por mpox em 2026",
-                                                  "por_que_importa":  "Mpox aparece no consultório com lesões cutâneas; história de viagem entra na triagem.",
-                                                  "formato":  "Reels",
-                                                  "gancho":  "Mpox: primeira morte de 2026 em São Paulo.",
-                                                  "resumo":  "A Secretaria de Estado da Saúde de SP confirmou a primeira morte por mpox do ano: homem de 30 anos, com histórico de viagem ao exterior, internado em 24/11 e morto em 11/12.",
-                                                  "roteiro":  [
-                                                                  {
-                                                                      "etapa":  "Abertura",
-                                                                      "texto":  "Primeira morte por mpox de 2026 em São Paulo."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "O que aconteceu",
-                                                                      "texto":  "Homem de 30 anos, viagem ao exterior, internado em 24/11, morreu em 11/12."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Na prática",
-                                                                      "texto":  "Suspeite de mpox em lesões compatíveis com história de viagem."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Fechamento",
-                                                                      "texto":  "Você sabe como notificar um caso suspeito?"
-                                                                  }
-                                                              ]
-                                              },
-                                              {
-                                                  "id":  "fd0b552ae69d",
-                                                  "chamada":  "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-                                                  "por_que_importa":  "O clínico faz o seguimento pós-AVC; metas pressóricas definem prevenção secundária.",
-                                                  "formato":  "Carrossel",
-                                                  "gancho":  "Depois do AVC isquêmico, quão baixo deve ir a pressão?",
-                                                  "resumo":  "Reportagem da Afya indica que o controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico. Confira na fonte o desenho do estudo e as metas usadas.",
-                                                  "roteiro":  [
-                                                                  {
-                                                                      "etapa":  "Abertura",
-                                                                      "texto":  "No seguimento pós-AVC, qual a meta de pressão?"
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "O que aconteceu",
-                                                                      "texto":  "Controle pressórico intensivo reduziu eventos cardiovasculares após AVC isquêmico."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Na prática",
-                                                                      "texto":  "Revise metas pressóricas na prevenção secundária; veja a fonte."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Fechamento",
-                                                                      "texto":  "Você usa metas mais rígidas após AVC?"
-                                                                  }
-                                                              ]
-                                              },
-                                              {
-                                                  "id":  "5ac25e8e1f0d",
-                                                  "chamada":  "IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste",
-                                                  "por_que_importa":  "Rastreamento por IA deve chegar ao consultório; convém avaliar com ceticismo.",
-                                                  "formato":  "Debate",
-                                                  "gancho":  "Uma IA previu infarto 8 anos antes. Dá para confiar?",
-                                                  "resumo":  "Reportagem do UOL descreve testes em que a IA previu infarto 8 anos antes e identificou 100% dos cânceres de rim. Confira na fonte a amostra e a validação.",
-                                                  "roteiro":  [
-                                                                  {
-                                                                      "etapa":  "Abertura",
-                                                                      "texto":  "Uma IA prevê infarto com 8 anos de antecedência."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "O que aconteceu",
-                                                                      "texto":  "Em teste, a IA previu infarto 8 anos antes e achou 100% dos cânceres de rim."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Na prática",
-                                                                      "texto":  "Veja na fonte o tamanho da amostra antes de tirar conclusões."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Fechamento",
-                                                                      "texto":  "Você usaria IA para rastrear risco?"
-                                                                  }
-                                                              ]
-                                              },
-                                              {
-                                                  "id":  "0fe26eb32aab",
-                                                  "chamada":  "Estudo investiga como suspender o tratamento da leucemia mieloide crônica",
-                                                  "por_que_importa":  "Quem trata LMC convive com ITQ por anos; critérios para suspender mudam a conversa com o paciente.",
-                                                  "formato":  "Notícia rápida",
-                                                  "gancho":  "Dá para parar o tratamento da leucemia mieloide crônica?",
-                                                  "resumo":  "Estudo investiga o perfil imune e como suspender o tratamento da LMC, hoje feito com inibidores de tirosina quinase fornecidos pelo SUS. Confira na fonte os critérios.",
-                                                  "roteiro":  [
-                                                                  {
-                                                                      "etapa":  "Abertura",
-                                                                      "texto":  "Dá para suspender o tratamento da LMC?"
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "O que aconteceu",
-                                                                      "texto":  "Estudo investiga o perfil imune de pacientes e como suspender os ITQ."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Na prática",
-                                                                      "texto":  "Veja na fonte os critérios antes de discutir suspensão com pacientes."
-                                                                  },
-                                                                  {
-                                                                      "etapa":  "Fechamento",
-                                                                      "texto":  "Você já conversou sobre suspensão com seus pacientes?"
-                                                                  }
-                                                              ]
-                                              }
-                                          ],
-                              "intensiva":  [
-                                                {
-                                                    "id":  "94a29b4867fe",
-                                                    "chamada":  "AMIB publica diretrizes para avaliar o choque circulatório",
-                                                    "por_que_importa":  "O choque é o dia a dia da UTI; a diretriz da AMIB é referência nacional.",
-                                                    "formato":  "Carrossel",
-                                                    "gancho":  "Choque circulatório: a AMIB publicou diretrizes para avaliá-lo.",
-                                                    "resumo":  "A AMIB publicou diretrizes para a avaliação do choque circulatório. A notícia não traz detalhes; confira na fonte as recomendações e o que muda na abordagem inicial.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Choque circulatório na UTI: a AMIB atualizou a diretriz."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "A AMIB publicou diretrizes para avaliar o choque circulatório."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Compare a avaliação do seu serviço com a diretriz; veja a fonte."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "Qual parâmetro guia sua ressuscitação?"
-                                                                    }
-                                                                ]
-                                                },
-                                                {
-                                                    "id":  "572be470b791",
-                                                    "chamada":  "Sedação inalatória na insuficiência respiratória aguda",
-                                                    "por_que_importa":  "Sedação em ventilação mecânica é rotina da UTI; alternativas aos sedativos intravenosos entram em debate.",
-                                                    "formato":  "Carrossel",
-                                                    "gancho":  "Sedativos intravenosos têm efeitos adversos em ventilados.",
-                                                    "resumo":  "Artigo do JAMA discute sedação inalatória em insuficiência respiratória aguda e cita os eventos adversos dos sedativos intravenosos convencionais.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Sedação inalatória na insuficiência respiratória: vale a pena?"
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "O JAMA discute a sedação inalatória, dado o ônus dos sedativos intravenosos convencionais."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Veja o artigo para checar as evidências antes de mudar a prática."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "Você usaria sedação inalatória?"
-                                                                    }
-                                                                ]
-                                                },
-                                                {
-                                                    "id":  "cb41a8c4717d",
-                                                    "chamada":  "Quais as principais barreiras aos cuidados paliativos na UTI?",
-                                                    "por_que_importa":  "Paliativos na UTI são rotina do intensivista; reconhecer barreiras é o primeiro passo.",
-                                                    "formato":  "Debate",
-                                                    "gancho":  "O que impede paliativos de chegar à UTI?",
-                                                    "resumo":  "Reportagem da Afya discute as principais barreiras aos cuidados paliativos na UTI. Confira na fonte quais são.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Paliativos na UTI: o que atrapalha?"
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "A Afya reúne as principais barreiras aos cuidados paliativos na UTI."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Compare com a realidade da sua unidade; veja a fonte."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "Qual a maior barreira na sua UTI?"
-                                                                    }
-                                                                ]
-                                                },
-                                                {
-                                                    "id":  "5d64b9f3b1e5",
-                                                    "chamada":  "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio do sofrimento",
-                                                    "por_que_importa":  "O intensivista cuida de quem depende de suporte; encaminhar cedo muda a qualidade do fim de vida.",
-                                                    "formato":  "Opinião",
-                                                    "gancho":  "Chegar tarde aos paliativos custa alívio do sofrimento.",
-                                                    "resumo":  "Reportagem da Folha mostra pacientes que chegam tarde aos cuidados paliativos. Entre os casos, um homem que depende de ventilação e sonda após cinco cirurgias.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Quando o paciente chega tarde aos paliativos, perde alívio."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "A Folha mostra casos de chegada tardia, como um paciente dependente de ventilação e sonda."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Discuta metas de cuidado cedo, antes de o suporte se prolongar."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "Quando você aciona a equipe de paliativos?"
-                                                                    }
-                                                                ]
-                                                },
-                                                {
-                                                    "id":  "4f569df6df89",
-                                                    "chamada":  "Bebê engasgado com milho de pipoca se recupera na UTI após retirada do grão do pulmão",
-                                                    "por_que_importa":  "Corpo estranho em via aérea pediátrica exige UTI após a retirada; vale conhecer o caso.",
-                                                    "formato":  "Reels",
-                                                    "gancho":  "Um grão de milho de pipoca ficou no pulmão de um bebê.",
-                                                    "resumo":  "Bebê do Acre engasgado com milho de pipoca foi transferido a Santa Catarina, passou por procedimento que retirou o grão do pulmão e se recupera na UTI.",
-                                                    "roteiro":  [
-                                                                    {
-                                                                        "etapa":  "Abertura",
-                                                                        "texto":  "Bebê, UTI e um grão de milho no pulmão."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "O que aconteceu",
-                                                                        "texto":  "Bebê do Acre foi transferido a SC; o grão foi retirado e ele se recupera na UTI."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Na prática",
-                                                                        "texto":  "Fique atento à vigilância pós-retirada de corpo estranho."
-                                                                    },
-                                                                    {
-                                                                        "etapa":  "Fechamento",
-                                                                        "texto":  "Sua UTI está preparada para casos assim?"
-                                                                    }
-                                                                ]
-                                                }
-                                            ]
-                          },
-    "temas_semana":  [
-                         {
-                             "tema":  "Queimadas em Santarém e a resposta do SUS",
-                             "resumo":  "Santarém (PA) soma 860 casos de intoxicação por fumaça e investiga 3 mortes. A Força Nacional do SUS reforçou a missão com 34 profissionais, chegando a 44.",
-                             "ids":  [
-                                         "49d4c4bd2647",
-                                         "030dbbaf70bb",
-                                         "ff5de4c05ebe",
-                                         "31f4819897ea"
-                                     ],
-                             "ideias":  [
-                                            {
-                                                "formato":  "Reels",
-                                                "ideia":  "Mostre como reconhecer a intoxicação por fumaça no atendimento."
-                                            },
-                                            {
-                                                "formato":  "Carrossel",
-                                                "ideia":  "Monte um passo a passo de condutas diante de exposição à fumaça."
-                                            }
-                                        ],
-                             "especialidade":  "emergencia"
-                         },
-                         {
-                             "tema":  "Mpox: morte em São Paulo e dúvidas sobre a doença",
-                             "resumo":  "SP confirmou a primeira morte por mpox do ano: homem de 30 anos com viagem ao exterior. A família de um cineasta atribuiu a morte a uma reação imune rara após mpox.",
-                             "ids":  [
-                                         "0bc85b608ef9",
-                                         "4aa21fd3be05",
-                                         "6a23f7fbce62"
-                                     ],
-                             "ideias":  [
-                                            {
-                                                "formato":  "Reels",
-                                                "ideia":  "Explique quando suspeitar de mpox no consultório."
-                                            },
-                                            {
-                                                "formato":  "Debate",
-                                                "ideia":  "Discuta como orientar pacientes após as mortes noticiadas."
-                                            }
-                                        ],
-                             "especialidade":  "clinica"
-                         },
-                         {
-                             "tema":  "Engasgo e aspiração em crianças",
-                             "resumo":  "Um bebê do Acre engasgado com milho de pipoca foi levado a Santa Catarina para retirar o grão do pulmão. Outra reportagem liga a broncoaspiração ao risco de pneumonia.",
-                             "ids":  [
-                                         "4f569df6df89",
-                                         "a8a28be6dd2d",
-                                         "7a3d69698642",
-                                         "f4d406d3174e"
-                                     ],
-                             "ideias":  [
-                                            {
-                                                "formato":  "Reels",
-                                                "ideia":  "Ensine aos pais o que fazer e o que evitar em casos de engasgo."
-                                            },
-                                            {
-                                                "formato":  "Carrossel",
-                                                "ideia":  "Liste alimentos de risco para bebês e sinais de aspiração."
-                                            }
-                                        ],
-                             "especialidade":  "pediatria"
-                         },
-                         {
-                             "tema":  "Cuidados paliativos e sofrimento do intensivista",
-                             "resumo":  "Reportagens mostram a chegada tardia aos paliativos e as barreiras na UTI. Pesquisa citada pelo Estadão aponta 48,5% de médicos de UTI com esgotamento emocional elevado.",
-                             "ids":  [
-                                         "5d64b9f3b1e5",
-                                         "cb41a8c4717d",
-                                         "5119465e7532"
-                                     ],
-                             "ideias":  [
-                                            {
-                                                "formato":  "Debate",
-                                                "ideia":  "Pergunte à equipe da UTI quando é o momento de acionar paliativos."
-                                            },
-                                            {
-                                                "formato":  "Opinião",
-                                                "ideia":  "Reflita sobre o desgaste emocional de quem cuida de pacientes graves."
-                                            }
-                                        ],
-                             "especialidade":  "intensiva"
-                         },
-                         {
-                             "tema":  "Distribuição de médicos no Brasil segundo o CFM",
-                             "resumo":  "Estudo do CFM indica que 53% dos médicos são especialistas e se concentram nas capitais, sobretudo no Norte, que tem 4% dos especialistas.",
-                             "ids":  [
-                                         "956d2af43443",
-                                         "3132185d0e9a",
-                                         "192a91c947f8",
-                                         "a9d21e3026c0"
-                                     ],
-                             "ideias":  [
-                                            {
-                                                "formato":  "Opinião",
-                                                "ideia":  "Debata por que faltam especialistas fora das capitais."
-                                            },
-                                            {
-                                                "formato":  "Reels",
-                                                "ideia":  "Resuma os números da concentração de médicos por região."
-                                            }
-                                        ],
-                             "especialidade":  "geral"
-                         }
-                     ]
+  "data": "2026-12-15",
+  "atualizado": "2026-12-15T17:51:45+00:00",
+  "curadoria": "claude",
+  "curadoria_especialidades": "claude",
+  "destaques": [
+    {
+      "id": "0bc85b608ef9",
+      "chamada": "Mpox: SP confirma a primeira morte de 2026 e o Brasil chega a ao menos 4 óbitos no ano",
+      "por_que_importa": "Com a doença em alta, o médico precisa reconhecer mpox grave e perguntar sobre viagem e contato de risco. Confira na fonte o clado e as comorbidades do caso.",
+      "formato": "Reels",
+      "gancho": "Um homem de 30 anos morreu de mpox em São Paulo. Você sabe reconhecer o caso grave?",
+      "resumo": "São Paulo confirmou a primeira morte por mpox de 2026: homem de 30 anos, com histórico de viagem ao exterior, internado no Emílio Ribas em 24/11 e morto em 11/12. O Brasil soma ao menos 4 óbitos no ano, em meio a alta da doença.",
+      "roteiro": [
+        {
+          "etapa": "Abertura",
+          "texto": "Mpox matou um paciente de 30 anos em São Paulo. A doença está em alta no país."
+        },
+        {
+          "etapa": "O que aconteceu",
+          "texto": "Internado em 24/11 no Emílio Ribas, morreu em 11/12. Tinha histórico de viagem ao exterior."
+        },
+        {
+          "etapa": "Na prática",
+          "texto": "Pergunte sobre viagem e contato, avalie sinais de gravidade e notifique. Confira na fonte os detalhes do caso."
+        },
+        {
+          "etapa": "Fechamento",
+          "texto": "Você já atendeu mpox neste ano? Conte nos comentários como foi a evolução."
+        }
+      ],
+      "lido": false
+    },
+    {
+      "id": "136a9e5f10ea",
+      "chamada": "Anvisa aprova denecimigue (Frehemgo), medicamento mensal para hemofilia A",
+      "por_que_importa": "Uma opção de aplicação mensal pode mudar a adesão e a carga do tratamento crônico. Vale conferir indicação e acesso na bula e na fonte.",
+      "formato": "Notícia rápida",
+      "gancho": "Hemofilia A ganha um medicamento de aplicação mensal aprovado pela Anvisa.",
+      "resumo": "A Anvisa aprovou o denecimigue (Frehemgo) para hemofilia A em todas as faixas etárias. O medicamento tem potencial de reduzir a frequência dos sangramentos e a carga terapêutica do tratamento crônico.",
+      "roteiro": [
+        {
+          "etapa": "Abertura",
+          "texto": "Chegou ao Brasil um medicamento mensal para hemofilia A."
+        },
+        {
+          "etapa": "O que aconteceu",
+          "texto": "A Anvisa aprovou o denecimigue, o Frehemgo, para todas as faixas etárias."
+        },
+        {
+          "etapa": "Na prática",
+          "texto": "A proposta é menos sangramentos e menos carga de tratamento. Confira na fonte o mecanismo e quando indicar."
+        },
+        {
+          "etapa": "Fechamento",
+          "texto": "Aplicação mensal muda a adesão do seu paciente? Comente."
+        }
+      ],
+      "lido": false
+    },
+    {
+      "id": "40b1fdec088d",
+      "chamada": "Farmácia Popular vai oferecer remédios líquidos manipulados para crianças",
+      "por_que_importa": "Dose ajustada ao peso em formulação líquida facilita a prescrição pediátrica. Confira na fonte quais fármacos entram e como será o acesso.",
+      "formato": "Carrossel",
+      "gancho": "Prescrever para criança vai ficar mais fácil no SUS?",
+      "resumo": "O Farmácia Popular prevê oferecer remédios líquidos manipulados a 73 mil pessoas, com retirada gratuita mediante receita. O Ministério da Saúde indica o início para o primeiro semestre de 2027.",
+      "roteiro": [
+        {
+          "etapa": "Abertura",
+          "texto": "Remédio líquido para criança, de graça, com receita."
+        },
+        {
+          "etapa": "O que aconteceu",
+          "texto": "O Farmácia Popular vai oferecer manipulados líquidos a 73 mil pessoas, a partir do 1º semestre de 2027."
+        },
+        {
+          "etapa": "Na prática",
+          "texto": "Confira na fonte a lista de medicamentos e o fluxo da receita antes de orientar as famílias."
+        },
+        {
+          "etapa": "Fechamento",
+          "texto": "Que medicamento pediátrico líquido faz mais falta no seu serviço?"
+        }
+      ],
+      "lido": false
+    },
+    {
+      "id": "3b952f06f1bc",
+      "chamada": "Brasil desenvolve o primeiro soro do mundo contra veneno de abelhas africanizadas",
+      "por_que_importa": "Ataques maciços de abelhas podem evoluir com falência de órgãos. Um soro específico pode mudar o manejo no pronto-socorro; confira na fonte quando chega.",
+      "formato": "Reels",
+      "gancho": "Existe agora um soro contra ataque de abelhas. O que isso muda no pronto-socorro?",
+      "resumo": "Pesquisadores brasileiros criaram o soro antiapílico, o primeiro do mundo contra o veneno de abelhas africanizadas, após mais de 20 anos de pesquisa. Os ataques podem causar falência de órgãos e morte.",
+      "roteiro": [
+        {
+          "etapa": "Abertura",
+          "texto": "O Brasil criou o primeiro soro contra veneno de abelhas africanizadas."
+        },
+        {
+          "etapa": "O que aconteceu",
+          "texto": "É o soro antiapílico, fruto de mais de 20 anos de pesquisa. Confira na fonte a previsão de chegada."
+        },
+        {
+          "etapa": "Na prática",
+          "texto": "Ataque maciço pode levar à falência de órgãos. Confira na fonte indicação e protocolo antes de usar."
+        },
+        {
+          "etapa": "Fechamento",
+          "texto": "Você já atendeu ataque de abelhas? Conte como foi o manejo."
+        }
+      ],
+      "lido": false
+    },
+    {
+      "id": "94a29b4867fe",
+      "chamada": "AMIB publica diretrizes para avaliar o choque circulatório",
+      "por_que_importa": "Avaliar choque à beira do leito é rotina de UTI e de sala de emergência. Confira na fonte o que a AMIB recomenda como método e meta.",
+      "formato": "Carrossel",
+      "gancho": "A AMIB publicou novas diretrizes para avaliar o choque circulatório.",
+      "resumo": "A Associação de Medicina Intensiva Brasileira (AMIB) publicou diretrizes para avaliar o choque circulatório. O texto disponível traz só o título; confira na fonte as recomendações.",
+      "roteiro": [
+        {
+          "etapa": "Abertura",
+          "texto": "Choque circulatório: a AMIB tem novas diretrizes de avaliação."
+        },
+        {
+          "etapa": "O que aconteceu",
+          "texto": "A AMIB publicou o documento. Confira na fonte quais métodos e parâmetros ele recomenda."
+        },
+        {
+          "etapa": "Na prática",
+          "texto": "Compare o que a diretriz propõe com o seu protocolo de avaliação hemodinâmica no plantão."
+        },
+        {
+          "etapa": "Fechamento",
+          "texto": "Seu serviço já usa algum método de avaliação do choque? Qual?"
+        }
+      ],
+      "lido": false
+    }
+  ],
+  "por_especialidade": {
+    "emergencia": [
+      {
+        "id": "3b952f06f1bc",
+        "chamada": "Brasil desenvolve o primeiro soro do mundo contra veneno de abelhas africanizadas",
+        "por_que_importa": "Ataques maciços de abelhas podem evoluir com falência de órgãos. Um soro específico pode mudar o manejo no pronto-socorro; confira na fonte quando chega.",
+        "formato": "Reels",
+        "gancho": "Existe agora um soro contra ataque de abelhas. O que isso muda no pronto-socorro?",
+        "resumo": "Pesquisadores brasileiros criaram o soro antiapílico, o primeiro do mundo contra o veneno de abelhas africanizadas, após mais de 20 anos de pesquisa. Os ataques podem causar falência de órgãos e morte.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "O Brasil criou o primeiro soro contra veneno de abelhas africanizadas."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "É o soro antiapílico, fruto de mais de 20 anos de pesquisa. Confira na fonte a previsão de chegada."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Ataque maciço pode levar à falência de órgãos. Confira na fonte indicação e protocolo antes de usar."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Você já atendeu ataque de abelhas? Conte como foi o manejo."
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "94a29b4867fe",
+        "chamada": "AMIB publica diretrizes para avaliar o choque circulatório",
+        "por_que_importa": "Avaliar choque à beira do leito é rotina de UTI e de sala de emergência. Confira na fonte o que a AMIB recomenda como método e meta.",
+        "formato": "Carrossel",
+        "gancho": "A AMIB publicou novas diretrizes para avaliar o choque circulatório.",
+        "resumo": "A Associação de Medicina Intensiva Brasileira (AMIB) publicou diretrizes para avaliar o choque circulatório. O texto disponível traz só o título; confira na fonte as recomendações.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Choque circulatório: a AMIB tem novas diretrizes de avaliação."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "A AMIB publicou o documento. Confira na fonte quais métodos e parâmetros ele recomenda."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Compare o que a diretriz propõe com o seu protocolo de avaliação hemodinâmica no plantão."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Seu serviço já usa algum método de avaliação do choque? Qual?"
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "1190f6142d70",
+        "chamada": "Mpox pode levar a complicação neurológica rara: o caso do cineasta Caio Vieira",
+        "por_que_importa": "No plantão, déficit neurológico após infecção recente exige lembrar de causas pós-infecciosas. Confira na fonte o quadro clínico descrito.",
+        "formato": "Debate",
+        "gancho": "Déficit neurológico após mpox: você pensaria em complicação pós-infecciosa?",
+        "resumo": "Caio Vieira, 30 anos, morreu em 11/12 após complicação neurológica rara associada à mpox. A família informou que foi a encefalomielite disseminada aguda (ADEM), condição autoimune.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Mpox também pode atingir o sistema nervoso."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Um cineasta de 30 anos morreu após ADEM, doença neurológica autoimune rara, depois de infecção por mpox."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Com déficit neurológico após infecção recente, considere causa pós-infecciosa e acione a neurologia."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Você já viu neurológico após mpox? Compartilhe o caso."
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "db793c158f5d",
+        "chamada": "Milho no pulmão: caso de bebê no Acre alerta para a broncoaspiração em crianças",
+        "por_que_importa": "Corpo estranho em via aérea é emergência pediátrica comum. O caso lembra a orientação aos pais e o reconhecimento precoce no pronto-socorro.",
+        "formato": "Carrossel",
+        "gancho": "Um grão de milho levou um bebê de 1 ano à UTI. Como suspeitar de aspiração?",
+        "resumo": "Um bebê de 1 ano e 2 meses está há uma semana em UTI após aspirar milho e foi transferido do Acre para Santa Catarina. A broncoaspiração é comum em crianças e idosos.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Um grão de milho e uma semana de UTI."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Bebê de 1 ano e 2 meses aspirou milho e foi transferido do Acre para Santa Catarina."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Tosse, chiado ou desconforto súbito com alimento pequeno: suspeite de corpo estranho e oriente os pais."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Que orientação você dá aos pais sobre alimentos de risco?"
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "fd0b552ae69d",
+        "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+        "por_que_importa": "Na alta do AVC, a meta pressórica entra na conversa de prevenção secundária. Confira na fonte o desenho e a meta do estudo.",
+        "formato": "Notícia rápida",
+        "gancho": "Pressão mais controlada depois do AVC reduz novos eventos. Qual meta você usa?",
+        "resumo": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico, segundo a notícia. O resumo está vazio; confira na fonte o desenho do estudo e a meta pressórica.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Controlar mais a pressão depois do AVC pode evitar novos eventos."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Notícia aponta menos eventos cardiovasculares com controle pressórico intensivo após AVC isquêmico."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Confira na fonte a meta e a população do estudo antes de mudar a conduta."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Qual meta pressórica você persegue após AVC? Comente."
+          }
+        ],
+        "lido": false
+      }
+    ],
+    "pediatria": [
+      {
+        "id": "40b1fdec088d",
+        "chamada": "Farmácia Popular vai oferecer remédios líquidos manipulados para crianças",
+        "por_que_importa": "Formulação líquida permite dose ajustada ao peso. Confira na fonte quais fármacos entram e como funciona o acesso.",
+        "formato": "Carrossel",
+        "gancho": "Dose certa para cada criança: o SUS vai ter remédio líquido manipulado.",
+        "resumo": "O Farmácia Popular prevê oferecer remédios líquidos manipulados a 73 mil pessoas, com retirada gratuita mediante receita. O Ministério da Saúde indica o início para o primeiro semestre de 2027.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Remédio líquido para criança, de graça, com receita."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "O Farmácia Popular vai oferecer manipulados a 73 mil pessoas, a partir do 1º semestre de 2027."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Confira na fonte a lista de medicamentos e oriente as famílias sobre o fluxo da receita."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Qual medicamento pediátrico líquido mais falta no seu serviço?"
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "db793c158f5d",
+        "chamada": "Milho no pulmão: bebê do Acre mostra o risco de aspiração de corpo estranho",
+        "por_que_importa": "Aspiração de alimento é causa evitável de internação. A orientação aos pais faz parte da consulta de rotina.",
+        "formato": "Reels",
+        "gancho": "Bebê de 1 ano foi para a UTI por causa de um grão de milho.",
+        "resumo": "Um bebê de 1 ano e 2 meses está há uma semana em UTI após aspirar milho e foi transferido do Acre para Santa Catarina. A broncoaspiração é comum em crianças.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Um grão de milho levou um bebê à UTI."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Aos 1 ano e 2 meses, aspirou milho e foi transferido do Acre para Santa Catarina."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Na consulta, oriente sobre alimentos pequenos e duros e sobre sinais de engasgo."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Que alimento você mais alerta os pais a evitar?"
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "a1aa9b1c51e8",
+        "chamada": "Antibiótico logo após o nascimento não muda desfechos em prematuros muito pequenos estáveis",
+        "por_que_importa": "Evita antibiótico empírico desnecessário no berçário. Confira na fonte o desenho do ensaio e os critérios de inclusão.",
+        "formato": "Debate",
+        "gancho": "Antibiótico de rotina em prematuro estável: vale a pena?",
+        "resumo": "Ensaio controlado por placebo mostra que antibiótico iniciado logo após o nascimento não alterou enterocolite necrosante, sepse tardia ou morte em prematuros muito pequenos estáveis. Fonte: Medscape.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Antibiótico de rotina em prematuro estável pode não ajudar."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Ensaio com placebo: sem diferença em enterocolite, sepse tardia ou morte."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Confira na fonte quem foi incluído antes de rever o protocolo da sua UTI neonatal."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Sua unidade usa antibiótico empírico em prematuros estáveis?"
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "f4e8d945ee25",
+        "chamada": "Deixar a criança provar álcool pode favorecer o consumo precoce, aponta estudo",
+        "por_que_importa": "Ajuda a orientar famílias que acham inofensivo oferecer goles. Confira na fonte o desenho do estudo.",
+        "formato": "Reels",
+        "gancho": "Dar um golinho de bebida à criança pode aumentar o risco lá na frente.",
+        "resumo": "Estudo acompanhou adolescentes por seis anos e identificou maior risco de consumo sem supervisão entre crianças autorizadas a experimentar bebidas.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Um gole de álcool na infância não é inofensivo."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Estudo de seis anos: quem pôde provar bebida teve mais risco de beber sem supervisão."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Inclua o tema nas consultas de adolescentes e pergunte sobre a regra de casa."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Você aborda álcool na consulta do adolescente? Comente."
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "39c09e4e150e",
+        "chamada": "Trissomia 18 é incompatível com a vida? SBP traz o relatório da AAP de 2025",
+        "por_que_importa": "Muda o aconselhamento às famílias: a avaliação deve ser individual. Confira na fonte as recomendações.",
+        "formato": "Opinião",
+        "gancho": "Trissomia 18 já foi chamada de letal. A AAP diz que essa descrição mudou.",
+        "resumo": "A SBP comenta relatório da AAP de 2025: trissomias 13 e 18 foram descritas como uniformemente letais, mas isso não reflete a evolução documentada. Recomenda avaliação individualizada das intervenções.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Trissomia 18 é sempre incompatível com a vida?"
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "A AAP diz que a caracterização de letalidade uniforme não reflete a evolução documentada."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Recomenda avaliar de forma individual as intervenções médicas e cirúrgicas."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Como você conduz o aconselhamento a essas famílias?"
+          }
+        ],
+        "lido": false
+      }
+    ],
+    "clinica": [
+      {
+        "id": "136a9e5f10ea",
+        "chamada": "Anvisa aprova denecimigue (Frehemgo), medicamento mensal para hemofilia A",
+        "por_que_importa": "Uma opção de aplicação mensal pode mudar a adesão e a carga do tratamento crônico. Vale conferir indicação e acesso na bula e na fonte.",
+        "formato": "Notícia rápida",
+        "gancho": "Hemofilia A ganha um medicamento de aplicação mensal aprovado pela Anvisa.",
+        "resumo": "A Anvisa aprovou o denecimigue (Frehemgo) para hemofilia A em todas as faixas etárias. O medicamento tem potencial de reduzir a frequência dos sangramentos e a carga terapêutica do tratamento crônico.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Chegou ao Brasil um medicamento mensal para hemofilia A."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "A Anvisa aprovou o denecimigue, o Frehemgo, para todas as faixas etárias."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "A proposta é menos sangramentos e menos carga de tratamento. Confira na fonte o mecanismo e quando indicar."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Aplicação mensal muda a adesão do seu paciente? Comente."
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "0bc85b608ef9",
+        "chamada": "Mpox: SP confirma a primeira morte de 2026 e o Brasil chega a ao menos 4 óbitos no ano",
+        "por_que_importa": "Com a doença em alta, o médico precisa reconhecer mpox grave e perguntar sobre viagem e contato de risco. Confira na fonte o clado e as comorbidades do caso.",
+        "formato": "Reels",
+        "gancho": "Um homem de 30 anos morreu de mpox em São Paulo. Você sabe reconhecer o caso grave?",
+        "resumo": "São Paulo confirmou a primeira morte por mpox de 2026: homem de 30 anos, com histórico de viagem ao exterior, internado no Emílio Ribas em 24/11 e morto em 11/12. O Brasil soma ao menos 4 óbitos no ano, em meio a alta da doença.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Mpox matou um paciente de 30 anos em São Paulo. A doença está em alta no país."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Internado em 24/11 no Emílio Ribas, morreu em 11/12. Tinha histórico de viagem ao exterior."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Pergunte sobre viagem e contato, avalie sinais de gravidade e notifique. Confira na fonte os detalhes do caso."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Você já atendeu mpox neste ano? Conte nos comentários como foi a evolução."
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "f936a57e78a2",
+        "chamada": "SUS incorpora ribociclibe para câncer de mama inicial de alto risco de recorrência",
+        "por_que_importa": "Amplia o acesso no SUS; estudo citado aponta redução de quase 20% no risco de morte. Confira na fonte os critérios.",
+        "formato": "Notícia rápida",
+        "gancho": "O SUS vai oferecer ribociclibe no câncer de mama inicial de alto risco.",
+        "resumo": "O Ministério da Saúde incorporou o succinato de ribociclibe ao SUS para adultas com câncer de mama inicial e alto risco de recorrência, em decisão publicada no DOU. Estudo aponta redução de quase 20% no risco de morte.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "O SUS incorporou o ribociclibe no câncer de mama inicial."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Indicado a adultos com doença inicial e alto risco de recorrência. Estudo cita queda de quase 20% no risco de morte."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Confira na fonte os critérios de elegibilidade para saber quem pode receber."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Isso muda o encaminhamento no seu serviço?"
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "fd0b552ae69d",
+        "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
+        "por_que_importa": "Prevenção secundária pós-AVC passa pela pressão arterial. Confira na fonte a meta e a população do estudo.",
+        "formato": "Notícia rápida",
+        "gancho": "Controle intensivo da pressão após AVC reduz novos eventos.",
+        "resumo": "Notícia indica que o controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico. O resumo está vazio; confira na fonte o desenho do estudo e a meta pressórica.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Pressão bem controlada depois do AVC pode evitar novos eventos."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Notícia aponta menos eventos cardiovasculares com controle intensivo."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Confira na fonte a meta e o perfil dos pacientes antes de intensificar."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Qual meta você adota após AVC? Comente."
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "74d930d8d715",
+        "chamada": "Medicamento para diabetes pode reduzir inflamação vascular em duas semanas",
+        "por_que_importa": "Pode abrir novo olhar sobre proteção vascular no paciente obeso. Estudo pequeno, com mulheres obesas e pré-diabéticas.",
+        "formato": "Debate",
+        "gancho": "Um remédio de diabetes reduziu inflamação nos vasos em só duas semanas.",
+        "resumo": "Em estudo com mulheres obesas e pré-diabéticas, um medicamento para diabetes reduziu em 2 semanas aglomerados celulares associados à inflamação dos vasos. Confira na fonte qual fármaco foi usado.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Um remédio de diabetes pode acalmar a inflamação dos vasos."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Em mulheres obesas e pré-diabéticas, houve redução em 2 semanas."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "É um achado inicial. Confira na fonte o fármaco e o tamanho da amostra antes de extrapolar."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Isso muda como você enxerga o risco vascular do pré-diabético?"
+          }
+        ],
+        "lido": false
+      }
+    ],
+    "intensiva": [
+      {
+        "id": "94a29b4867fe",
+        "chamada": "AMIB publica diretrizes para avaliar o choque circulatório",
+        "por_que_importa": "Avaliar choque à beira do leito é rotina de UTI e de sala de emergência. Confira na fonte o que a AMIB recomenda como método e meta.",
+        "formato": "Carrossel",
+        "gancho": "A AMIB publicou novas diretrizes para avaliar o choque circulatório.",
+        "resumo": "A Associação de Medicina Intensiva Brasileira (AMIB) publicou diretrizes para avaliar o choque circulatório. O texto disponível traz só o título; confira na fonte as recomendações.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Choque circulatório: a AMIB tem novas diretrizes de avaliação."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "A AMIB publicou o documento. Confira na fonte quais métodos e parâmetros ele recomenda."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Compare o que a diretriz propõe com o seu protocolo de avaliação hemodinâmica no plantão."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Seu serviço já usa algum método de avaliação do choque? Qual?"
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "572be470b791",
+        "chamada": "JAMA: sedação inalatória na insuficiência respiratória hipoxêmica aguda",
+        "por_que_importa": "Sedativos venosos têm eventos adversos conhecidos; a alternativa inalatória entra no debate de sedação em ventilação mecânica.",
+        "formato": "Debate",
+        "gancho": "Sedar paciente em SDRA com gás inalatório: já é hora de discutir?",
+        "resumo": "Artigo do JAMA aborda sedação inalatória em pacientes com insuficiência respiratória hipoxêmica aguda ou SDRA em ventilação mecânica. Cita que benzodiazepínicos associam-se a delirium e coma.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Sedação inalatória em SDRA: o JAMA traz o tema."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Sedativos venosos têm efeitos adversos, como delirium e coma com benzodiazepínicos."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Confira na fonte o desenho e as conclusões antes de mudar o protocolo de sedação."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Você usaria sedação inalatória na sua UTI? Comente."
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "5d64b9f3b1e5",
+        "chamada": "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio",
+        "por_que_importa": "Na UTI, a indicação precoce de paliativos muda metas e conforto. Confira na fonte as barreiras descritas.",
+        "formato": "Opinião",
+        "gancho": "Por que os cuidados paliativos chegam tão tarde ao paciente crítico?",
+        "resumo": "Reportagem da Folha mostra pacientes que chegam tarde aos cuidados paliativos. O exemplo é um aposentado de 50 anos dependente de ventilação mecânica que buscava ficar 12 horas sem o aparelho.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Paliativos chegam tarde para muitos pacientes."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Reportagem mostra um paciente em ventilação mecânica que queria ficar 12 horas sem o aparelho."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Discuta metas de cuidado cedo com paciente e família, sem esperar a piora."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Quando você aciona os paliativos na UTI?"
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "cb41a8c4717d",
+        "chamada": "Quais as principais barreiras aos cuidados paliativos na UTI?",
+        "por_que_importa": "Identificar barreiras ajuda a mudar a rotina da unidade. Confira na fonte quais foram listadas.",
+        "formato": "Debate",
+        "gancho": "O que impede os paliativos de entrarem mais cedo na sua UTI?",
+        "resumo": "A notícia da Afya trata das principais barreiras aos cuidados paliativos na UTI. O resumo está vazio; confira na fonte quais barreiras foram descritas.",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Que barreiras travam os paliativos na UTI?"
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "A Afya discute as principais barreiras. Confira na fonte quais são."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Compare a lista com a realidade da sua unidade e escolha uma para mudar."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Qual é a maior barreira na sua UTI? Comente."
+          }
+        ],
+        "lido": false
+      },
+      {
+        "id": "1190f6142d70",
+        "chamada": "Mpox grave: complicação neurológica rara levou à morte um cineasta de 30 anos",
+        "por_que_importa": "Quadros graves de mpox podem chegar à UTI. Confira na fonte a evolução neurológica descrita.",
+        "formato": "Notícia rápida",
+        "gancho": "Mpox costuma ser leve, mas pode virar caso de UTI.",
+        "resumo": "Caio Vieira, 30 anos, morreu em 11/12 após complicação neurológica rara associada à mpox. A família informou que foi encefalomielite disseminada aguda (ADEM).",
+        "roteiro": [
+          {
+            "etapa": "Abertura",
+            "texto": "Mpox costuma ser leve, mas nem sempre."
+          },
+          {
+            "etapa": "O que aconteceu",
+            "texto": "Cineasta de 30 anos morreu após ADEM, complicação neurológica rara pós-mpox."
+          },
+          {
+            "etapa": "Na prática",
+            "texto": "Em quadro neurológico grave pós-infecção, pense em ADEM e discuta com a neurologia."
+          },
+          {
+            "etapa": "Fechamento",
+            "texto": "Você já teve um caso grave de mpox na UTI?"
+          }
+        ],
+        "lido": false
+      }
+    ]
+  },
+  "temas_semana": [
+    {
+      "tema": "Mpox em alta no Brasil",
+      "resumo": "O Brasil soma ao menos 4 mortes por mpox em 2026, com a primeira em São Paulo. Em paralelo, a morte de um cineasta de 30 anos por complicação neurológica rara (ADEM) chamou atenção para as formas graves.",
+      "ids": [
+        "0bc85b608ef9",
+        "74223165d732",
+        "1190f6142d70",
+        "cc4e8fec414c"
+      ],
+      "ideias": [
+        {
+          "formato": "Reels",
+          "ideia": "Mpox não é só lesão de pele: quando suspeitar de gravidade e notificar."
+        },
+        {
+          "formato": "Carrossel",
+          "ideia": "ADEM pós-mpox: sinais neurológicos que o plantonista não pode perder."
+        }
+      ],
+      "especialidade": "clinica"
+    },
+    {
+      "tema": "Medicamentos pediátricos no SUS",
+      "resumo": "O Farmácia Popular vai oferecer remédios líquidos manipulados para crianças a partir do primeiro semestre de 2027. O tema abre conversa sobre dose por peso e acesso.",
+      "ids": [
+        "40b1fdec088d",
+        "23abd529f9b3",
+        "c99b549aa346"
+      ],
+      "ideias": [
+        {
+          "formato": "Carrossel",
+          "ideia": "Como prescrever formulação líquida pediátrica e o que checar no acesso."
+        },
+        {
+          "formato": "Debate",
+          "ideia": "Que medicamento líquido faz mais falta ao pediatra no SUS?"
+        }
+      ],
+      "especialidade": "pediatria"
+    },
+    {
+      "tema": "Broncoaspiração e corpo estranho em crianças",
+      "resumo": "O caso do bebê do Acre que aspirou milho e foi transferido para Santa Catarina reacendeu o alerta sobre aspiração de alimentos. O tema serve para orientar famílias e treinar o reconhecimento no pronto-socorro.",
+      "ids": [
+        "db793c158f5d",
+        "310040813f13",
+        "4f569df6df89",
+        "7a3d69698642"
+      ],
+      "ideias": [
+        {
+          "formato": "Reels",
+          "ideia": "Grão de milho e outros alimentos de risco: o que dizer aos pais."
+        },
+        {
+          "formato": "Carrossel",
+          "ideia": "Sinais de aspiração de corpo estranho no pronto-socorro pediátrico."
+        }
+      ],
+      "especialidade": "emergencia"
+    },
+    {
+      "tema": "Paliativos e choque na terapia intensiva",
+      "resumo": "A AMIB publicou diretrizes sobre choque circulatório e a imprensa discute a chegada tardia dos paliativos. Dois temas de rotina da UTI na mesma semana.",
+      "ids": [
+        "94a29b4867fe",
+        "cb41a8c4717d",
+        "5d64b9f3b1e5"
+      ],
+      "ideias": [
+        {
+          "formato": "Debate",
+          "ideia": "Quando acionar os paliativos no paciente em choque ou ventilação mecânica."
+        },
+        {
+          "formato": "Carrossel",
+          "ideia": "Avaliação do choque: o que as diretrizes da AMIB trazem para o leito."
+        }
+      ],
+      "especialidade": "intensiva"
+    },
+    {
+      "tema": "Novos tratamentos aprovados e incorporados",
+      "resumo": "A Anvisa aprovou um medicamento mensal para hemofilia A e o SUS incorporou o ribociclibe para câncer de mama inicial de alto risco. Ambos mudam o acesso a terapias de alto custo.",
+      "ids": [
+        "136a9e5f10ea",
+        "1062c5966339",
+        "f936a57e78a2"
+      ],
+      "ideias": [
+        {
+          "formato": "Notícia rápida",
+          "ideia": "Hemofilia A: o que muda com o medicamento de aplicação mensal."
+        },
+        {
+          "formato": "Reels",
+          "ideia": "Ribociclibe no SUS: quem tem indicação no câncer de mama inicial."
+        }
+      ],
+      "especialidade": "clinica"
+    }
+  ]
 }
