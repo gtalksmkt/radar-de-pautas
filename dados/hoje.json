@@ -1,6 +1,6 @@
 {
   "data": "2026-12-15",
-  "atualizado": "2026-12-15T17:24:56Z",
+  "atualizado": "2026-12-15T17:39:47Z",
   "curadoria": "claude",
   "curadoria_especialidades": "claude",
   "destaques": [
@@ -28,7 +28,8 @@
           "etapa": "Fechamento",
           "texto": "Seus pacientes com hemofilia já perguntaram sobre isso?"
         }
-      ]
+      ],
+      "lido": false
     },
     {
       "id": "fd0b552ae69d",
@@ -54,7 +55,8 @@
           "etapa": "Fechamento",
           "texto": "Você já aplica metas mais rígidas no seguimento pós-AVC?"
         }
-      ]
+      ],
+      "lido": false
     },
     {
       "id": "94a29b4867fe",
@@ -80,7 +82,8 @@
           "etapa": "Fechamento",
           "texto": "Qual parâmetro você mais usa para guiar a ressuscitação?"
         }
-      ]
+      ],
+      "lido": false
     },
     {
       "id": "0bc85b608ef9",
@@ -106,7 +109,8 @@
           "etapa": "Fechamento",
           "texto": "Seu serviço sabe como notificar e isolar um caso suspeito?"
         }
-      ]
+      ],
+      "lido": false
     },
     {
       "id": "4f569df6df89",
@@ -132,7 +136,8 @@
           "etapa": "Fechamento",
           "texto": "Você já orientou as famílias sobre engasgo?"
         }
-      ]
+      ],
+      "lido": false
     }
   ],
   "por_especialidade": {
