@@ -1,21 +1,28 @@
 {
   "data": "2026-12-16",
-  "atualizado": "2026-12-16T19:05:26.5620891+00:00",
+  "atualizado": "2026-12-16T22:33:58.2192001+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
-    {
-      "id": "f1f66ee08fec",
-      "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
     {
       "id": "edddf3f3fe4b",
       "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
       "por_que_importa": "",
       "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "6967288794a8",
+      "chamada": "A Sociedade Brasileira de Cirurgia Plástica (SBCP) elaborou um parecer técnico com recomendações para a indicação de cirurgias plásticas em adolescentes. O documento, elaborado...",
+      "por_que_importa": "",
+      "formato": "Debate",
+      "gancho": ""
+    },
+    {
+      "id": "5d1cce60c902",
+      "chamada": "A Secretaria de Estado da Saúde de São Paulo confirmou, nesta quarta-feira (16), a segunda morte por mpox no estado em 2026. A vítima é um homem de 41 anos, morador de Mogi Guaç...",
+      "por_que_importa": "",
+      "formato": "Notícia rápida",
       "gancho": ""
     },
     {
@@ -31,24 +38,10 @@
       "por_que_importa": "",
       "formato": "Debate",
       "gancho": ""
-    },
-    {
-      "id": "01e29166fcd1",
-      "chamada": "Estudo conduzido no Hospital Sírio-Libanês mostra que análise periódica de DNA tumoral no sangue identifica sinais de resistência ao tratamento em pacientes com tumores metastát...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
-      {
-        "id": "f1f66ee08fec",
-        "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
       {
         "id": "edddf3f3fe4b",
         "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
@@ -57,17 +50,10 @@
         "gancho": ""
       },
       {
-        "id": "9bdb236b7f41",
-        "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+        "id": "6967288794a8",
+        "chamada": "A Sociedade Brasileira de Cirurgia Plástica (SBCP) elaborou um parecer técnico com recomendações para a indicação de cirurgias plásticas em adolescentes. O documento, elaborado...",
         "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "d5de803662f2",
-        "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
-        "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Debate",
         "gancho": ""
       },
       {
@@ -76,19 +62,10 @@
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
-      }
-    ],
-    "pediatria": [
-      {
-        "id": "f1f66ee08fec",
-        "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
       },
       {
-        "id": "9bdb236b7f41",
-        "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+        "id": "4516fabcb304",
+        "chamada": "Uma grávida de 29 anos morreu na sexta-feira (11) após sofrer uma convulsão enquanto tomava banho em sua casa, em Newton, no estado da Carolina do Norte, nos Estados Unidos. Mis...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -98,6 +75,15 @@
         "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
         "por_que_importa": "",
         "formato": "Reels",
+        "gancho": ""
+      }
+    ],
+    "pediatria": [
+      {
+        "id": "6967288794a8",
+        "chamada": "A Sociedade Brasileira de Cirurgia Plástica (SBCP) elaborou um parecer técnico com recomendações para a indicação de cirurgias plásticas em adolescentes. O documento, elaborado...",
+        "por_que_importa": "",
+        "formato": "Debate",
         "gancho": ""
       },
       {
@@ -108,21 +94,28 @@
         "gancho": ""
       },
       {
-        "id": "ad8a34f11ba1",
-        "chamada": "Imagens gravadas por Vanessa Pereira no sábado (à esquerda) e nesta terça-feira, após ter começado tratamento com pomada anbiótica. Arquivo Pessoal O caso de uma mulher que sofr...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      }
-    ],
-    "clinica": [
-      {
-        "id": "f1f66ee08fec",
-        "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+        "id": "40d6905d850d",
+        "chamada": "Pesquisa com 1.288 jovens de São Paulo e Porto Alegre revela que quadros abaixo do limiar diagnóstico já elevam risco de abandono escolar e idas ao pronto-socorro; maioria não r...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
+      {
+        "id": "81a9784827e9",
+        "chamada": "O inglês Bill Kober se tornou o homem mais velho do mundo a completar 25 flexões consecutivas, aos 98 anos e 165 dias, de acordo com o Guinness World Records. Em publicação nas...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "dee3eadb90a4",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "clinica": [
       {
         "id": "edddf3f3fe4b",
         "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
@@ -131,10 +124,24 @@
         "gancho": ""
       },
       {
-        "id": "9bdb236b7f41",
-        "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+        "id": "6967288794a8",
+        "chamada": "A Sociedade Brasileira de Cirurgia Plástica (SBCP) elaborou um parecer técnico com recomendações para a indicação de cirurgias plásticas em adolescentes. O documento, elaborado...",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "5dc76f3b5289",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "5d1cce60c902",
+        "chamada": "A Secretaria de Estado da Saúde de São Paulo confirmou, nesta quarta-feira (16), a segunda morte por mpox no estado em 2026. A vítima é um homem de 41 anos, morador de Mogi Guaç...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -143,35 +150,28 @@
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
-      },
+      }
+    ],
+    "intensiva": [
       {
         "id": "5dc76f3b5289",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
-      }
-    ],
-    "intensiva": [
-      {
-        "id": "f1f66ee08fec",
-        "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
       },
       {
-        "id": "9bdb236b7f41",
-        "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+        "id": "4516fabcb304",
+        "chamada": "Uma grávida de 29 anos morreu na sexta-feira (11) após sofrer uma convulsão enquanto tomava banho em sua casa, em Newton, no estado da Carolina do Norte, nos Estados Unidos. Mis...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "5dc76f3b5289",
+        "id": "dee3eadb90a4",
         "chamada": "",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f1f66ee08fec",
         "edddf3f3fe4b",
-        "9bdb236b7f41",
-        "d5de803662f2"
+        "6967288794a8",
+        "5dc76f3b5289",
+        "4516fabcb304"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+          "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
+          "formato": "Debate",
+          "ideia": "Sociedade médica brasileira endurece critérios para cirurgias plásticas em adolescentes; entenda"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f1f66ee08fec",
-        "9bdb236b7f41",
-        "d5de803662f2",
-        "4516fabcb304"
+        "6967288794a8",
+        "a5256a819b1c",
+        "40d6905d850d",
+        "81a9784827e9"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+          "formato": "Debate",
+          "ideia": "Sociedade médica brasileira endurece critérios para cirurgias plásticas em adolescentes; entenda"
         },
         {
-          "formato": "Reels",
-          "ideia": "Cacique Raoni: como o líder ultrapassou os 90 anos, feito raro para indígenas no Brasil"
+          "formato": "Debate",
+          "ideia": "Fachin recebe alta após noite em hospital e preside sessão do STF"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f1f66ee08fec",
         "edddf3f3fe4b",
-        "9bdb236b7f41",
-        "d5de803662f2"
+        "6967288794a8",
+        "5dc76f3b5289",
+        "5d1cce60c902"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+          "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
+          "formato": "Debate",
+          "ideia": "Sociedade médica brasileira endurece critérios para cirurgias plásticas em adolescentes; entenda"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f1f66ee08fec",
-        "9bdb236b7f41",
+        "5dc76f3b5289",
         "4516fabcb304",
-        "5dc76f3b5289"
+        "dee3eadb90a4",
+        "0f0490ba2f70"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+          "ideia": "Estudo identifica fatores prognósticos da sepse em pacientes com câncer na UTI"
         },
         {
           "formato": "Reels",
-          "ideia": "Cacique Raoni: como o líder ultrapassou os 90 anos, feito raro para indígenas no Brasil"
+          "ideia": "Grávida de 29 anos morre após sofrer convulsão durante banho em casa nos EUA"
         }
       ],
       "especialidade": "intensiva"
