@@ -1,797 +1,279 @@
 {
-  "data": "2026-12-15",
-  "atualizado": "2026-12-15T17:51:45+00:00",
-  "curadoria": "claude",
-  "curadoria_especialidades": "claude",
+  "data": "2026-12-16",
+  "atualizado": "2026-12-16T19:05:26.5620891+00:00",
+  "curadoria": "regras",
+  "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "0bc85b608ef9",
-      "chamada": "Mpox: SP confirma a primeira morte de 2026 e o Brasil chega a ao menos 4 óbitos no ano",
-      "por_que_importa": "Com a doença em alta, o médico precisa reconhecer mpox grave e perguntar sobre viagem e contato de risco. Confira na fonte o clado e as comorbidades do caso.",
-      "formato": "Reels",
-      "gancho": "Um homem de 30 anos morreu de mpox em São Paulo. Você sabe reconhecer o caso grave?",
-      "resumo": "São Paulo confirmou a primeira morte por mpox de 2026: homem de 30 anos, com histórico de viagem ao exterior, internado no Emílio Ribas em 24/11 e morto em 11/12. O Brasil soma ao menos 4 óbitos no ano, em meio a alta da doença.",
-      "roteiro": [
-        {
-          "etapa": "Abertura",
-          "texto": "Mpox matou um paciente de 30 anos em São Paulo. A doença está em alta no país."
-        },
-        {
-          "etapa": "O que aconteceu",
-          "texto": "Internado em 24/11 no Emílio Ribas, morreu em 11/12. Tinha histórico de viagem ao exterior."
-        },
-        {
-          "etapa": "Na prática",
-          "texto": "Pergunte sobre viagem e contato, avalie sinais de gravidade e notifique. Confira na fonte os detalhes do caso."
-        },
-        {
-          "etapa": "Fechamento",
-          "texto": "Você já atendeu mpox neste ano? Conte nos comentários como foi a evolução."
-        }
-      ],
-      "lido": false
+      "id": "f1f66ee08fec",
+      "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "edddf3f3fe4b",
+      "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "a5256a819b1c",
+      "chamada": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, passou a noite em um hospital particular de Brasília, após ter sido internado na tarde de terça-feira (15) com um q...",
+      "por_que_importa": "",
+      "formato": "Debate",
+      "gancho": ""
     },
     {
       "id": "136a9e5f10ea",
-      "chamada": "Anvisa aprova denecimigue (Frehemgo), medicamento mensal para hemofilia A",
-      "por_que_importa": "Uma opção de aplicação mensal pode mudar a adesão e a carga do tratamento crônico. Vale conferir indicação e acesso na bula e na fonte.",
-      "formato": "Notícia rápida",
-      "gancho": "Hemofilia A ganha um medicamento de aplicação mensal aprovado pela Anvisa.",
-      "resumo": "A Anvisa aprovou o denecimigue (Frehemgo) para hemofilia A em todas as faixas etárias. O medicamento tem potencial de reduzir a frequência dos sangramentos e a carga terapêutica do tratamento crônico.",
-      "roteiro": [
-        {
-          "etapa": "Abertura",
-          "texto": "Chegou ao Brasil um medicamento mensal para hemofilia A."
-        },
-        {
-          "etapa": "O que aconteceu",
-          "texto": "A Anvisa aprovou o denecimigue, o Frehemgo, para todas as faixas etárias."
-        },
-        {
-          "etapa": "Na prática",
-          "texto": "A proposta é menos sangramentos e menos carga de tratamento. Confira na fonte o mecanismo e quando indicar."
-        },
-        {
-          "etapa": "Fechamento",
-          "texto": "Aplicação mensal muda a adesão do seu paciente? Comente."
-        }
-      ],
-      "lido": false
+      "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou, nesta segunda-feira, um novo medicamento para pessoas com hemofilia A de todas as faixas etárias. O denecimigue, com...",
+      "por_que_importa": "",
+      "formato": "Debate",
+      "gancho": ""
     },
     {
-      "id": "40b1fdec088d",
-      "chamada": "Farmácia Popular vai oferecer remédios líquidos manipulados para crianças",
-      "por_que_importa": "Dose ajustada ao peso em formulação líquida facilita a prescrição pediátrica. Confira na fonte quais fármacos entram e como será o acesso.",
+      "id": "01e29166fcd1",
+      "chamada": "Estudo conduzido no Hospital Sírio-Libanês mostra que análise periódica de DNA tumoral no sangue identifica sinais de resistência ao tratamento em pacientes com tumores metastát...",
+      "por_que_importa": "",
       "formato": "Carrossel",
-      "gancho": "Prescrever para criança vai ficar mais fácil no SUS?",
-      "resumo": "O Farmácia Popular prevê oferecer remédios líquidos manipulados a 73 mil pessoas, com retirada gratuita mediante receita. O Ministério da Saúde indica o início para o primeiro semestre de 2027.",
-      "roteiro": [
-        {
-          "etapa": "Abertura",
-          "texto": "Remédio líquido para criança, de graça, com receita."
-        },
-        {
-          "etapa": "O que aconteceu",
-          "texto": "O Farmácia Popular vai oferecer manipulados líquidos a 73 mil pessoas, a partir do 1º semestre de 2027."
-        },
-        {
-          "etapa": "Na prática",
-          "texto": "Confira na fonte a lista de medicamentos e o fluxo da receita antes de orientar as famílias."
-        },
-        {
-          "etapa": "Fechamento",
-          "texto": "Que medicamento pediátrico líquido faz mais falta no seu serviço?"
-        }
-      ],
-      "lido": false
-    },
-    {
-      "id": "3b952f06f1bc",
-      "chamada": "Brasil desenvolve o primeiro soro do mundo contra veneno de abelhas africanizadas",
-      "por_que_importa": "Ataques maciços de abelhas podem evoluir com falência de órgãos. Um soro específico pode mudar o manejo no pronto-socorro; confira na fonte quando chega.",
-      "formato": "Reels",
-      "gancho": "Existe agora um soro contra ataque de abelhas. O que isso muda no pronto-socorro?",
-      "resumo": "Pesquisadores brasileiros criaram o soro antiapílico, o primeiro do mundo contra o veneno de abelhas africanizadas, após mais de 20 anos de pesquisa. Os ataques podem causar falência de órgãos e morte.",
-      "roteiro": [
-        {
-          "etapa": "Abertura",
-          "texto": "O Brasil criou o primeiro soro contra veneno de abelhas africanizadas."
-        },
-        {
-          "etapa": "O que aconteceu",
-          "texto": "É o soro antiapílico, fruto de mais de 20 anos de pesquisa. Confira na fonte a previsão de chegada."
-        },
-        {
-          "etapa": "Na prática",
-          "texto": "Ataque maciço pode levar à falência de órgãos. Confira na fonte indicação e protocolo antes de usar."
-        },
-        {
-          "etapa": "Fechamento",
-          "texto": "Você já atendeu ataque de abelhas? Conte como foi o manejo."
-        }
-      ],
-      "lido": false
-    },
-    {
-      "id": "94a29b4867fe",
-      "chamada": "AMIB publica diretrizes para avaliar o choque circulatório",
-      "por_que_importa": "Avaliar choque à beira do leito é rotina de UTI e de sala de emergência. Confira na fonte o que a AMIB recomenda como método e meta.",
-      "formato": "Carrossel",
-      "gancho": "A AMIB publicou novas diretrizes para avaliar o choque circulatório.",
-      "resumo": "A Associação de Medicina Intensiva Brasileira (AMIB) publicou diretrizes para avaliar o choque circulatório. O texto disponível traz só o título; confira na fonte as recomendações.",
-      "roteiro": [
-        {
-          "etapa": "Abertura",
-          "texto": "Choque circulatório: a AMIB tem novas diretrizes de avaliação."
-        },
-        {
-          "etapa": "O que aconteceu",
-          "texto": "A AMIB publicou o documento. Confira na fonte quais métodos e parâmetros ele recomenda."
-        },
-        {
-          "etapa": "Na prática",
-          "texto": "Compare o que a diretriz propõe com o seu protocolo de avaliação hemodinâmica no plantão."
-        },
-        {
-          "etapa": "Fechamento",
-          "texto": "Seu serviço já usa algum método de avaliação do choque? Qual?"
-        }
-      ],
-      "lido": false
+      "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "3b952f06f1bc",
-        "chamada": "Brasil desenvolve o primeiro soro do mundo contra veneno de abelhas africanizadas",
-        "por_que_importa": "Ataques maciços de abelhas podem evoluir com falência de órgãos. Um soro específico pode mudar o manejo no pronto-socorro; confira na fonte quando chega.",
+        "id": "f1f66ee08fec",
+        "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "edddf3f3fe4b",
+        "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "9bdb236b7f41",
+        "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+        "por_que_importa": "",
         "formato": "Reels",
-        "gancho": "Existe agora um soro contra ataque de abelhas. O que isso muda no pronto-socorro?",
-        "resumo": "Pesquisadores brasileiros criaram o soro antiapílico, o primeiro do mundo contra o veneno de abelhas africanizadas, após mais de 20 anos de pesquisa. Os ataques podem causar falência de órgãos e morte.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "O Brasil criou o primeiro soro contra veneno de abelhas africanizadas."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "É o soro antiapílico, fruto de mais de 20 anos de pesquisa. Confira na fonte a previsão de chegada."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Ataque maciço pode levar à falência de órgãos. Confira na fonte indicação e protocolo antes de usar."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Você já atendeu ataque de abelhas? Conte como foi o manejo."
-          }
-        ],
-        "lido": false
+        "gancho": ""
       },
       {
-        "id": "94a29b4867fe",
-        "chamada": "AMIB publica diretrizes para avaliar o choque circulatório",
-        "por_que_importa": "Avaliar choque à beira do leito é rotina de UTI e de sala de emergência. Confira na fonte o que a AMIB recomenda como método e meta.",
+        "id": "d5de803662f2",
+        "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "5dc76f3b5289",
+        "chamada": "",
+        "por_que_importa": "",
         "formato": "Carrossel",
-        "gancho": "A AMIB publicou novas diretrizes para avaliar o choque circulatório.",
-        "resumo": "A Associação de Medicina Intensiva Brasileira (AMIB) publicou diretrizes para avaliar o choque circulatório. O texto disponível traz só o título; confira na fonte as recomendações.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Choque circulatório: a AMIB tem novas diretrizes de avaliação."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "A AMIB publicou o documento. Confira na fonte quais métodos e parâmetros ele recomenda."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Compare o que a diretriz propõe com o seu protocolo de avaliação hemodinâmica no plantão."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Seu serviço já usa algum método de avaliação do choque? Qual?"
-          }
-        ],
-        "lido": false
-      },
-      {
-        "id": "1190f6142d70",
-        "chamada": "Mpox pode levar a complicação neurológica rara: o caso do cineasta Caio Vieira",
-        "por_que_importa": "No plantão, déficit neurológico após infecção recente exige lembrar de causas pós-infecciosas. Confira na fonte o quadro clínico descrito.",
-        "formato": "Debate",
-        "gancho": "Déficit neurológico após mpox: você pensaria em complicação pós-infecciosa?",
-        "resumo": "Caio Vieira, 30 anos, morreu em 11/12 após complicação neurológica rara associada à mpox. A família informou que foi a encefalomielite disseminada aguda (ADEM), condição autoimune.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Mpox também pode atingir o sistema nervoso."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Um cineasta de 30 anos morreu após ADEM, doença neurológica autoimune rara, depois de infecção por mpox."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Com déficit neurológico após infecção recente, considere causa pós-infecciosa e acione a neurologia."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Você já viu neurológico após mpox? Compartilhe o caso."
-          }
-        ],
-        "lido": false
-      },
-      {
-        "id": "db793c158f5d",
-        "chamada": "Milho no pulmão: caso de bebê no Acre alerta para a broncoaspiração em crianças",
-        "por_que_importa": "Corpo estranho em via aérea é emergência pediátrica comum. O caso lembra a orientação aos pais e o reconhecimento precoce no pronto-socorro.",
-        "formato": "Carrossel",
-        "gancho": "Um grão de milho levou um bebê de 1 ano à UTI. Como suspeitar de aspiração?",
-        "resumo": "Um bebê de 1 ano e 2 meses está há uma semana em UTI após aspirar milho e foi transferido do Acre para Santa Catarina. A broncoaspiração é comum em crianças e idosos.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Um grão de milho e uma semana de UTI."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Bebê de 1 ano e 2 meses aspirou milho e foi transferido do Acre para Santa Catarina."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Tosse, chiado ou desconforto súbito com alimento pequeno: suspeite de corpo estranho e oriente os pais."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Que orientação você dá aos pais sobre alimentos de risco?"
-          }
-        ],
-        "lido": false
-      },
-      {
-        "id": "fd0b552ae69d",
-        "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-        "por_que_importa": "Na alta do AVC, a meta pressórica entra na conversa de prevenção secundária. Confira na fonte o desenho e a meta do estudo.",
-        "formato": "Notícia rápida",
-        "gancho": "Pressão mais controlada depois do AVC reduz novos eventos. Qual meta você usa?",
-        "resumo": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico, segundo a notícia. O resumo está vazio; confira na fonte o desenho do estudo e a meta pressórica.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Controlar mais a pressão depois do AVC pode evitar novos eventos."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Notícia aponta menos eventos cardiovasculares com controle pressórico intensivo após AVC isquêmico."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Confira na fonte a meta e a população do estudo antes de mudar a conduta."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Qual meta pressórica você persegue após AVC? Comente."
-          }
-        ],
-        "lido": false
+        "gancho": ""
       }
     ],
     "pediatria": [
       {
-        "id": "40b1fdec088d",
-        "chamada": "Farmácia Popular vai oferecer remédios líquidos manipulados para crianças",
-        "por_que_importa": "Formulação líquida permite dose ajustada ao peso. Confira na fonte quais fármacos entram e como funciona o acesso.",
+        "id": "f1f66ee08fec",
+        "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+        "por_que_importa": "",
         "formato": "Carrossel",
-        "gancho": "Dose certa para cada criança: o SUS vai ter remédio líquido manipulado.",
-        "resumo": "O Farmácia Popular prevê oferecer remédios líquidos manipulados a 73 mil pessoas, com retirada gratuita mediante receita. O Ministério da Saúde indica o início para o primeiro semestre de 2027.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Remédio líquido para criança, de graça, com receita."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "O Farmácia Popular vai oferecer manipulados a 73 mil pessoas, a partir do 1º semestre de 2027."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Confira na fonte a lista de medicamentos e oriente as famílias sobre o fluxo da receita."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Qual medicamento pediátrico líquido mais falta no seu serviço?"
-          }
-        ],
-        "lido": false
+        "gancho": ""
       },
       {
-        "id": "db793c158f5d",
-        "chamada": "Milho no pulmão: bebê do Acre mostra o risco de aspiração de corpo estranho",
-        "por_que_importa": "Aspiração de alimento é causa evitável de internação. A orientação aos pais faz parte da consulta de rotina.",
+        "id": "9bdb236b7f41",
+        "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+        "por_que_importa": "",
         "formato": "Reels",
-        "gancho": "Bebê de 1 ano foi para a UTI por causa de um grão de milho.",
-        "resumo": "Um bebê de 1 ano e 2 meses está há uma semana em UTI após aspirar milho e foi transferido do Acre para Santa Catarina. A broncoaspiração é comum em crianças.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Um grão de milho levou um bebê à UTI."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Aos 1 ano e 2 meses, aspirou milho e foi transferido do Acre para Santa Catarina."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Na consulta, oriente sobre alimentos pequenos e duros e sobre sinais de engasgo."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Que alimento você mais alerta os pais a evitar?"
-          }
-        ],
-        "lido": false
+        "gancho": ""
       },
       {
-        "id": "a1aa9b1c51e8",
-        "chamada": "Antibiótico logo após o nascimento não muda desfechos em prematuros muito pequenos estáveis",
-        "por_que_importa": "Evita antibiótico empírico desnecessário no berçário. Confira na fonte o desenho do ensaio e os critérios de inclusão.",
+        "id": "d5de803662f2",
+        "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "a5256a819b1c",
+        "chamada": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, passou a noite em um hospital particular de Brasília, após ter sido internado na tarde de terça-feira (15) com um q...",
+        "por_que_importa": "",
         "formato": "Debate",
-        "gancho": "Antibiótico de rotina em prematuro estável: vale a pena?",
-        "resumo": "Ensaio controlado por placebo mostra que antibiótico iniciado logo após o nascimento não alterou enterocolite necrosante, sepse tardia ou morte em prematuros muito pequenos estáveis. Fonte: Medscape.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Antibiótico de rotina em prematuro estável pode não ajudar."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Ensaio com placebo: sem diferença em enterocolite, sepse tardia ou morte."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Confira na fonte quem foi incluído antes de rever o protocolo da sua UTI neonatal."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Sua unidade usa antibiótico empírico em prematuros estáveis?"
-          }
-        ],
-        "lido": false
+        "gancho": ""
       },
       {
-        "id": "f4e8d945ee25",
-        "chamada": "Deixar a criança provar álcool pode favorecer o consumo precoce, aponta estudo",
-        "por_que_importa": "Ajuda a orientar famílias que acham inofensivo oferecer goles. Confira na fonte o desenho do estudo.",
-        "formato": "Reels",
-        "gancho": "Dar um golinho de bebida à criança pode aumentar o risco lá na frente.",
-        "resumo": "Estudo acompanhou adolescentes por seis anos e identificou maior risco de consumo sem supervisão entre crianças autorizadas a experimentar bebidas.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Um gole de álcool na infância não é inofensivo."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Estudo de seis anos: quem pôde provar bebida teve mais risco de beber sem supervisão."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Inclua o tema nas consultas de adolescentes e pergunte sobre a regra de casa."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Você aborda álcool na consulta do adolescente? Comente."
-          }
-        ],
-        "lido": false
-      },
-      {
-        "id": "39c09e4e150e",
-        "chamada": "Trissomia 18 é incompatível com a vida? SBP traz o relatório da AAP de 2025",
-        "por_que_importa": "Muda o aconselhamento às famílias: a avaliação deve ser individual. Confira na fonte as recomendações.",
-        "formato": "Opinião",
-        "gancho": "Trissomia 18 já foi chamada de letal. A AAP diz que essa descrição mudou.",
-        "resumo": "A SBP comenta relatório da AAP de 2025: trissomias 13 e 18 foram descritas como uniformemente letais, mas isso não reflete a evolução documentada. Recomenda avaliação individualizada das intervenções.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Trissomia 18 é sempre incompatível com a vida?"
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "A AAP diz que a caracterização de letalidade uniforme não reflete a evolução documentada."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Recomenda avaliar de forma individual as intervenções médicas e cirúrgicas."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Como você conduz o aconselhamento a essas famílias?"
-          }
-        ],
-        "lido": false
+        "id": "ad8a34f11ba1",
+        "chamada": "Imagens gravadas por Vanessa Pereira no sábado (à esquerda) e nesta terça-feira, após ter começado tratamento com pomada anbiótica. Arquivo Pessoal O caso de uma mulher que sofr...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
       }
     ],
     "clinica": [
       {
-        "id": "136a9e5f10ea",
-        "chamada": "Anvisa aprova denecimigue (Frehemgo), medicamento mensal para hemofilia A",
-        "por_que_importa": "Uma opção de aplicação mensal pode mudar a adesão e a carga do tratamento crônico. Vale conferir indicação e acesso na bula e na fonte.",
-        "formato": "Notícia rápida",
-        "gancho": "Hemofilia A ganha um medicamento de aplicação mensal aprovado pela Anvisa.",
-        "resumo": "A Anvisa aprovou o denecimigue (Frehemgo) para hemofilia A em todas as faixas etárias. O medicamento tem potencial de reduzir a frequência dos sangramentos e a carga terapêutica do tratamento crônico.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Chegou ao Brasil um medicamento mensal para hemofilia A."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "A Anvisa aprovou o denecimigue, o Frehemgo, para todas as faixas etárias."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "A proposta é menos sangramentos e menos carga de tratamento. Confira na fonte o mecanismo e quando indicar."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Aplicação mensal muda a adesão do seu paciente? Comente."
-          }
-        ],
-        "lido": false
+        "id": "f1f66ee08fec",
+        "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
       },
       {
-        "id": "0bc85b608ef9",
-        "chamada": "Mpox: SP confirma a primeira morte de 2026 e o Brasil chega a ao menos 4 óbitos no ano",
-        "por_que_importa": "Com a doença em alta, o médico precisa reconhecer mpox grave e perguntar sobre viagem e contato de risco. Confira na fonte o clado e as comorbidades do caso.",
+        "id": "edddf3f3fe4b",
+        "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "9bdb236b7f41",
+        "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+        "por_que_importa": "",
         "formato": "Reels",
-        "gancho": "Um homem de 30 anos morreu de mpox em São Paulo. Você sabe reconhecer o caso grave?",
-        "resumo": "São Paulo confirmou a primeira morte por mpox de 2026: homem de 30 anos, com histórico de viagem ao exterior, internado no Emílio Ribas em 24/11 e morto em 11/12. O Brasil soma ao menos 4 óbitos no ano, em meio a alta da doença.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Mpox matou um paciente de 30 anos em São Paulo. A doença está em alta no país."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Internado em 24/11 no Emílio Ribas, morreu em 11/12. Tinha histórico de viagem ao exterior."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Pergunte sobre viagem e contato, avalie sinais de gravidade e notifique. Confira na fonte os detalhes do caso."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Você já atendeu mpox neste ano? Conte nos comentários como foi a evolução."
-          }
-        ],
-        "lido": false
+        "gancho": ""
       },
       {
-        "id": "f936a57e78a2",
-        "chamada": "SUS incorpora ribociclibe para câncer de mama inicial de alto risco de recorrência",
-        "por_que_importa": "Amplia o acesso no SUS; estudo citado aponta redução de quase 20% no risco de morte. Confira na fonte os critérios.",
-        "formato": "Notícia rápida",
-        "gancho": "O SUS vai oferecer ribociclibe no câncer de mama inicial de alto risco.",
-        "resumo": "O Ministério da Saúde incorporou o succinato de ribociclibe ao SUS para adultas com câncer de mama inicial e alto risco de recorrência, em decisão publicada no DOU. Estudo aponta redução de quase 20% no risco de morte.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "O SUS incorporou o ribociclibe no câncer de mama inicial."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Indicado a adultos com doença inicial e alto risco de recorrência. Estudo cita queda de quase 20% no risco de morte."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Confira na fonte os critérios de elegibilidade para saber quem pode receber."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Isso muda o encaminhamento no seu serviço?"
-          }
-        ],
-        "lido": false
+        "id": "d5de803662f2",
+        "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
       },
       {
-        "id": "fd0b552ae69d",
-        "chamada": "Controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico",
-        "por_que_importa": "Prevenção secundária pós-AVC passa pela pressão arterial. Confira na fonte a meta e a população do estudo.",
-        "formato": "Notícia rápida",
-        "gancho": "Controle intensivo da pressão após AVC reduz novos eventos.",
-        "resumo": "Notícia indica que o controle pressórico intensivo reduz eventos cardiovasculares após AVC isquêmico. O resumo está vazio; confira na fonte o desenho do estudo e a meta pressórica.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Pressão bem controlada depois do AVC pode evitar novos eventos."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Notícia aponta menos eventos cardiovasculares com controle intensivo."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Confira na fonte a meta e o perfil dos pacientes antes de intensificar."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Qual meta você adota após AVC? Comente."
-          }
-        ],
-        "lido": false
-      },
-      {
-        "id": "74d930d8d715",
-        "chamada": "Medicamento para diabetes pode reduzir inflamação vascular em duas semanas",
-        "por_que_importa": "Pode abrir novo olhar sobre proteção vascular no paciente obeso. Estudo pequeno, com mulheres obesas e pré-diabéticas.",
-        "formato": "Debate",
-        "gancho": "Um remédio de diabetes reduziu inflamação nos vasos em só duas semanas.",
-        "resumo": "Em estudo com mulheres obesas e pré-diabéticas, um medicamento para diabetes reduziu em 2 semanas aglomerados celulares associados à inflamação dos vasos. Confira na fonte qual fármaco foi usado.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Um remédio de diabetes pode acalmar a inflamação dos vasos."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Em mulheres obesas e pré-diabéticas, houve redução em 2 semanas."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "É um achado inicial. Confira na fonte o fármaco e o tamanho da amostra antes de extrapolar."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Isso muda como você enxerga o risco vascular do pré-diabético?"
-          }
-        ],
-        "lido": false
+        "id": "5dc76f3b5289",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
       }
     ],
     "intensiva": [
       {
-        "id": "94a29b4867fe",
-        "chamada": "AMIB publica diretrizes para avaliar o choque circulatório",
-        "por_que_importa": "Avaliar choque à beira do leito é rotina de UTI e de sala de emergência. Confira na fonte o que a AMIB recomenda como método e meta.",
+        "id": "f1f66ee08fec",
+        "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+        "por_que_importa": "",
         "formato": "Carrossel",
-        "gancho": "A AMIB publicou novas diretrizes para avaliar o choque circulatório.",
-        "resumo": "A Associação de Medicina Intensiva Brasileira (AMIB) publicou diretrizes para avaliar o choque circulatório. O texto disponível traz só o título; confira na fonte as recomendações.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Choque circulatório: a AMIB tem novas diretrizes de avaliação."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "A AMIB publicou o documento. Confira na fonte quais métodos e parâmetros ele recomenda."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Compare o que a diretriz propõe com o seu protocolo de avaliação hemodinâmica no plantão."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Seu serviço já usa algum método de avaliação do choque? Qual?"
-          }
-        ],
-        "lido": false
+        "gancho": ""
       },
       {
-        "id": "572be470b791",
-        "chamada": "JAMA: sedação inalatória na insuficiência respiratória hipoxêmica aguda",
-        "por_que_importa": "Sedativos venosos têm eventos adversos conhecidos; a alternativa inalatória entra no debate de sedação em ventilação mecânica.",
+        "id": "9bdb236b7f41",
+        "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "5dc76f3b5289",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "0f0490ba2f70",
+        "chamada": "",
+        "por_que_importa": "",
         "formato": "Debate",
-        "gancho": "Sedar paciente em SDRA com gás inalatório: já é hora de discutir?",
-        "resumo": "Artigo do JAMA aborda sedação inalatória em pacientes com insuficiência respiratória hipoxêmica aguda ou SDRA em ventilação mecânica. Cita que benzodiazepínicos associam-se a delirium e coma.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Sedação inalatória em SDRA: o JAMA traz o tema."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Sedativos venosos têm efeitos adversos, como delirium e coma com benzodiazepínicos."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Confira na fonte o desenho e as conclusões antes de mudar o protocolo de sedação."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Você usaria sedação inalatória na sua UTI? Comente."
-          }
-        ],
-        "lido": false
+        "gancho": ""
       },
       {
         "id": "5d64b9f3b1e5",
-        "chamada": "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio",
-        "por_que_importa": "Na UTI, a indicação precoce de paliativos muda metas e conforto. Confira na fonte as barreiras descritas.",
-        "formato": "Opinião",
-        "gancho": "Por que os cuidados paliativos chegam tão tarde ao paciente crítico?",
-        "resumo": "Reportagem da Folha mostra pacientes que chegam tarde aos cuidados paliativos. O exemplo é um aposentado de 50 anos dependente de ventilação mecânica que buscava ficar 12 horas sem o aparelho.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Paliativos chegam tarde para muitos pacientes."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Reportagem mostra um paciente em ventilação mecânica que queria ficar 12 horas sem o aparelho."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Discuta metas de cuidado cedo com paciente e família, sem esperar a piora."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Quando você aciona os paliativos na UTI?"
-          }
-        ],
-        "lido": false
-      },
-      {
-        "id": "cb41a8c4717d",
-        "chamada": "Quais as principais barreiras aos cuidados paliativos na UTI?",
-        "por_que_importa": "Identificar barreiras ajuda a mudar a rotina da unidade. Confira na fonte quais foram listadas.",
-        "formato": "Debate",
-        "gancho": "O que impede os paliativos de entrarem mais cedo na sua UTI?",
-        "resumo": "A notícia da Afya trata das principais barreiras aos cuidados paliativos na UTI. O resumo está vazio; confira na fonte quais barreiras foram descritas.",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Que barreiras travam os paliativos na UTI?"
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "A Afya discute as principais barreiras. Confira na fonte quais são."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Compare a lista com a realidade da sua unidade e escolha uma para mudar."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Qual é a maior barreira na sua UTI? Comente."
-          }
-        ],
-        "lido": false
-      },
-      {
-        "id": "1190f6142d70",
-        "chamada": "Mpox grave: complicação neurológica rara levou à morte um cineasta de 30 anos",
-        "por_que_importa": "Quadros graves de mpox podem chegar à UTI. Confira na fonte a evolução neurológica descrita.",
-        "formato": "Notícia rápida",
-        "gancho": "Mpox costuma ser leve, mas pode virar caso de UTI.",
-        "resumo": "Caio Vieira, 30 anos, morreu em 11/12 após complicação neurológica rara associada à mpox. A família informou que foi encefalomielite disseminada aguda (ADEM).",
-        "roteiro": [
-          {
-            "etapa": "Abertura",
-            "texto": "Mpox costuma ser leve, mas nem sempre."
-          },
-          {
-            "etapa": "O que aconteceu",
-            "texto": "Cineasta de 30 anos morreu após ADEM, complicação neurológica rara pós-mpox."
-          },
-          {
-            "etapa": "Na prática",
-            "texto": "Em quadro neurológico grave pós-infecção, pense em ADEM e discuta com a neurologia."
-          },
-          {
-            "etapa": "Fechamento",
-            "texto": "Você já teve um caso grave de mpox na UTI?"
-          }
-        ],
-        "lido": false
+        "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
       }
     ]
   },
   "temas_semana": [
     {
-      "tema": "Mpox em alta no Brasil",
-      "resumo": "O Brasil soma ao menos 4 mortes por mpox em 2026, com a primeira em São Paulo. Em paralelo, a morte de um cineasta de 30 anos por complicação neurológica rara (ADEM) chamou atenção para as formas graves.",
+      "tema": "Medicina de emergência",
+      "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "0bc85b608ef9",
-        "74223165d732",
-        "1190f6142d70",
-        "cc4e8fec414c"
-      ],
-      "ideias": [
-        {
-          "formato": "Reels",
-          "ideia": "Mpox não é só lesão de pele: quando suspeitar de gravidade e notificar."
-        },
-        {
-          "formato": "Carrossel",
-          "ideia": "ADEM pós-mpox: sinais neurológicos que o plantonista não pode perder."
-        }
-      ],
-      "especialidade": "clinica"
-    },
-    {
-      "tema": "Medicamentos pediátricos no SUS",
-      "resumo": "O Farmácia Popular vai oferecer remédios líquidos manipulados para crianças a partir do primeiro semestre de 2027. O tema abre conversa sobre dose por peso e acesso.",
-      "ids": [
-        "40b1fdec088d",
-        "23abd529f9b3",
-        "c99b549aa346"
+        "f1f66ee08fec",
+        "edddf3f3fe4b",
+        "9bdb236b7f41",
+        "d5de803662f2"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Como prescrever formulação líquida pediátrica e o que checar no acesso."
-        },
-        {
-          "formato": "Debate",
-          "ideia": "Que medicamento líquido faz mais falta ao pediatra no SUS?"
-        }
-      ],
-      "especialidade": "pediatria"
-    },
-    {
-      "tema": "Broncoaspiração e corpo estranho em crianças",
-      "resumo": "O caso do bebê do Acre que aspirou milho e foi transferido para Santa Catarina reacendeu o alerta sobre aspiração de alimentos. O tema serve para orientar famílias e treinar o reconhecimento no pronto-socorro.",
-      "ids": [
-        "db793c158f5d",
-        "310040813f13",
-        "4f569df6df89",
-        "7a3d69698642"
-      ],
-      "ideias": [
-        {
-          "formato": "Reels",
-          "ideia": "Grão de milho e outros alimentos de risco: o que dizer aos pais."
+          "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
         },
         {
           "formato": "Carrossel",
-          "ideia": "Sinais de aspiração de corpo estranho no pronto-socorro pediátrico."
+          "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
         }
       ],
       "especialidade": "emergencia"
     },
     {
-      "tema": "Paliativos e choque na terapia intensiva",
-      "resumo": "A AMIB publicou diretrizes sobre choque circulatório e a imprensa discute a chegada tardia dos paliativos. Dois temas de rotina da UTI na mesma semana.",
+      "tema": "Pediatria",
+      "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "94a29b4867fe",
-        "cb41a8c4717d",
-        "5d64b9f3b1e5"
+        "f1f66ee08fec",
+        "9bdb236b7f41",
+        "d5de803662f2",
+        "4516fabcb304"
       ],
       "ideias": [
-        {
-          "formato": "Debate",
-          "ideia": "Quando acionar os paliativos no paciente em choque ou ventilação mecânica."
-        },
         {
           "formato": "Carrossel",
-          "ideia": "Avaliação do choque: o que as diretrizes da AMIB trazem para o leito."
-        }
-      ],
-      "especialidade": "intensiva"
-    },
-    {
-      "tema": "Novos tratamentos aprovados e incorporados",
-      "resumo": "A Anvisa aprovou um medicamento mensal para hemofilia A e o SUS incorporou o ribociclibe para câncer de mama inicial de alto risco. Ambos mudam o acesso a terapias de alto custo.",
-      "ids": [
-        "136a9e5f10ea",
-        "1062c5966339",
-        "f936a57e78a2"
-      ],
-      "ideias": [
-        {
-          "formato": "Notícia rápida",
-          "ideia": "Hemofilia A: o que muda com o medicamento de aplicação mensal."
+          "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
         },
         {
           "formato": "Reels",
-          "ideia": "Ribociclibe no SUS: quem tem indicação no câncer de mama inicial."
+          "ideia": "Cacique Raoni: como o líder ultrapassou os 90 anos, feito raro para indígenas no Brasil"
+        }
+      ],
+      "especialidade": "pediatria"
+    },
+    {
+      "tema": "Clínica médica",
+      "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+      "ids": [
+        "f1f66ee08fec",
+        "edddf3f3fe4b",
+        "9bdb236b7f41",
+        "d5de803662f2"
+      ],
+      "ideias": [
+        {
+          "formato": "Carrossel",
+          "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+        },
+        {
+          "formato": "Carrossel",
+          "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
         }
       ],
       "especialidade": "clinica"
+    },
+    {
+      "tema": "Medicina intensiva",
+      "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+      "ids": [
+        "f1f66ee08fec",
+        "9bdb236b7f41",
+        "4516fabcb304",
+        "5dc76f3b5289"
+      ],
+      "ideias": [
+        {
+          "formato": "Carrossel",
+          "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+        },
+        {
+          "formato": "Reels",
+          "ideia": "Cacique Raoni: como o líder ultrapassou os 90 anos, feito raro para indígenas no Brasil"
+        }
+      ],
+      "especialidade": "intensiva"
     }
   ]
 }

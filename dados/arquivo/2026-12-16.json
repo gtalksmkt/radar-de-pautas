@@ -1,0 +1,546 @@
+{
+  "pauta": {
+    "data": "2026-12-16",
+    "atualizado": "2026-12-16T19:05:26.5620891+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "f1f66ee08fec",
+        "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "edddf3f3fe4b",
+        "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "a5256a819b1c",
+        "chamada": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, passou a noite em um hospital particular de Brasília, após ter sido internado na tarde de terça-feira (15) com um q...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "136a9e5f10ea",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou, nesta segunda-feira, um novo medicamento para pessoas com hemofilia A de todas as faixas etárias. O denecimigue, com...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "01e29166fcd1",
+        "chamada": "Estudo conduzido no Hospital Sírio-Libanês mostra que análise periódica de DNA tumoral no sangue identifica sinais de resistência ao tratamento em pacientes com tumores metastát...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "f1f66ee08fec",
+          "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "edddf3f3fe4b",
+          "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "9bdb236b7f41",
+          "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "d5de803662f2",
+          "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "5dc76f3b5289",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "f1f66ee08fec",
+          "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "9bdb236b7f41",
+          "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "d5de803662f2",
+          "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "a5256a819b1c",
+          "chamada": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, passou a noite em um hospital particular de Brasília, após ter sido internado na tarde de terça-feira (15) com um q...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "ad8a34f11ba1",
+          "chamada": "Imagens gravadas por Vanessa Pereira no sábado (à esquerda) e nesta terça-feira, após ter começado tratamento com pomada anbiótica. Arquivo Pessoal O caso de uma mulher que sofr...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "f1f66ee08fec",
+          "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "edddf3f3fe4b",
+          "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "9bdb236b7f41",
+          "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "d5de803662f2",
+          "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "5dc76f3b5289",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "f1f66ee08fec",
+          "chamada": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa anal...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "9bdb236b7f41",
+          "chamada": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito inco...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "5dc76f3b5289",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "0f0490ba2f70",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "5d64b9f3b1e5",
+          "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f1f66ee08fec",
+          "edddf3f3fe4b",
+          "9bdb236b7f41",
+          "d5de803662f2"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f1f66ee08fec",
+          "9bdb236b7f41",
+          "d5de803662f2",
+          "4516fabcb304"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Cacique Raoni: como o líder ultrapassou os 90 anos, feito raro para indígenas no Brasil"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f1f66ee08fec",
+          "edddf3f3fe4b",
+          "9bdb236b7f41",
+          "d5de803662f2"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f1f66ee08fec",
+          "9bdb236b7f41",
+          "4516fabcb304",
+          "5dc76f3b5289"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "As 3 doenças que mais levaram brasileiros ao hospital em 2026"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Cacique Raoni: como o líder ultrapassou os 90 anos, feito raro para indígenas no Brasil"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "f1f66ee08fec",
+      "titulo": "As 3 doenças que mais levaram brasileiros ao hospital em 2026",
+      "resumo": "Um levantamento realizado pelo Grupo IAG Saúde mostrou quais foram as principais doenças que levaram os brasileiros a serem internados ao longo de 2026. Ao todo, a pesquisa analisou 3,2 milhões de internações, de janeiro a novembro de 2026, envolvendo hospitais públicos e privados. 'Nunca senti tanta dor na vida': empresário relata em rede social como está sendo o isolamento após contrair Mpox Vacina mpox: quem po...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/16/as-3-doencas-que-mais-levaram-brasileiros-ao-hospital-em-2026.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-16T14:06:05.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 111.2,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "edddf3f3fe4b",
+      "titulo": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias",
+      "resumo": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade e novas doenças, além de subsidiar políticas públicas",
+      "link": "https://agencia.fapesp.br/novo-cepid-busca-respostas-integradas-para-adaptacao-a-emergencias-planetarias/59838",
+      "fonte": "Agência FAPESP",
+      "fontes": [
+        "Agência FAPESP"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-16T19:05:26.5620891+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 107.0,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "9bdb236b7f41",
+      "titulo": "Cacique Raoni: como o líder ultrapassou os 90 anos, feito raro para indígenas no Brasil",
+      "resumo": "O cacique Raoni Metyktire, líder do povo Mebêngôkre (Kayapó), morreu na última segunda-feira em Peixoto de Azevedo, no Mato Grosso, com uma idade estimada de 94 anos, feito incomum para indígenas no Brasil, que ainda sofrem para ter o direito à saúde garantido no país. Raoni enfrentava um câncer em estágio avançado no aparelho digestivo e era acompanhado por uma combinação de conhecimentos tradicionais de seu povo...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/16/cacique-raoni-como-o-lider-ultrapassou-os-90-anos-feito-raro-para-indigenas-no-brasil.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-16T06:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 106.8,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "d5de803662f2",
+      "titulo": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença",
+      "resumo": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, morador da capital paulista, que tinha histórico de viagem ao exterior. Ele deu entrada no Instituto de Infectologia Emílio Ribas em 24 de novembro e morreu em 11 de dezembro. Segundo a secretaria, análise do Instituto Adolfo Lutz identificou...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/16/por-que-o-brasil-vive-surto-de-mpox-o-que-se-sabe-e-o-que-nao-se-sabe-sobre-os-novos-casos-da-doenca.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-16T17:41:50.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 105.4,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "4516fabcb304",
+      "titulo": "Grávida de 29 anos morre após sofrer convulsão durante banho em casa nos EUA",
+      "resumo": "Uma grávida de 29 anos morreu na sexta-feira (11) após sofrer uma convulsão enquanto tomava banho em sua casa, em Newton, no estado da Carolina do Norte, nos Estados Unidos. Misty McLaughlin, mãe de três filhos, esperava uma menina, que também não sobreviveu. Leia: Estudante desaparecido antes de viagem de intercâmbio é encontrado em UTI após ser atropelado nos EUA Saiba mais: Mulher tem rosto desfigurado após ata...",
+      "link": "https://oglobo.globo.com/saude/epoca/noticia/2026/12/16/gravida-de-29-anos-morre-apos-sofrer-convulsao-durante-banho-em-casa-nos-eua.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-16T12:18:03.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 105.1,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "5dc76f3b5289",
+      "titulo": "Estudo identifica fatores prognósticos da sepse em pacientes com câncer na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV3pmcHRtNThmaURaX01uVGxYQWZsTG5ZUElVQm4wMmhSTzJxb1BmZUFsbmN3ODZ6UXhRQWozNEczTE9qd3VMamhUTjdSRUhRcUlkcW8wanpiVnNGVXRvYVBJbHR2d1NaMDNUNE9JeWZZRDBOSElKbFY3THlhWUlrRFV6Vmd4d0daOEJodEJRUHZvNjhxQ3BjeDVxN3BjMVA3RUh0eGdfbFVDZ0hSTzdVeVgxTG16QQ?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-16T12:45:42.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 104.7,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "a5256a819b1c",
+      "titulo": "Fachin recebe alta após noite em hospital e preside sessão do STF",
+      "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, passou a noite em um hospital particular de Brasília, após ter sido internado na tarde de terça-feira (15) com um quadro de dor abdominal. O ministro teve alta no fim da manhã e pouco depois seguiu para presidir a sessão de julgamentos no plenário do STF. Nesta quarta, os ministros discutem a competência da Agência Nacional de Vigilância Sanitária (Anvi...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/fachin-recebe-alta-apos-noite-em-hospital-e-preside-sessao-do-stf",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-16T18:23:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 102.4,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "ad8a34f11ba1",
+      "titulo": "Queimaduras após bronzeamento artificial: conheça os riscos e entenda por que procedimento é proibido no Brasil",
+      "resumo": "Imagens gravadas por Vanessa Pereira no sábado (à esquerda) e nesta terça-feira, após ter começado tratamento com pomada anbiótica. Arquivo Pessoal O caso de uma mulher que sofreu queimaduras após permanecer por cerca de três horas em uma câmara de bronzeamento artificial, na Região dos Lagos, no Rio de Janeiro, reacende o alerta sobre os riscos desse tipo de procedimento. ⚠️Entre os problemas associados ao bronze...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/16/queimaduras-apos-bronzeamento-artificial-conheca-os-riscos-e-entenda-por-que-procedimento-e-proibido-no-brasil.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-16T10:13:25.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 101.0,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "136a9e5f10ea",
+      "titulo": "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
+      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou, nesta segunda-feira, um novo medicamento para pessoas com hemofilia A de todas as faixas etárias. O denecimigue, comercializado sob o nome Frehemgo, tem potencial para reduzir significativamente a frequência dos sangramentos e aliviar a carga terapêutica associada ao tratamento crônico. Malária no Brasil: novas ferramentas impulsionam pesquisas sobre var...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/14/anvisa-aprova-novo-medicamento-para-hemofilia-a.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo",
+        "CNN Brasil",
+        "Terra",
+        "UOL Notícias",
+        "Correio Braziliense",
+        "A TARDE"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T13:48:59.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 97.9,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    },
+    {
+      "id": "01e29166fcd1",
+      "titulo": "Biópsia líquida prevê avanço do câncer meses antes dos exames de imagem",
+      "resumo": "Estudo conduzido no Hospital Sírio-Libanês mostra que análise periódica de DNA tumoral no sangue identifica sinais de resistência ao tratamento em pacientes com tumores metastáticos de pulmão e de mama",
+      "link": "https://agencia.fapesp.br/biopsia-liquida-preve-avanco-do-cancer-meses-antes-dos-exames-de-imagem/59837",
+      "fonte": "Agência FAPESP",
+      "fontes": [
+        "Agência FAPESP"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-16T19:05:26.5620891+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 97.0,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "0f0490ba2f70",
+      "titulo": "Assista ao I Fórum de Medicina Intensiva do CFM",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdzZBeTZjRDdKYlgteEU0OTUwZzNqRzFQUjNBVXEzS3JyUVpZRGpTbFFNaEJQMXR0elBQRWE2N0FsaENZX2xrcEJiUUtIaUNvNEZEMlNpUzVjWlVRTWh0ZTJ2cFJGQ0hEZ3ZPU1QxQ1o0Mm9zNTlydFNGaFNLZGczN0owUjlRZDQxVEJV?oc=5",
+      "fonte": "Conselho Federal de Medicina",
+      "fontes": [
+        "Conselho Federal de Medicina"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-16T12:00:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 89.1,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "5d64b9f3b1e5",
+      "titulo": "Pacientes chegam tarde aos cuidados paliativos e perdem chance de alívio do sofrimento",
+      "resumo": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para respirar e de uma sonda para se alimentar. Quando chegou ao Hospital Casa de Retiro São Francisco, em Salvador, em setembro, seu maior sonho era conseguir ficar 12 horas longe da ventilação mecânica. Leia mais (12/15/2026 - 04h00)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/pacientes-chegam-tarde-aos-cuidados-paliativos-e-perdem-chance-de-alivio-do-sofrimento.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-15T07:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 88.0,
+      "coletada": "2026-12-15T16:34:22.1119513+00:00"
+    }
+  ]
+}
