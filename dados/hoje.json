@@ -1,21 +1,35 @@
 {
   "data": "2026-12-17",
-  "atualizado": "2026-12-17T15:18:47.5088908+00:00",
+  "atualizado": "2026-12-17T19:38:21.8283152+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "df99b1f73eb4",
-      "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
+      "id": "54513949c90a",
+      "chamada": "O índice de alimentos de origem vegetal com níveis insatisfatórios de resíduos de agrotóxicos chegou a 18,6% em 2025, o menor percentual já detectado desde 2013 , segundo estudo...",
       "por_que_importa": "",
       "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "efd2e74bff79",
-      "chamada": "",
+      "id": "5b5b7777515f",
+      "chamada": "Pilhas e baterias com substâncias cáusticas que podem ser engolidas e causar intoxicações severas; bolinhas que incham em contato com a água e podem causar obstrução no aparelho...",
       "por_que_importa": "",
       "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "ea1f5b12fd98",
+      "chamada": "O Ministério da Saúde vai distribuir mais 25 mil doses da vacina contra a mpox. Em um primeiro momento, serão encaminhadas 13.120 doses para 18 estados, a partir desta sexta-fei...",
+      "por_que_importa": "",
+      "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "f33f380c3b03",
+      "chamada": "O presidente da Associação de Medicina Intensiva Brasileira (AMIB), Cristiano Franke, se reuniu com o presidente do Conselho Federal de Medicina (CFM), José Hiran Gallo, para de...",
+      "por_que_importa": "",
+      "formato": "Debate",
       "gancho": ""
     },
     {
@@ -24,29 +38,36 @@
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
-    },
-    {
-      "id": "3ba47d55a261",
-      "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "1810b8042841",
-      "chamada": "A sexualidade, característica humana universal, ainda persiste no limbo das informações científicas para a maioria das pessoas. Leia o documento na íntegra. O post Gênero Divers...",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
-      "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "df99b1f73eb4",
-        "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
+        "id": "54513949c90a",
+        "chamada": "O índice de alimentos de origem vegetal com níveis insatisfatórios de resíduos de agrotóxicos chegou a 18,6% em 2025, o menor percentual já detectado desde 2013 , segundo estudo...",
         "por_que_importa": "",
         "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "5b5b7777515f",
+        "chamada": "Pilhas e baterias com substâncias cáusticas que podem ser engolidas e causar intoxicações severas; bolinhas que incham em contato com a água e podem causar obstrução no aparelho...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "fd7af26810b9",
+        "chamada": "Guilherme Souza buscou a vacina após um amigo ter mpox BBC O arquiteto Guilherme Souza, de 31 anos, enfrentou uma saga para conseguir se imunizar contra a mpox: percorreu 12 uni...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "88e9d7e99960",
+        "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
+        "por_que_importa": "",
+        "formato": "Reels",
         "gancho": ""
       },
       {
@@ -55,107 +76,93 @@
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
-      },
-      {
-        "id": "84e6384c5e7e",
-        "chamada": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "f2606dd96efc",
-        "chamada": "Morango, maracujá e brócolis no topo: Anvisa divulga resultados do monitoramento de resíduos de agrotóxicos em alimentos AdobeStock O morango, o maracujá e o brócolis foram os a...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "edddf3f3fe4b",
-        "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
       }
     ],
     "pediatria": [
       {
-        "id": "df99b1f73eb4",
+        "id": "54513949c90a",
+        "chamada": "O índice de alimentos de origem vegetal com níveis insatisfatórios de resíduos de agrotóxicos chegou a 18,6% em 2025, o menor percentual já detectado desde 2013 , segundo estudo...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "5b5b7777515f",
+        "chamada": "Pilhas e baterias com substâncias cáusticas que podem ser engolidas e causar intoxicações severas; bolinhas que incham em contato com a água e podem causar obstrução no aparelho...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "88e9d7e99960",
         "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
         "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "93ac78ad8989",
+        "chamada": "O Ministério da Saúde vai adquirir uma nova remessa de vacinas contra a mpox com 127 mil doses após a fabricante do imunizante, a dinamarquesa Bavarian Nordic, ter sinalizado a...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "3f9c1bbc5d56",
+        "chamada": "Um chocolate aqui e outro ali, sorvete de sobremesa, balas de goma entre as refeições e refrigerante no jantar. Para a maioria das crianças nem muitos países industrializados, i...",
+        "por_que_importa": "",
         "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "84e6384c5e7e",
-        "chamada": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "3ba47d55a261",
-        "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "1810b8042841",
-        "chamada": "A sexualidade, característica humana universal, ainda persiste no limbo das informações científicas para a maioria das pessoas. Leia o documento na íntegra. O post Gênero Divers...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "e0994430354a",
-        "chamada": "Ro Mitchell diz que ir a festas a deixaria em pânico Ro Mitchell \"Se eu fosse a festas de Natal, acabaria me sentindo realmente em pânico\", diz Ro Mitchell. A jovem de 24 anos d...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "clinica": [
       {
-        "id": "df99b1f73eb4",
+        "id": "54513949c90a",
+        "chamada": "O índice de alimentos de origem vegetal com níveis insatisfatórios de resíduos de agrotóxicos chegou a 18,6% em 2025, o menor percentual já detectado desde 2013 , segundo estudo...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "fd7af26810b9",
+        "chamada": "Guilherme Souza buscou a vacina após um amigo ter mpox BBC O arquiteto Guilherme Souza, de 31 anos, enfrentou uma saga para conseguir se imunizar contra a mpox: percorreu 12 uni...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "ea1f5b12fd98",
+        "chamada": "O Ministério da Saúde vai distribuir mais 25 mil doses da vacina contra a mpox. Em um primeiro momento, serão encaminhadas 13.120 doses para 18 estados, a partir desta sexta-fei...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "88e9d7e99960",
         "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "84e6384c5e7e",
-        "chamada": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um...",
+        "id": "09a8e7ab7c6d",
+        "chamada": "O médico Drauzio Varella entrou na Justiça de São Paulo contra a Meta, dona do Facebook, do Instagram e do WhatsApp, pela veiculação de golpes que simulam a sua imagem e voz com...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "f2606dd96efc",
-        "chamada": "Morango, maracujá e brócolis no topo: Anvisa divulga resultados do monitoramento de resíduos de agrotóxicos em alimentos AdobeStock O morango, o maracujá e o brócolis foram os a...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "5ac51f5daccc",
-        "chamada": "Uma doença raríssima fez duas irmãs do Paraná desenvolverem problemas neurológicos graves ainda nos primeiros anos de vida, o que comprometeu a capacidade delas de andar e reali...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "3ba47d55a261",
-        "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Debate",
         "gancho": ""
       }
     ],
     "intensiva": [
       {
-        "id": "3ba47d55a261",
-        "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
+        "id": "f33f380c3b03",
+        "chamada": "O presidente da Associação de Medicina Intensiva Brasileira (AMIB), Cristiano Franke, se reuniu com o presidente do Conselho Federal de Medicina (CFM), José Hiran Gallo, para de...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "df40f23a373b",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
@@ -180,13 +187,6 @@
         "por_que_importa": "",
         "formato": "Debate",
         "gancho": ""
-      },
-      {
-        "id": "4516fabcb304",
-        "chamada": "Uma grávida de 29 anos morreu na sexta-feira (11) após sofrer uma convulsão enquanto tomava banho em sua casa, em Newton, no estado da Carolina do Norte, nos Estados Unidos. Mis...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
       }
     ]
   },
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "df99b1f73eb4",
-        "efd2e74bff79",
-        "84e6384c5e7e",
-        "f2606dd96efc"
+        "54513949c90a",
+        "5b5b7777515f",
+        "fd7af26810b9",
+        "88e9d7e99960"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa"
+          "ideia": "Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013"
         },
         {
           "formato": "Reels",
-          "ideia": "Fisiculturista Gorila Albino morre aos 28 anos após AVC"
+          "ideia": "SBP lança guia com alertas sobre riscos para saúde ocultos em brinquedos e orienta famílias nas compras de Natal"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "df99b1f73eb4",
-        "84e6384c5e7e",
-        "3ba47d55a261",
-        "1810b8042841"
+        "54513949c90a",
+        "5b5b7777515f",
+        "88e9d7e99960",
+        "93ac78ad8989"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa"
+          "ideia": "Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Mpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas"
+          "formato": "Reels",
+          "ideia": "SBP lança guia com alertas sobre riscos para saúde ocultos em brinquedos e orienta famílias nas compras de Natal"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "df99b1f73eb4",
-        "84e6384c5e7e",
-        "f2606dd96efc",
-        "5ac51f5daccc"
+        "54513949c90a",
+        "fd7af26810b9",
+        "ea1f5b12fd98",
+        "88e9d7e99960"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa"
+          "ideia": "Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Mpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas"
+          "formato": "Reels",
+          "ideia": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "3ba47d55a261",
-        "dec8c9f5f12b",
-        "5dc76f3b5289",
-        "bcac00db60dd"
+        "f33f380c3b03",
+        "df40f23a373b",
+        "215b388a2e0b",
+        "3ba47d55a261"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet"
+          "formato": "Debate",
+          "ideia": "AMIB e CFM unem forças em prol da equiparação do valor das bolsas de Residência Médica às do Programa Mais Médicos"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Professora entra em coma por sepse após tosse ser confundida com resfriado"
+          "formato": "Carrossel",
+          "ideia": "Oseltamivir não reduz mortalidade na influenza grave em UTI, aponta estudo"
         }
       ],
       "especialidade": "intensiva"
