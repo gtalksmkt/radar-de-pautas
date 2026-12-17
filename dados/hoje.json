@@ -1,115 +1,115 @@
 {
-  "data": "2026-12-16",
-  "atualizado": "2026-12-16T22:33:58.2192001+00:00",
+  "data": "2026-12-17",
+  "atualizado": "2026-12-17T15:18:47.5088908+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "edddf3f3fe4b",
-      "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+      "id": "df99b1f73eb4",
+      "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
       "por_que_importa": "",
       "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "6967288794a8",
-      "chamada": "A Sociedade Brasileira de Cirurgia Plástica (SBCP) elaborou um parecer técnico com recomendações para a indicação de cirurgias plásticas em adolescentes. O documento, elaborado...",
+      "id": "efd2e74bff79",
+      "chamada": "",
       "por_que_importa": "",
-      "formato": "Debate",
+      "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "5d1cce60c902",
-      "chamada": "A Secretaria de Estado da Saúde de São Paulo confirmou, nesta quarta-feira (16), a segunda morte por mpox no estado em 2026. A vítima é um homem de 41 anos, morador de Mogi Guaç...",
+      "id": "5ac51f5daccc",
+      "chamada": "Uma doença raríssima fez duas irmãs do Paraná desenvolverem problemas neurológicos graves ainda nos primeiros anos de vida, o que comprometeu a capacidade delas de andar e reali...",
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
     },
     {
-      "id": "a5256a819b1c",
-      "chamada": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, passou a noite em um hospital particular de Brasília, após ter sido internado na tarde de terça-feira (15) com um q...",
+      "id": "3ba47d55a261",
+      "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
       "por_que_importa": "",
-      "formato": "Debate",
+      "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "136a9e5f10ea",
-      "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou, nesta segunda-feira, um novo medicamento para pessoas com hemofilia A de todas as faixas etárias. O denecimigue, com...",
+      "id": "1810b8042841",
+      "chamada": "A sexualidade, característica humana universal, ainda persiste no limbo das informações científicas para a maioria das pessoas. Leia o documento na íntegra. O post Gênero Divers...",
       "por_que_importa": "",
-      "formato": "Debate",
+      "formato": "Notícia rápida",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "edddf3f3fe4b",
-        "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+        "id": "df99b1f73eb4",
+        "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "6967288794a8",
-        "chamada": "A Sociedade Brasileira de Cirurgia Plástica (SBCP) elaborou um parecer técnico com recomendações para a indicação de cirurgias plásticas em adolescentes. O documento, elaborado...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "5dc76f3b5289",
+        "id": "efd2e74bff79",
         "chamada": "",
         "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "4516fabcb304",
-        "chamada": "Uma grávida de 29 anos morreu na sexta-feira (11) após sofrer uma convulsão enquanto tomava banho em sua casa, em Newton, no estado da Carolina do Norte, nos Estados Unidos. Mis...",
-        "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "d5de803662f2",
-        "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      }
-    ],
-    "pediatria": [
-      {
-        "id": "6967288794a8",
-        "chamada": "A Sociedade Brasileira de Cirurgia Plástica (SBCP) elaborou um parecer técnico com recomendações para a indicação de cirurgias plásticas em adolescentes. O documento, elaborado...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "a5256a819b1c",
-        "chamada": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, passou a noite em um hospital particular de Brasília, após ter sido internado na tarde de terça-feira (15) com um q...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "40d6905d850d",
-        "chamada": "Pesquisa com 1.288 jovens de São Paulo e Porto Alegre revela que quadros abaixo do limiar diagnóstico já elevam risco de abandono escolar e idas ao pronto-socorro; maioria não r...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "81a9784827e9",
-        "chamada": "O inglês Bill Kober se tornou o homem mais velho do mundo a completar 25 flexões consecutivas, aos 98 anos e 165 dias, de acordo com o Guinness World Records. Em publicação nas...",
+        "id": "84e6384c5e7e",
+        "chamada": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "dee3eadb90a4",
-        "chamada": "",
+        "id": "f2606dd96efc",
+        "chamada": "Morango, maracujá e brócolis no topo: Anvisa divulga resultados do monitoramento de resíduos de agrotóxicos em alimentos AdobeStock O morango, o maracujá e o brócolis foram os a...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "edddf3f3fe4b",
+        "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      }
+    ],
+    "pediatria": [
+      {
+        "id": "df99b1f73eb4",
+        "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "84e6384c5e7e",
+        "chamada": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "3ba47d55a261",
+        "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "1810b8042841",
+        "chamada": "A sexualidade, característica humana universal, ainda persiste no limbo das informações científicas para a maioria das pessoas. Leia o documento na íntegra. O post Gênero Divers...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "e0994430354a",
+        "chamada": "Ro Mitchell diz que ir a festas a deixaria em pânico Ro Mitchell \"Se eu fosse a festas de Natal, acabaria me sentindo realmente em pânico\", diz Ro Mitchell. A jovem de 24 anos d...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -117,43 +117,57 @@
     ],
     "clinica": [
       {
-        "id": "edddf3f3fe4b",
-        "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+        "id": "df99b1f73eb4",
+        "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "6967288794a8",
-        "chamada": "A Sociedade Brasileira de Cirurgia Plástica (SBCP) elaborou um parecer técnico com recomendações para a indicação de cirurgias plásticas em adolescentes. O documento, elaborado...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "5dc76f3b5289",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "5d1cce60c902",
-        "chamada": "A Secretaria de Estado da Saúde de São Paulo confirmou, nesta quarta-feira (16), a segunda morte por mpox no estado em 2026. A vítima é um homem de 41 anos, morador de Mogi Guaç...",
+        "id": "84e6384c5e7e",
+        "chamada": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "d5de803662f2",
-        "chamada": "Getty Images/BBC A Secretaria de Estado da Saúde de São Paulo confirmou nesta terça-feira (15/12) a primeira morte por mpox no Estado em 2026. A vítima é um homem de 30 anos, mo...",
+        "id": "f2606dd96efc",
+        "chamada": "Morango, maracujá e brócolis no topo: Anvisa divulga resultados do monitoramento de resíduos de agrotóxicos em alimentos AdobeStock O morango, o maracujá e o brócolis foram os a...",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "5ac51f5daccc",
+        "chamada": "Uma doença raríssima fez duas irmãs do Paraná desenvolverem problemas neurológicos graves ainda nos primeiros anos de vida, o que comprometeu a capacidade delas de andar e reali...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "3ba47d55a261",
+        "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
         "gancho": ""
       }
     ],
     "intensiva": [
       {
+        "id": "3ba47d55a261",
+        "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "dec8c9f5f12b",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
         "id": "5dc76f3b5289",
         "chamada": "",
         "por_que_importa": "",
@@ -161,29 +175,15 @@
         "gancho": ""
       },
       {
-        "id": "4516fabcb304",
-        "chamada": "Uma grávida de 29 anos morreu na sexta-feira (11) após sofrer uma convulsão enquanto tomava banho em sua casa, em Newton, no estado da Carolina do Norte, nos Estados Unidos. Mis...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "dee3eadb90a4",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "0f0490ba2f70",
+        "id": "bcac00db60dd",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Debate",
         "gancho": ""
       },
       {
-        "id": "5d64b9f3b1e5",
-        "chamada": "Neste ano, após fazer a quinta cirurgia para tratar um meningioma, tumor cerebral diagnosticado em 2001, o aposentado Izamar Galiza, 50, passou a depender de aparelhos para resp...",
+        "id": "4516fabcb304",
+        "chamada": "Uma grávida de 29 anos morreu na sexta-feira (11) após sofrer uma convulsão enquanto tomava banho em sua casa, em Newton, no estado da Carolina do Norte, nos Estados Unidos. Mis...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "edddf3f3fe4b",
-        "6967288794a8",
-        "5dc76f3b5289",
-        "4516fabcb304"
+        "df99b1f73eb4",
+        "efd2e74bff79",
+        "84e6384c5e7e",
+        "f2606dd96efc"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
+          "ideia": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa"
         },
         {
-          "formato": "Debate",
-          "ideia": "Sociedade médica brasileira endurece critérios para cirurgias plásticas em adolescentes; entenda"
+          "formato": "Reels",
+          "ideia": "Fisiculturista Gorila Albino morre aos 28 anos após AVC"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "6967288794a8",
-        "a5256a819b1c",
-        "40d6905d850d",
-        "81a9784827e9"
+        "df99b1f73eb4",
+        "84e6384c5e7e",
+        "3ba47d55a261",
+        "1810b8042841"
       ],
       "ideias": [
         {
-          "formato": "Debate",
-          "ideia": "Sociedade médica brasileira endurece critérios para cirurgias plásticas em adolescentes; entenda"
+          "formato": "Carrossel",
+          "ideia": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa"
         },
         {
-          "formato": "Debate",
-          "ideia": "Fachin recebe alta após noite em hospital e preside sessão do STF"
+          "formato": "Notícia rápida",
+          "ideia": "Mpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "edddf3f3fe4b",
-        "6967288794a8",
-        "5dc76f3b5289",
-        "5d1cce60c902"
+        "df99b1f73eb4",
+        "84e6384c5e7e",
+        "f2606dd96efc",
+        "5ac51f5daccc"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias"
+          "ideia": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa"
         },
         {
-          "formato": "Debate",
-          "ideia": "Sociedade médica brasileira endurece critérios para cirurgias plásticas em adolescentes; entenda"
+          "formato": "Notícia rápida",
+          "ideia": "Mpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "3ba47d55a261",
+        "dec8c9f5f12b",
         "5dc76f3b5289",
-        "4516fabcb304",
-        "dee3eadb90a4",
-        "0f0490ba2f70"
+        "bcac00db60dd"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Estudo identifica fatores prognósticos da sepse em pacientes com câncer na UTI"
+          "ideia": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet"
         },
         {
-          "formato": "Reels",
-          "ideia": "Grávida de 29 anos morre após sofrer convulsão durante banho em casa nos EUA"
+          "formato": "Notícia rápida",
+          "ideia": "Professora entra em coma por sepse após tosse ser confundida com resfriado"
         }
       ],
       "especialidade": "intensiva"

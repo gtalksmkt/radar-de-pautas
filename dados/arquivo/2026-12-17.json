@@ -1,0 +1,564 @@
+{
+  "pauta": {
+    "data": "2026-12-17",
+    "atualizado": "2026-12-17T15:18:47.5088908+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "df99b1f73eb4",
+        "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "efd2e74bff79",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "5ac51f5daccc",
+        "chamada": "Uma doença raríssima fez duas irmãs do Paraná desenvolverem problemas neurológicos graves ainda nos primeiros anos de vida, o que comprometeu a capacidade delas de andar e reali...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "3ba47d55a261",
+        "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "1810b8042841",
+        "chamada": "A sexualidade, característica humana universal, ainda persiste no limbo das informações científicas para a maioria das pessoas. Leia o documento na íntegra. O post Gênero Divers...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "df99b1f73eb4",
+          "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "efd2e74bff79",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "84e6384c5e7e",
+          "chamada": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "f2606dd96efc",
+          "chamada": "Morango, maracujá e brócolis no topo: Anvisa divulga resultados do monitoramento de resíduos de agrotóxicos em alimentos AdobeStock O morango, o maracujá e o brócolis foram os a...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "edddf3f3fe4b",
+          "chamada": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "df99b1f73eb4",
+          "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "84e6384c5e7e",
+          "chamada": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "3ba47d55a261",
+          "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "1810b8042841",
+          "chamada": "A sexualidade, característica humana universal, ainda persiste no limbo das informações científicas para a maioria das pessoas. Leia o documento na íntegra. O post Gênero Divers...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "e0994430354a",
+          "chamada": "Ro Mitchell diz que ir a festas a deixaria em pânico Ro Mitchell \"Se eu fosse a festas de Natal, acabaria me sentindo realmente em pânico\", diz Ro Mitchell. A jovem de 24 anos d...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "df99b1f73eb4",
+          "chamada": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "84e6384c5e7e",
+          "chamada": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "f2606dd96efc",
+          "chamada": "Morango, maracujá e brócolis no topo: Anvisa divulga resultados do monitoramento de resíduos de agrotóxicos em alimentos AdobeStock O morango, o maracujá e o brócolis foram os a...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "5ac51f5daccc",
+          "chamada": "Uma doença raríssima fez duas irmãs do Paraná desenvolverem problemas neurológicos graves ainda nos primeiros anos de vida, o que comprometeu a capacidade delas de andar e reali...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "3ba47d55a261",
+          "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "3ba47d55a261",
+          "chamada": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da g...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "dec8c9f5f12b",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "5dc76f3b5289",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "bcac00db60dd",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "4516fabcb304",
+          "chamada": "Uma grávida de 29 anos morreu na sexta-feira (11) após sofrer uma convulsão enquanto tomava banho em sua casa, em Newton, no estado da Carolina do Norte, nos Estados Unidos. Mis...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "df99b1f73eb4",
+          "efd2e74bff79",
+          "84e6384c5e7e",
+          "f2606dd96efc"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Fisiculturista Gorila Albino morre aos 28 anos após AVC"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "df99b1f73eb4",
+          "84e6384c5e7e",
+          "3ba47d55a261",
+          "1810b8042841"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Mpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "df99b1f73eb4",
+          "84e6384c5e7e",
+          "f2606dd96efc",
+          "5ac51f5daccc"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Mpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "3ba47d55a261",
+          "dec8c9f5f12b",
+          "5dc76f3b5289",
+          "bcac00db60dd"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Professora entra em coma por sepse após tosse ser confundida com resfriado"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "df99b1f73eb4",
+      "titulo": "Cracolândia em SP: Mais da metade de usuários nunca fez tratamento; motivação por ajuda atinge patamar histórico, aponta pesquisa",
+      "resumo": "A dispersão da Cracolândia pelo centro de São Paulo não foi acompanhada por uma ampliação do acesso ao tratamento contra a dependência química. Dezoito meses após o esvaziamento da última grande concentração de usuários, na Rua dos Protestantes, 57% dos frequentadores dos atuais pontos de uso afirmam nunca ter iniciado qualquer modalidade de tratamento. O percentual representa um aumento de 22 pontos percentuais e...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/17/cracolandia-em-sp-mais-da-metade-de-usuarios-nunca-fez-tratamento-motivacao-para-buscar-ajuda-atinge-patamar-historico-aponta-pesquisa.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-17T14:00:03.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 105.4,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "efd2e74bff79",
+      "titulo": "Fisiculturista Gorila Albino morre aos 28 anos após AVC",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0pXOFg4Rl9VUjZEQ2F0aE1Ra2w1cnBLTWthUFFrUTZ2NEw2TTFENC1vVnBYMjMtcWNXZS1ld0loV1BPVVlreXpyRUd0bWRuTzA3S1BHRmRjRnJKZkpFQ2J2TWlDSVFuU255YUtHYTFqZzJlajU5bTFoQjVOMks1QmVQOEk2bzl4WjZQdE5kUW1Vc3cyeEFwX20tRG9EUkZQdDNOcE1oTnlvNlpPTFE?oc=5",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil",
+        "VEJA",
+        "Diário do Nordeste",
+        "Folha de S.Paulo",
+        "G1",
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-17T01:20:42.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 104.2,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "84e6384c5e7e",
+      "titulo": "Mpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas",
+      "resumo": "O estado de São Paulo confirmou, na quarta-feira, a segunda morte por mpox neste ano. De acordo com informações da Secretaria de Estado da Saúde de São Paulo, o paciente era um homem de 41 anos, residente de Mogi Guaçu. Ele tinha doença autoimune preexistente. Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras 'Nunca senti tanta dor na vida': empresário relata em rede social como está...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/17/mpox-com-a-2a-morte-confirmada-em-sp-tire-todas-as-duvidas-sobre-a-infeccao-vacina-transmissao-e-sintomas.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-17T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 101.6,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "f2606dd96efc",
+      "titulo": "Morango, maracujá e brócolis lideram índice de irregularidades em resíduos de agrotóxicos, aponta Anvisa",
+      "resumo": "Morango, maracujá e brócolis no topo: Anvisa divulga resultados do monitoramento de resíduos de agrotóxicos em alimentos AdobeStock O morango, o maracujá e o brócolis foram os alimentos com os maiores percentuais de irregularidades relacionadas a resíduos de agrotóxicos em 2025, segundo relatório divulgado nesta quarta-feira (16) pela Agência Nacional de Vigilância Sanitária (Anvisa). Nos três alimentos, mais da m...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/17/morango-maracuja-e-brocolis-lideram-indice-de-irregularidades-em-residuos-de-agrotoxicos-aponta-anvisa.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-17T07:00:01.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 101.6,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "5ac51f5daccc",
+      "titulo": "As meninas no Paraná que pararam de andar por doença raríssima e melhoraram tomando vitaminas",
+      "resumo": "Uma doença raríssima fez duas irmãs do Paraná desenvolverem problemas neurológicos graves ainda nos primeiros anos de vida, o que comprometeu a capacidade delas de andar e realizar movimentos. Leia mais (12/17/2026 - 10h50)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/as-meninas-no-parana-que-pararam-de-andar-por-doenca-rarissima-e-melhoraram-tomando-vitaminas.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde",
+        "G1",
+        "BBC News Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-17T13:50:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 101.4,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "3ba47d55a261",
+      "titulo": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet",
+      "resumo": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet Adobe Stock / divulgação Um dos antivirais mais utilizados no tratamento da gripe, o oseltamivir, comercializado sob a marca Tamiflu, não melhorou a sobrevida de pacientes com influenza em estado crítico internados em unidades de terapia intensiva (UTIs). A conclusão é do primeiro ensaio clínico randomizado a compar...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/17/tamiflu-nao-reduz-mortes-por-gripe-grave-em-pacientes-na-uti-aponta-estudo-publicado-na-the-lancet.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-17T03:00:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 97.3,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "1810b8042841",
+      "titulo": "Gênero Diverso/Incongruência de Gênero na Infância e Adolescência: Acompanhamento Ético e Cuidados Afirmativos",
+      "resumo": "A sexualidade, característica humana universal, ainda persiste no limbo das informações científicas para a maioria das pessoas. Leia o documento na íntegra. O post Gênero Diverso/Incongruência de Gênero na Infância e Adolescência: Acompanhamento Ético e Cuidados Afirmativos apareceu primeiro em Sociedade Brasileira de Pediatria .",
+      "link": "https://www.sbp.com.br/genero-diverso-incongruencia-de-genero-na-infancia-e-adolescencia-acompanhamento-etico-e-cuidados-afirmativos/",
+      "fonte": "Sociedade Brasileira de Pediatria",
+      "fontes": [
+        "Sociedade Brasileira de Pediatria"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-17T12:55:26.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 96.9,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "edddf3f3fe4b",
+      "titulo": "Novo CEPID busca respostas integradas para adaptação a emergências planetárias",
+      "resumo": "Sediado na USP e com aporte inicial de R$ 40 milhões, o C-ADAPTE vai mobilizar cerca de 80 pesquisadores para estudar a interação entre crise climática, perda de biodiversidade e novas doenças, além de subsidiar políticas públicas",
+      "link": "https://agencia.fapesp.br/novo-cepid-busca-respostas-integradas-para-adaptacao-a-emergencias-planetarias/59838",
+      "fonte": "Agência FAPESP",
+      "fontes": [
+        "Agência FAPESP"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-16T19:05:26.5620891+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 95.9,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "dec8c9f5f12b",
+      "titulo": "Professora entra em coma por sepse após tosse ser confundida com resfriado",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ1ZsYzJRTENPYk1hYk1NNkk4V2Z5T3VvM2dlZlFXQmplVUdPYnAzalQ4LUN2WDRfczRlVkM4VDI2eHRSanQybFRuOVBtUlNoV1l1UHpZRng2elY5NFVObXRGcE5wbnk4TWxiNGVucjdiY1lMcEFQcW5CMmdLRXR5c2c5SzNraUJ6S2lVdEk1LW9oNUZtYV9oWk44eU43QWVUZldJc3Exb3BOUGlS?oc=5",
+      "fonte": "Metrópoles",
+      "fontes": [
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-17T14:22:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 95.4,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "e0994430354a",
+      "titulo": "Como lidar com a ansiedade social no Natal: 'Entro em pânico em festas'",
+      "resumo": "Ro Mitchell diz que ir a festas a deixaria em pânico Ro Mitchell \"Se eu fosse a festas de Natal, acabaria me sentindo realmente em pânico\", diz Ro Mitchell. A jovem de 24 anos diz que a ansiedade social a impediria de socializar da maneira que gostaria durante as festas de fim de ano. A ansiedade social é um transtorno de saúde mental caracterizado por um medo intenso e contínuo de situações sociais nas quais a pe...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/17/como-lidar-com-a-ansiedade-social-no-natal-entro-em-panico-em-festas.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-17T12:48:08.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 94.3,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "5dc76f3b5289",
+      "titulo": "Estudo identifica fatores prognósticos da sepse em pacientes com câncer na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV3pmcHRtNThmaURaX01uVGxYQWZsTG5ZUElVQm4wMmhSTzJxb1BmZUFsbmN3ODZ6UXhRQWozNEczTE9qd3VMamhUTjdSRUhRcUlkcW8wanpiVnNGVXRvYVBJbHR2d1NaMDNUNE9JeWZZRDBOSElKbFY3THlhWUlrRFV6Vmd4d0daOEJodEJRUHZvNjhxQ3BjeDVxN3BjMVA3RUh0eGdfbFVDZ0hSTzdVeVgxTG16QQ?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-16T12:45:42.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 93.0,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    },
+    {
+      "id": "bcac00db60dd",
+      "titulo": "CFM debate qualidade da assistência e na formação de especialistas",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdlRyOUtnYUgxajg4aTFkd3dRcng1T0tjYTllT241ZE9yZV95NHBheGNkelVqczJNZTBFcmZQS0JOR3ZJOXJvMnpKYlYtYTBQNmtCNC1iUkZHU0hiZFNRdFFaWG9wRGoxMnNGczJVVUZEMHJMUjVmVGRRZGlLWlVUMVJxOHVnUjNXdnA5YnBiUFR6V2ZFRGtFdGhxZ1Z2ZnVqdloxbw?oc=5",
+      "fonte": "Conselho Federal de Medicina",
+      "fontes": [
+        "Conselho Federal de Medicina"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-17T12:18:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 91.3,
+      "coletada": "2026-12-17T15:18:47.5088908+00:00"
+    },
+    {
+      "id": "4516fabcb304",
+      "titulo": "Grávida de 29 anos morre após sofrer convulsão durante banho em casa nos EUA",
+      "resumo": "Uma grávida de 29 anos morreu na sexta-feira (11) após sofrer uma convulsão enquanto tomava banho em sua casa, em Newton, no estado da Carolina do Norte, nos Estados Unidos. Misty McLaughlin, mãe de três filhos, esperava uma menina, que também não sobreviveu. Leia: Estudante desaparecido antes de viagem de intercâmbio é encontrado em UTI após ser atropelado nos EUA Saiba mais: Mulher tem rosto desfigurado após ata...",
+      "link": "https://oglobo.globo.com/saude/epoca/noticia/2026/12/16/gravida-de-29-anos-morre-apos-sofrer-convulsao-durante-banho-em-casa-nos-eua.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-16T12:18:03.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 88.0,
+      "coletada": "2026-12-16T19:05:26.5620891+00:00"
+    }
+  ]
+}
