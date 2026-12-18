@@ -1,0 +1,584 @@
+{
+  "pauta": {
+    "data": "2026-12-18",
+    "atualizado": "2026-12-18T15:15:06.2945526+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "ab85a1b0165a",
+        "chamada": "A Califórnia decidiu proibir a fabricação e a instalação de bancadas de quartzo no estado americano. A decisão foi tomada por unanimidade nesta quinta-feira pelo Conselho de Nor...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "f4e203a29ad4",
+        "chamada": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não a...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "488e48daf1aa",
+        "chamada": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemi...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "1b876d1a2917",
+        "chamada": "O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará no comando do Ministério da Saúde a partir de janeiro de 2027, quando...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "047131f70ca4",
+        "chamada": "Com sede na USP de São Carlos, o CIAAMED terá como foco doenças negligenciadas e emergentes, como esquistossomose, leishmaniose e Chagas",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "ab85a1b0165a",
+          "chamada": "A Califórnia decidiu proibir a fabricação e a instalação de bancadas de quartzo no estado americano. A decisão foi tomada por unanimidade nesta quinta-feira pelo Conselho de Nor...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "f4e203a29ad4",
+          "chamada": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não a...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "4166e00b86fe",
+          "chamada": "A jovem artista indígena Luana Borari Arquivo Pessoal Nas manhãs de Alter do Chão, no oeste do Pará, Luana Borari sabe que o dia vai ser difícil antes mesmo de abrir a janela. A...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "fd7af26810b9",
+          "chamada": "Guilherme Souza buscou a vacina após um amigo ter mpox BBC O arquiteto Guilherme Souza, de 31 anos, enfrentou uma saga para conseguir se imunizar contra a mpox: percorreu 12 uni...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "5b5b7777515f",
+          "chamada": "Pilhas e baterias com substâncias cáusticas que podem ser engolidas e causar intoxicações severas; bolinhas que incham em contato com a água e podem causar obstrução no aparelho...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "f4e203a29ad4",
+          "chamada": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não a...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "e18e3e4336d6",
+          "chamada": "Nos Estados Unidos, cerca de 11% dos adultos, ou aproximadamente 29 milhões de americanos, estão tomando GLP-1 (canetas emagrecedoras) para emagrecer — um número recorde. (No Br...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "488e48daf1aa",
+          "chamada": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemi...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4166e00b86fe",
+          "chamada": "A jovem artista indígena Luana Borari Arquivo Pessoal Nas manhãs de Alter do Chão, no oeste do Pará, Luana Borari sabe que o dia vai ser difícil antes mesmo de abrir a janela. A...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "5b5b7777515f",
+          "chamada": "Pilhas e baterias com substâncias cáusticas que podem ser engolidas e causar intoxicações severas; bolinhas que incham em contato com a água e podem causar obstrução no aparelho...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "ab85a1b0165a",
+          "chamada": "A Califórnia decidiu proibir a fabricação e a instalação de bancadas de quartzo no estado americano. A decisão foi tomada por unanimidade nesta quinta-feira pelo Conselho de Nor...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "f4e203a29ad4",
+          "chamada": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não a...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "488e48daf1aa",
+          "chamada": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemi...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4166e00b86fe",
+          "chamada": "A jovem artista indígena Luana Borari Arquivo Pessoal Nas manhãs de Alter do Chão, no oeste do Pará, Luana Borari sabe que o dia vai ser difícil antes mesmo de abrir a janela. A...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "fd7af26810b9",
+          "chamada": "Guilherme Souza buscou a vacina após um amigo ter mpox BBC O arquiteto Guilherme Souza, de 31 anos, enfrentou uma saga para conseguir se imunizar contra a mpox: percorreu 12 uni...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "ab85a1b0165a",
+          "chamada": "A Califórnia decidiu proibir a fabricação e a instalação de bancadas de quartzo no estado americano. A decisão foi tomada por unanimidade nesta quinta-feira pelo Conselho de Nor...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "def59adc9ce3",
+          "chamada": "Todas as manhãs, ao acordar, muitas pessoas se deparam com o desafio de seguir uma rotina acelerada. Neste contexto, o café da manhã, uma das refeições mais importantes do dia,...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "62896a67c6a9",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "d657ee8ce9d4",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "f33f380c3b03",
+          "chamada": "O presidente da Associação de Medicina Intensiva Brasileira (AMIB), Cristiano Franke, se reuniu com o presidente do Conselho Federal de Medicina (CFM), José Hiran Gallo, para de...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "ab85a1b0165a",
+          "f4e203a29ad4",
+          "e18e3e4336d6",
+          "4166e00b86fe"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Califórnia decide proibir fabricação e instalação de bancadas de quartzo; entenda o motivo"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Hospital nos EUA é investigado por prescrever medicamentos a 46 grávidas em estudo não autorizado"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f4e203a29ad4",
+          "e18e3e4336d6",
+          "488e48daf1aa",
+          "4166e00b86fe"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Hospital nos EUA é investigado por prescrever medicamentos a 46 grávidas em estudo não autorizado"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Vai levar as canetas emagrecedoras na viagem? Veja o que você precisa saber"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "ab85a1b0165a",
+          "f4e203a29ad4",
+          "e18e3e4336d6",
+          "488e48daf1aa"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Califórnia decide proibir fabricação e instalação de bancadas de quartzo; entenda o motivo"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Hospital nos EUA é investigado por prescrever medicamentos a 46 grávidas em estudo não autorizado"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "ab85a1b0165a",
+          "def59adc9ce3",
+          "f62c55a625ec",
+          "62896a67c6a9"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Califórnia decide proibir fabricação e instalação de bancadas de quartzo; entenda o motivo"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Vai sair de casa sem tomar café da manhã? Veja o impacto que isso pode causar no seu corpo"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "ab85a1b0165a",
+      "titulo": "Califórnia decide proibir fabricação e instalação de bancadas de quartzo; entenda o motivo",
+      "resumo": "A Califórnia decidiu proibir a fabricação e a instalação de bancadas de quartzo no estado americano. A decisão foi tomada por unanimidade nesta quinta-feira pelo Conselho de Normas de Segurança e Saúde Ocupacional do estado, apesar da pressão do governo de Donald Trump e da indústria de pedras industrializadas contra a medida. ‘Tecnodólar’: Febre da IA expõe moeda dos EUA a novos riscos Veja vídeo: Estudante desaf...",
+      "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/18/california-decide-proibir-fabricacao-e-instalacao-de-bancadas-de-quartzo-entenda-o-motivo.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T11:28:54.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 105.8,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "f4e203a29ad4",
+      "titulo": "Hospital nos EUA é investigado por prescrever medicamentos a 46 grávidas em estudo não autorizado",
+      "resumo": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não autorizado, sem o consentimento das pacientes. Segundo a ABC News, entre fevereiro de 2024 e setembro de 2026, um obstetra da instituição prescreveu medicamentos que poderiam representar riscos à saúde das mulheres e dos bebês sem informá-la...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/18/hospital-nos-eua-e-investigado-por-prescrever-medicamentos-a-46-gravidas-em-estudo-nao-autorizado.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T11:37:08.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 103.8,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "e18e3e4336d6",
+      "titulo": "Vai levar as canetas emagrecedoras na viagem? Veja o que você precisa saber",
+      "resumo": "Nos Estados Unidos, cerca de 11% dos adultos, ou aproximadamente 29 milhões de americanos, estão tomando GLP-1 (canetas emagrecedoras) para emagrecer — um número recorde. (No Brasil, em 1 a cada 3 domicílios, os entrevistados relataram ter ao menos um morador que usou ou ainda usa os remédios, segundo o Instituto Locomotiva). Se você está entre eles, talvez já tenha feito algumas mudanças no estilo de vida, como i...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/18/vai-levar-as-canetas-emagrecedoras-na-viagem-veja-o-que-voce-precisa-saber.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T07:14:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.6,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "488e48daf1aa",
+      "titulo": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
+      "resumo": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemiológica 47 de 2026, o país registrou 113 mortes de bebês pelo vírus no Sistema Único de Saúde (SUS). Em 2025, no mesmo período, o número de óbitos chegou a 184. Os casos graves da doença também caíram de 21.068 em 2025 para 11.766 em 2026....",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-18T00:15:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 100.7,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "4166e00b86fe",
+      "titulo": "'Dói até para respirar', diz jovem indígena que vive cercada pelas queimadas no Pará",
+      "resumo": "A jovem artista indígena Luana Borari Arquivo Pessoal Nas manhãs de Alter do Chão, no oeste do Pará, Luana Borari sabe que o dia vai ser difícil antes mesmo de abrir a janela. A respiração já chega pesada, e uma dor se espalha do nariz para a região abaixo dos olhos até alcançar a cabeça. A artista indígena vive com a avó e o filho de oito meses em um dos territórios mais castigados pela temporada de fogo que bate...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/18/doi-ate-para-respirar-diz-jovem-indigena-que-vive-cercada-pelas-queimadas-no-para.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T05:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 100.4,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "fd7af26810b9",
+      "titulo": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
+      "resumo": "Guilherme Souza buscou a vacina após um amigo ter mpox BBC O arquiteto Guilherme Souza, de 31 anos, enfrentou uma saga para conseguir se imunizar contra a mpox: percorreu 12 unidades de saúde ao longo de quatro semanas à procura da vacina. Morador de São Paulo, chegou até a buscar no Rio de Janeiro, durante uma viagem de trabalho, quando aproveitou um intervalo entre voos para tentar se vacinar. Não conseguiu: seg...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/17/a-corrida-por-vacina-de-mpox-em-meio-a-surto-de-casos-e-novas-mortes-nao-e-desespero-mas-preocupacao.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "BBC News Brasil",
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-17T18:20:16.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 100.3,
+      "coletada": "2026-12-17T19:38:21.8283152+00:00"
+    },
+    {
+      "id": "def59adc9ce3",
+      "titulo": "Vai sair de casa sem tomar café da manhã? Veja o impacto que isso pode causar no seu corpo",
+      "resumo": "Todas as manhãs, ao acordar, muitas pessoas se deparam com o desafio de seguir uma rotina acelerada. Neste contexto, o café da manhã, uma das refeições mais importantes do dia, costuma ser esquecido ou reduzido a um simples café. No entanto, este hábito tem implicações significativas para a saúde metabólica e o bem-estar geral, segundo vários especialistas. Mpox: com a 2ª morte confirmada em SP, tire todas as dúvi...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/18/vai-sair-de-casa-sem-tomar-cafe-da-manha-veja-o-impacto-que-isso-pode-causar-no-seu-corpo.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T07:13:32.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 99.6,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "1b876d1a2917",
+      "titulo": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
+      "resumo": "O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará no comando do Ministério da Saúde a partir de janeiro de 2027, quando ocorrerá a posse para seu quarto mandato presidencial. “Não preciso nem dizer que o Padilha vai continuar sendo ministro da Saúde”, declarou Lula durante a cerimônia de entrega da medalha do mérito Oswaldo Cruz a 137 personalidades e insti...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "CNN Brasil",
+        "Agência Brasil",
+        "Medicina S/A"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-17T16:39:00.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 97.2,
+      "coletada": "2026-12-17T19:38:21.8283152+00:00"
+    },
+    {
+      "id": "047131f70ca4",
+      "titulo": "Centro apoiado pela FAPESP vai usar IA na busca por novos medicamentos",
+      "resumo": "Com sede na USP de São Carlos, o CIAAMED terá como foco doenças negligenciadas e emergentes, como esquistossomose, leishmaniose e Chagas",
+      "link": "https://agencia.fapesp.br/centro-apoiado-pela-fapesp-vai-usar-ia-na-busca-por-novos-medicamentos/59854",
+      "fonte": "Agência FAPESP",
+      "fontes": [
+        "Agência FAPESP"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-18T15:15:06.2945526+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 97.0,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "5b5b7777515f",
+      "titulo": "SBP lança guia com alertas sobre riscos para saúde ocultos em brinquedos e orienta famílias nas compras de Natal",
+      "resumo": "Pilhas e baterias com substâncias cáusticas que podem ser engolidas e causar intoxicações severas; bolinhas que incham em contato com a água e podem causar obstrução no aparelho digestivo; cordas com mais de 15 cm que aumentam as chances de estrangulamento. Esses são apenas três itens presentes em milhares de brinquedos disponíveis no mercado que […] O post SBP lança guia com alertas sobre riscos para saúde oculto...",
+      "link": "https://www.sbp.com.br/sbp-lanca-guia-com-alertas-sobre-riscos-para-saude-ocultos-em-brinquedos-e-orienta-familias-nas-compras-de-natal/",
+      "fonte": "Sociedade Brasileira de Pediatria",
+      "fontes": [
+        "Sociedade Brasileira de Pediatria"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-17T19:22:17.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 96.9,
+      "coletada": "2026-12-17T19:38:21.8283152+00:00"
+    },
+    {
+      "id": "f62c55a625ec",
+      "titulo": "Mulher 'hibernava' todo inverno na China; cientistas buscam entender mecanismo em humanos",
+      "resumo": "No inverno, muitos animais entram no estado de hibernação — quando a atividade metabólica é reduzida junto com a temperatura corporal. Essa adaptação os ajuda a sobreviver ao clima frio e à escassez de alimentos. Via de regra, os primatas, incluindo os humanos, não hibernam. Já fantasiou sexualmente com alguém que não era o seu parceiro? Veja o que isso pode significar Pipoca é saudável? Conheça os 5 benefícios do...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/18/cientistas-investigam-caso-de-mulher-que-hiberna-todo-o-inverno-entenda-o-caso.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T13:06:22.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 96.9,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "62896a67c6a9",
+      "titulo": "Com 33 dias, bebê morre de frio em Gaza após seis dias na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaE9XYmdMdW9XTXh0ckl0Y1A5R3RGeHcyRUVvZWRvM0JmMHRkQTJUc2xQcTFKZkZTSkZhOWlScG5qNU5lTGt3WFllRmx5Rnp6WDNIZkpEZ3RVSjNxZ2FIajBnUERjbm1FNGpoMU52SHB4dmxxM3ViUXFvV0NpVng5bTF0alNiZE1TMXRoSE9zd2lJS2VQbWUxbE1yWGxJVC1JOVlpSW5sWnQtZlEyc3RFLVJYWDR1RGpQMVMtaVdWTkVIV2JXUThHSThLeUROTFFB?oc=5",
+      "fonte": "UOL Notícias",
+      "fontes": [
+        "UOL Notícias"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T14:04:38.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 91.4,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "d657ee8ce9d4",
+      "titulo": "Tamiflu não reduz risco de morte em pacientes com gripe na UTI, aponta estudo",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWjNUc3RPZ3R0T0owdVNKZnBhS1hxWnNiekFRekFHVmdSMF9KOXIxbFBuQmhUd1dvS2c4TGJ2TkFhTDREYUZyRTc0ZG84LW5xd1RTQ2RHbXJJdFdlenRhdVFIZF9RSmZkVDZrU29lTDA5SEZudkdTSTJaSmh5bjZsaUx0R1JXMy1tNUZuNFFCcUJGejRZelJzNVlTUEt2MzRhRmhNYmlR?oc=5",
+      "fonte": "Exame",
+      "fontes": [
+        "Exame"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T14:48:31.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 91.0,
+      "coletada": "2026-12-18T15:15:06.2945526+00:00"
+    },
+    {
+      "id": "f33f380c3b03",
+      "titulo": "AMIB e CFM unem forças em prol da equiparação do valor das bolsas de Residência Médica às do Programa Mais Médicos",
+      "resumo": "O presidente da Associação de Medicina Intensiva Brasileira (AMIB), Cristiano Franke, se reuniu com o presidente do Conselho Federal de Medicina (CFM), José Hiran Gallo, para debater estratégias voltadas à valorização dos médicos residentes, com foco na especialidade da medicina intensiva. O diálogo ocorreu às vésperas do Fórum de Medicina Intensiva do CFM, que acontece […]",
+      "link": "https://amib.org.br/amib-e-cfm-unem-forcas-em-prol-da-equiparacao-do-valor-das-bolsas-de-residencia-medica-as-do-programa-mais-medicos/",
+      "fonte": "AMIB",
+      "fontes": [
+        "AMIB"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-17T17:45:33.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 88.3,
+      "coletada": "2026-12-17T19:38:21.8283152+00:00"
+    }
+  ]
+}
