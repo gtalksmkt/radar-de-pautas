@@ -1,12 +1,33 @@
 {
   "data": "2026-12-18",
-  "atualizado": "2026-12-18T15:15:06.2945526+00:00",
+  "atualizado": "2026-12-18T19:37:18.3969816+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "ab85a1b0165a",
-      "chamada": "A Califórnia decidiu proibir a fabricação e a instalação de bancadas de quartzo no estado americano. A decisão foi tomada por unanimidade nesta quinta-feira pelo Conselho de Nor...",
+      "id": "0c3fb5154d89",
+      "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "a427e50f4e32",
+      "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "12eec0649cbd",
+      "chamada": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
+      "por_que_importa": "",
+      "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "159823c97914",
+      "chamada": "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade ricardo.valverde Sex, 18/12/2026 - 14:58",
       "por_que_importa": "",
       "formato": "Carrossel",
       "gancho": ""
@@ -17,34 +38,13 @@
       "por_que_importa": "",
       "formato": "Carrossel",
       "gancho": ""
-    },
-    {
-      "id": "488e48daf1aa",
-      "chamada": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemi...",
-      "por_que_importa": "",
-      "formato": "Reels",
-      "gancho": ""
-    },
-    {
-      "id": "1b876d1a2917",
-      "chamada": "O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará no comando do Ministério da Saúde a partir de janeiro de 2027, quando...",
-      "por_que_importa": "",
-      "formato": "Debate",
-      "gancho": ""
-    },
-    {
-      "id": "047131f70ca4",
-      "chamada": "Com sede na USP de São Carlos, o CIAAMED terá como foco doenças negligenciadas e emergentes, como esquistossomose, leishmaniose e Chagas",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
-      "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "ab85a1b0165a",
-        "chamada": "A Califórnia decidiu proibir a fabricação e a instalação de bancadas de quartzo no estado americano. A decisão foi tomada por unanimidade nesta quinta-feira pelo Conselho de Nor...",
+        "id": "a427e50f4e32",
+        "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
@@ -57,8 +57,15 @@
         "gancho": ""
       },
       {
-        "id": "4166e00b86fe",
-        "chamada": "A jovem artista indígena Luana Borari Arquivo Pessoal Nas manhãs de Alter do Chão, no oeste do Pará, Luana Borari sabe que o dia vai ser difícil antes mesmo de abrir a janela. A...",
+        "id": "a3e1b168ee39",
+        "chamada": "Criança sofreu traumatismo craniano, passou por cirurgia e está internada no Hospital Miguel Couto, com estado de saúde estável",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "6d7a13d03e8c",
+        "chamada": "Embarcação que saiu da Líbia transportava 49 pessoas; e equipes de resgate procuram dois desaparecidos em Lampedusa",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -66,13 +73,6 @@
       {
         "id": "fd7af26810b9",
         "chamada": "Guilherme Souza buscou a vacina após um amigo ter mpox BBC O arquiteto Guilherme Souza, de 31 anos, enfrentou uma saga para conseguir se imunizar contra a mpox: percorreu 12 uni...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "5b5b7777515f",
-        "chamada": "Pilhas e baterias com substâncias cáusticas que podem ser engolidas e causar intoxicações severas; bolinhas que incham em contato com a água e podem causar obstrução no aparelho...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -80,6 +80,13 @@
     ],
     "pediatria": [
       {
+        "id": "0c3fb5154d89",
+        "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
         "id": "f4e203a29ad4",
         "chamada": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não a...",
         "por_que_importa": "",
@@ -87,10 +94,10 @@
         "gancho": ""
       },
       {
-        "id": "e18e3e4336d6",
-        "chamada": "Nos Estados Unidos, cerca de 11% dos adultos, ou aproximadamente 29 milhões de americanos, estão tomando GLP-1 (canetas emagrecedoras) para emagrecer — um número recorde. (No Br...",
+        "id": "a3e1b168ee39",
+        "chamada": "Criança sofreu traumatismo craniano, passou por cirurgia e está internada no Hospital Miguel Couto, com estado de saúde estável",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -101,24 +108,38 @@
         "gancho": ""
       },
       {
-        "id": "4166e00b86fe",
-        "chamada": "A jovem artista indígena Luana Borari Arquivo Pessoal Nas manhãs de Alter do Chão, no oeste do Pará, Luana Borari sabe que o dia vai ser difícil antes mesmo de abrir a janela. A...",
+        "id": "6d7a13d03e8c",
+        "chamada": "Embarcação que saiu da Líbia transportava 49 pessoas; e equipes de resgate procuram dois desaparecidos em Lampedusa",
         "por_que_importa": "",
         "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "5b5b7777515f",
-        "chamada": "Pilhas e baterias com substâncias cáusticas que podem ser engolidas e causar intoxicações severas; bolinhas que incham em contato com a água e podem causar obstrução no aparelho...",
-        "por_que_importa": "",
-        "formato": "Reels",
         "gancho": ""
       }
     ],
     "clinica": [
       {
-        "id": "ab85a1b0165a",
-        "chamada": "A Califórnia decidiu proibir a fabricação e a instalação de bancadas de quartzo no estado americano. A decisão foi tomada por unanimidade nesta quinta-feira pelo Conselho de Nor...",
+        "id": "0c3fb5154d89",
+        "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "a427e50f4e32",
+        "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "12eec0649cbd",
+        "chamada": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "159823c97914",
+        "chamada": "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade ricardo.valverde Sex, 18/12/2026 - 14:58",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
@@ -129,63 +150,42 @@
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
-      },
-      {
-        "id": "488e48daf1aa",
-        "chamada": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemi...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "4166e00b86fe",
-        "chamada": "A jovem artista indígena Luana Borari Arquivo Pessoal Nas manhãs de Alter do Chão, no oeste do Pará, Luana Borari sabe que o dia vai ser difícil antes mesmo de abrir a janela. A...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "fd7af26810b9",
-        "chamada": "Guilherme Souza buscou a vacina após um amigo ter mpox BBC O arquiteto Guilherme Souza, de 31 anos, enfrentou uma saga para conseguir se imunizar contra a mpox: percorreu 12 uni...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
       }
     ],
     "intensiva": [
       {
-        "id": "ab85a1b0165a",
-        "chamada": "A Califórnia decidiu proibir a fabricação e a instalação de bancadas de quartzo no estado americano. A decisão foi tomada por unanimidade nesta quinta-feira pelo Conselho de Nor...",
+        "id": "0c3fb5154d89",
+        "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "def59adc9ce3",
-        "chamada": "Todas as manhãs, ao acordar, muitas pessoas se deparam com o desafio de seguir uma rotina acelerada. Neste contexto, o café da manhã, uma das refeições mais importantes do dia,...",
+        "id": "12eec0649cbd",
+        "chamada": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "62896a67c6a9",
+        "id": "f96f95063af0",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "d657ee8ce9d4",
+        "id": "6b1017437060",
         "chamada": "",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "f33f380c3b03",
-        "chamada": "O presidente da Associação de Medicina Intensiva Brasileira (AMIB), Cristiano Franke, se reuniu com o presidente do Conselho Federal de Medicina (CFM), José Hiran Gallo, para de...",
+        "id": "3efaca3bae63",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Debate",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ]
@@ -195,15 +195,15 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "ab85a1b0165a",
+        "a427e50f4e32",
         "f4e203a29ad4",
-        "e18e3e4336d6",
-        "4166e00b86fe"
+        "a3e1b168ee39",
+        "6d7a13d03e8c"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Califórnia decide proibir fabricação e instalação de bancadas de quartzo; entenda o motivo"
+          "ideia": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas"
         },
         {
           "formato": "Carrossel",
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "0c3fb5154d89",
         "f4e203a29ad4",
-        "e18e3e4336d6",
-        "488e48daf1aa",
-        "4166e00b86fe"
+        "a3e1b168ee39",
+        "488e48daf1aa"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Hospital nos EUA é investigado por prescrever medicamentos a 46 grávidas em estudo não autorizado"
+          "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
         },
         {
-          "formato": "Reels",
-          "ideia": "Vai levar as canetas emagrecedoras na viagem? Veja o que você precisa saber"
+          "formato": "Carrossel",
+          "ideia": "Hospital nos EUA é investigado por prescrever medicamentos a 46 grávidas em estudo não autorizado"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "ab85a1b0165a",
-        "f4e203a29ad4",
-        "e18e3e4336d6",
-        "488e48daf1aa"
+        "0c3fb5154d89",
+        "a427e50f4e32",
+        "12eec0649cbd",
+        "159823c97914"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Califórnia decide proibir fabricação e instalação de bancadas de quartzo; entenda o motivo"
+          "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
         },
         {
           "formato": "Carrossel",
-          "ideia": "Hospital nos EUA é investigado por prescrever medicamentos a 46 grávidas em estudo não autorizado"
+          "ideia": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "ab85a1b0165a",
-        "def59adc9ce3",
-        "f62c55a625ec",
-        "62896a67c6a9"
+        "0c3fb5154d89",
+        "12eec0649cbd",
+        "f96f95063af0",
+        "9a5c64ffc845"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Califórnia decide proibir fabricação e instalação de bancadas de quartzo; entenda o motivo"
+          "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Vai sair de casa sem tomar café da manhã? Veja o impacto que isso pode causar no seu corpo"
+          "ideia": "Sarney está estável e segue em tratamento na UTI, diz boletim médico"
         }
       ],
       "especialidade": "intensiva"
