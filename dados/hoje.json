@@ -1,19 +1,33 @@
 {
-  "data": "2026-12-18",
-  "atualizado": "2026-12-18T19:37:18.3969816+00:00",
+  "data": "2026-12-19",
+  "atualizado": "2026-12-19T14:29:55.0398613+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "0c3fb5154d89",
-      "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+      "id": "b77a2633b0c7",
+      "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
       "por_que_importa": "",
       "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "a427e50f4e32",
-      "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
+      "id": "3859349937de",
+      "chamada": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no esta...",
+      "por_que_importa": "",
+      "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "906678893b6d",
+      "chamada": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipert...",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "0c3fb5154d89",
+      "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
       "por_que_importa": "",
       "formato": "Carrossel",
       "gancho": ""
@@ -24,25 +38,32 @@
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
-    },
-    {
-      "id": "159823c97914",
-      "chamada": "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade ricardo.valverde Sex, 18/12/2026 - 14:58",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "f4e203a29ad4",
-      "chamada": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não a...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
+        "id": "b77a2633b0c7",
+        "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "906678893b6d",
+        "chamada": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipert...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "f1fc03141c73",
+        "chamada": "Brasil registrou mais de 225 mil acidentes com escorpiões em 2025, segundo o Butantan; calor e chuvas favorecem a atividade dos animais, e crianças têm maior risco de desenvolve...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
         "id": "a427e50f4e32",
         "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
         "por_que_importa": "",
@@ -50,36 +71,36 @@
         "gancho": ""
       },
       {
-        "id": "f4e203a29ad4",
-        "chamada": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não a...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "a3e1b168ee39",
-        "chamada": "Criança sofreu traumatismo craniano, passou por cirurgia e está internada no Hospital Miguel Couto, com estado de saúde estável",
+        "id": "7ef0ef7f9bca",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "6d7a13d03e8c",
-        "chamada": "Embarcação que saiu da Líbia transportava 49 pessoas; e equipes de resgate procuram dois desaparecidos em Lampedusa",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "fd7af26810b9",
-        "chamada": "Guilherme Souza buscou a vacina após um amigo ter mpox BBC O arquiteto Guilherme Souza, de 31 anos, enfrentou uma saga para conseguir se imunizar contra a mpox: percorreu 12 uni...",
-        "por_que_importa": "",
-        "formato": "Reels",
         "gancho": ""
       }
     ],
     "pediatria": [
       {
+        "id": "b77a2633b0c7",
+        "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "3859349937de",
+        "chamada": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no esta...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "f1fc03141c73",
+        "chamada": "Brasil registrou mais de 225 mil acidentes com escorpiões em 2025, segundo o Butantan; calor e chuvas favorecem a atividade dos animais, e crianças têm maior risco de desenvolve...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
         "id": "0c3fb5154d89",
         "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
         "por_que_importa": "",
@@ -87,35 +108,35 @@
         "gancho": ""
       },
       {
-        "id": "f4e203a29ad4",
-        "chamada": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não a...",
+        "id": "93d3c9a7a36f",
+        "chamada": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impu...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      }
+    ],
+    "clinica": [
+      {
+        "id": "b77a2633b0c7",
+        "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "a3e1b168ee39",
-        "chamada": "Criança sofreu traumatismo craniano, passou por cirurgia e está internada no Hospital Miguel Couto, com estado de saúde estável",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "488e48daf1aa",
-        "chamada": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemi...",
+        "id": "3859349937de",
+        "chamada": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no esta...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "6d7a13d03e8c",
-        "chamada": "Embarcação que saiu da Líbia transportava 49 pessoas; e equipes de resgate procuram dois desaparecidos em Lampedusa",
+        "id": "906678893b6d",
+        "chamada": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipert...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Carrossel",
         "gancho": ""
-      }
-    ],
-    "clinica": [
+      },
       {
         "id": "0c3fb5154d89",
         "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
@@ -126,27 +147,6 @@
       {
         "id": "a427e50f4e32",
         "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "12eec0649cbd",
-        "chamada": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "159823c97914",
-        "chamada": "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade ricardo.valverde Sex, 18/12/2026 - 14:58",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "f4e203a29ad4",
-        "chamada": "O Departamento de Saúde do Estado de Nova York, nos Estados Unidos, investiga o Hospital Episcopal St. John's, no Queens, por suspeita de submeter 46 gestantes a um estudo não a...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
@@ -168,24 +168,24 @@
         "gancho": ""
       },
       {
+        "id": "c318b9111d0e",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "0a96146e5c25",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
         "id": "f96f95063af0",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "6b1017437060",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "3efaca3bae63",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
         "gancho": ""
       }
     ]
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "a427e50f4e32",
-        "f4e203a29ad4",
-        "a3e1b168ee39",
-        "6d7a13d03e8c"
+        "b77a2633b0c7",
+        "906678893b6d",
+        "f1fc03141c73",
+        "d913cd29cb69"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas"
+          "ideia": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome"
         },
         {
           "formato": "Carrossel",
-          "ideia": "Hospital nos EUA é investigado por prescrever medicamentos a 46 grávidas em estudo não autorizado"
+          "ideia": "Conheça a frutinha exótica que ajuda a controlar a pressão arterial, segundo estudo"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "0c3fb5154d89",
-        "f4e203a29ad4",
-        "a3e1b168ee39",
-        "488e48daf1aa"
+        "b77a2633b0c7",
+        "3859349937de",
+        "f1fc03141c73",
+        "0c3fb5154d89"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
+          "ideia": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Hospital nos EUA é investigado por prescrever medicamentos a 46 grávidas em estudo não autorizado"
+          "formato": "Reels",
+          "ideia": "Rio alerta para mudança na circulação do vírus da Influenza A"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "0c3fb5154d89",
-        "a427e50f4e32",
-        "12eec0649cbd",
-        "159823c97914"
+        "b77a2633b0c7",
+        "3859349937de",
+        "906678893b6d",
+        "0c3fb5154d89"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
+          "ideia": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas"
+          "formato": "Reels",
+          "ideia": "Rio alerta para mudança na circulação do vírus da Influenza A"
         }
       ],
       "especialidade": "clinica"
@@ -260,8 +260,8 @@
       "ids": [
         "0c3fb5154d89",
         "12eec0649cbd",
-        "f96f95063af0",
-        "9a5c64ffc845"
+        "c318b9111d0e",
+        "0a96146e5c25"
       ],
       "ideias": [
         {

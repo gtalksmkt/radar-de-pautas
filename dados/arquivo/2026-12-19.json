@@ -1,0 +1,560 @@
+{
+  "pauta": {
+    "data": "2026-12-19",
+    "atualizado": "2026-12-19T14:29:55.0398613+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "b77a2633b0c7",
+        "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "3859349937de",
+        "chamada": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no esta...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "906678893b6d",
+        "chamada": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipert...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "0c3fb5154d89",
+        "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "12eec0649cbd",
+        "chamada": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "b77a2633b0c7",
+          "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "906678893b6d",
+          "chamada": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipert...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "f1fc03141c73",
+          "chamada": "Brasil registrou mais de 225 mil acidentes com escorpiões em 2025, segundo o Butantan; calor e chuvas favorecem a atividade dos animais, e crianças têm maior risco de desenvolve...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "a427e50f4e32",
+          "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "7ef0ef7f9bca",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "b77a2633b0c7",
+          "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "3859349937de",
+          "chamada": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no esta...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "f1fc03141c73",
+          "chamada": "Brasil registrou mais de 225 mil acidentes com escorpiões em 2025, segundo o Butantan; calor e chuvas favorecem a atividade dos animais, e crianças têm maior risco de desenvolve...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "0c3fb5154d89",
+          "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "93d3c9a7a36f",
+          "chamada": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impu...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "b77a2633b0c7",
+          "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "3859349937de",
+          "chamada": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no esta...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "906678893b6d",
+          "chamada": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipert...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "0c3fb5154d89",
+          "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "a427e50f4e32",
+          "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "0c3fb5154d89",
+          "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "12eec0649cbd",
+          "chamada": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "c318b9111d0e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "0a96146e5c25",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "f96f95063af0",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "b77a2633b0c7",
+          "906678893b6d",
+          "f1fc03141c73",
+          "d913cd29cb69"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Conheça a frutinha exótica que ajuda a controlar a pressão arterial, segundo estudo"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "b77a2633b0c7",
+          "3859349937de",
+          "f1fc03141c73",
+          "0c3fb5154d89"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Rio alerta para mudança na circulação do vírus da Influenza A"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "b77a2633b0c7",
+          "3859349937de",
+          "906678893b6d",
+          "0c3fb5154d89"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Rio alerta para mudança na circulação do vírus da Influenza A"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "0c3fb5154d89",
+          "12eec0649cbd",
+          "c318b9111d0e",
+          "0a96146e5c25"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Sarney está estável e segue em tratamento na UTI, diz boletim médico"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "b77a2633b0c7",
+      "titulo": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome",
+      "resumo": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrome do coração de feriado (“holiday heart syndrome”, ou HHS, em inglês). O “coração festivo” foi identificado pela primeira vez em 1978, pelo pesquisador americano Philip Ettinger. Ele notou que durante as festas de fim de ano pacientes saudá...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/19/coracao-de-feriado-festas-de-fim-de-ano-podem-colocar-sua-saude-em-risco-conheca-a-sindrome.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T11:54:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 104.3,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "3859349937de",
+      "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A",
+      "resumo": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no estado do Rio de Janeiro. Segundo dados da vigilância de Síndrome Respiratória Aguda Grave (SRAG) atualizados em 15 de dezembro de 2026, o subtipo H1N1 passou a ser o mais identificado entre os vírus influenza A nas amostras analisadas pelo Lab...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-19T12:48:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.9,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "906678893b6d",
+      "titulo": "Conheça a frutinha exótica que ajuda a controlar a pressão arterial, segundo estudo",
+      "resumo": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipertensão. Com casca verde e sabor ácido, a fruta tem origem na América do Sul, mas tornou-se bastante popular na Nova Zelândia. Estima-se que cerca de 1,4 bilhão de adultos vivam atualmente com pressão alta (hipertensão) no mundo. O problema d...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/19/conheca-a-frutinha-exotica-que-ajuda-a-controlar-a-pressao-arterial-segundo-estudo.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T13:57:41.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 99.4,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "f1fc03141c73",
+      "titulo": "Escorpiões no calor: como evitar e o que fazer em caso de picada",
+      "resumo": "Brasil registrou mais de 225 mil acidentes com escorpiões em 2025, segundo o Butantan; calor e chuvas favorecem a atividade dos animais, e crianças têm maior risco de desenvolver quadros graves",
+      "link": "https://www.cnnbrasil.com.br/saude/escorpioes-no-calor-como-evitar-e-o-que-fazer-em-caso-de-picada/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T09:00:10.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 98.2,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "0c3fb5154d89",
+      "titulo": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina",
+      "resumo": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+      "link": "https://jornal.usp.br/ciencias/gravidade-das-infeccoes-respiratorias-infantis-eleva-custos-e-riscos-a-saude-na-america-latina/",
+      "fonte": "Jornal da USP",
+      "fontes": [
+        "Jornal da USP"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-18T13:54:33.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 97.1,
+      "coletada": "2026-12-18T19:37:18.3969816+00:00"
+    },
+    {
+      "id": "d913cd29cb69",
+      "titulo": "Onde colocar a planta-jade em sua casa durante dezembro para atrair dinheiro e prosperidade, segundo o Feng Shui",
+      "resumo": "A chegada de dezembro é uma oportunidade para renovar alguns espaços da casa e encontrar um lugar para aquelas plantas que, além de decorativas, têm um significado especial. Uma delas é a planta-jade, cujas folhas arredondadas são associadas à prosperidade e à abundância no Feng Shui . O que é antraz? Conheça os sintomas da doença que matou cinco pessoas após consumo de carne de hipopótamo no Quênia Já fantasiou s...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/19/onde-colocar-a-planta-jade-em-sua-casa-durante-dezembro-para-atrair-dinheiro-e-prosperidade-segundo-o-feng-shui.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 96.1,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "a427e50f4e32",
+      "titulo": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas",
+      "resumo": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
+      "link": "https://agencia.fiocruz.br/pesquisa-de-campo-avalia-qualidade-de-agua-no-baixo-tapajos-apos-temporada-de-queimadas",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-18T15:53:07.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 94.2,
+      "coletada": "2026-12-18T19:37:18.3969816+00:00"
+    },
+    {
+      "id": "93d3c9a7a36f",
+      "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+      "resumo": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impulsionado pelo crescimento das hospitalizações pela doença no Rio de Janeiro. Os demais vírus respiratórios, como influenza B, vírus sincicial respiratório (VSR), rinovírus e metapneumovírus, apresentam tendência de queda ou estabilidade em...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-18T22:04:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 94.1,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "12eec0649cbd",
+      "titulo": "Sarney está estável e segue em tratamento na UTI, diz boletim médico",
+      "resumo": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
+      "link": "https://www.cnnbrasil.com.br/politica/sarney-esta-estavel-e-segue-em-tratamento-na-uti-diz-boletim-medico/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil",
+        "SBT News"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T18:15:52.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 92.9,
+      "coletada": "2026-12-18T19:37:18.3969816+00:00"
+    },
+    {
+      "id": "c318b9111d0e",
+      "titulo": "Paradas cardíacas e UTI aérea: a saga do bebê do Acre que retirou milho do pulmão em SC; veja cronologia",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeFFvYzN0NGJwVE1MRnI1UmtmNTE3MHFJYzdnRlMxZjdINjNKaWVVNGdHTzdlUFAtZmQwVjdOOTI3NjVUSF8ya0xKRXZPakpGdHg2a081WlFSYUZlbnNFUHJPUlA3Tk9CdXRPYTRSX3dPNFZGamttdGdhWmd6RkdrdnctUTlmaGpvVFBUdVFuaGlTNFVERG0xUzRiei13a2NFQmRGVGc0djFxTkk4bFVOb1Rpbm1ZSHQ0Ry1nYU9rcmhabmNXMlBlbjY5b9IB2gFBVV95cUxPcVlROW5LMjhBZWxqWUdITnZ0U0ZxdnVRcTN2S1RrRF9UWDhxZmI1eFMzQmF0alA1VnVaMmdENXpmVFlIOXNEb0IycnIwLUY1eWU1M1NxSkZraklBYzRDclNTeVVWMUFIQWRJdVNLb0xLZmNqeHB0cnBSR1RCRXdwT2xFN0VydWZMMGlqaW5yTVhQYjZrTldKQk92OTY3ZHNyOS1mMnc5cFB1T1l3ZFh2WEdmNm95YWItN1NvLWgtTVJXd0c1YzZValNacHNIVTJXUkg5MmpZaG1jZw?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T14:03:37.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 92.0,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "7ef0ef7f9bca",
+      "titulo": "Deolane é levada a pronto-socorro após ventilador pegar fogo em penitenciária",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHRWY0dDRkxjZnY2cG5VVzB4ZE1KVjJZZU5vUC1STW0tY0hLVm1ZclFoUXBfLXBQU29OTW83V0laV2xQc3lGNndua25TU25GY2dLMjJBcHhxLWV5SnAzWndhNzdKSXlCYmQxYVk5RFVyT0Y0TjNVS093b3VIc181S1lEOUxycFdkNUhLRFJqb1BzdmRCTTBXeGRQT0hibEVudzBhRm9mbmMyX1FjVGstb2lkWQ?oc=5",
+      "fonte": "Estadão",
+      "fontes": [
+        "Estadão",
+        "O GLOBO",
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T22:48:34.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.1,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "0a96146e5c25",
+      "titulo": "Elvis da Amazônia sofre AVC e é internado na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZEhPVTRISTNlV2JmWjZpUTVPRU5fMFVjVmlNYVY2NGtZY1BRX2U3bTUtTWlMRXBlVGlQUVMxMk5pT3RQQlFrMHk5LWUxOG1mOUNHU1NMeGpINEFCRU1kRnRDbDBBTXhnOGtxd2tQd2Rua2NWMURaSmZYYXZTSllqdE1ydFF6ZFVoWDAyQldRRGppZVJLeDRTUGJ2Q1RuRnhEeWlfRF93?oc=5",
+      "fonte": "UOL",
+      "fontes": [
+        "UOL"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T21:54:43.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 86.6,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "f96f95063af0",
+      "titulo": "Filha de Renato Albani nasce após cesárea de emergência e vai para a UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFM5RUNGOFZTd3p3XzdYR3VVNnZ2aVpHMzN4MXJXTjNYdk5uUkxlTEY1RjE3SU56MzNYOWtqU3lDZXNyZnh3X2NkZDdQTFZYak5UOG1IZ1hnTVlaTnRtNjB5SEt5WU1Ra2E0T2ZkVTN0RTFKN3Rtbnl4WGpjM0pnODNjb19tRUFEMUpLekN2OWpQdVFINDNTQkhtY2tLYUlCandOWExkbWYzNHZxZmFEVnpaZlRrRHF2cWlQTVp4LVpHZw?oc=5",
+      "fonte": "UOL",
+      "fontes": [
+        "UOL"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T18:16:27.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 84.9,
+      "coletada": "2026-12-18T19:37:18.3969816+00:00"
+    }
+  ]
+}
