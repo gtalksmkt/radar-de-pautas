@@ -1,0 +1,621 @@
+{
+  "pauta": {
+    "data": "2026-12-20",
+    "atualizado": "2026-12-20T14:45:19.3963450+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "7807518e571d",
+        "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "f2335f15ef72",
+        "chamada": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a de...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "146876271b89",
+        "chamada": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLO...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "e1d9311f3b5d",
+        "chamada": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "5f849a122286",
+        "chamada": "Um composto natural presente na alimentação pode neutralizar os efeitos do estresse crônico no crescimento de tumores, segundo uma nova pesquisa pré-clínica. Segundo os cientist...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "7807518e571d",
+          "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "f2335f15ef72",
+          "chamada": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a de...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "61561263f4f2",
+          "chamada": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretri...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "cad3cfe13d9f",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "87c6e28e0038",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "7807518e571d",
+          "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "146876271b89",
+          "chamada": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLO...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "e1d9311f3b5d",
+          "chamada": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "61561263f4f2",
+          "chamada": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretri...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "1a38c1b308d2",
+          "chamada": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "7807518e571d",
+          "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "f2335f15ef72",
+          "chamada": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a de...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "146876271b89",
+          "chamada": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLO...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "e1d9311f3b5d",
+          "chamada": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "61561263f4f2",
+          "chamada": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretri...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "c27bb5b1a5b6",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "4c8421a32afd",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "12eec0649cbd",
+          "chamada": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "c318b9111d0e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "8893b9f28642",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "7807518e571d",
+          "f2335f15ef72",
+          "61561263f4f2",
+          "cad3cfe13d9f"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Por que temos a sensação crescente de que nunca sobre tempo para nada?"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "7807518e571d",
+          "146876271b89",
+          "e1d9311f3b5d",
+          "61561263f4f2"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Pessoas que bebem cerveja e usam cannabis podem atrair mais mosquitos, diz estudo"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "7807518e571d",
+          "f2335f15ef72",
+          "146876271b89",
+          "e1d9311f3b5d"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Por que temos a sensação crescente de que nunca sobre tempo para nada?"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "c27bb5b1a5b6",
+          "0c3fb5154d89",
+          "4c8421a32afd",
+          "3950e5d69331"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Turista sofre infarto em cruzeiro e é levado em estado grave para hospital em Búzios"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "7807518e571d",
+      "titulo": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste",
+      "resumo": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146 kg e tinha glicemia de 600 mg/dL. Já havia sofrido um infarto e usava 18 canetas de insulina por mês. Leia mais (12/20/2026 - 04h00)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/modelo-de-gestao-reorganiza-cuidado-no-sus-e-reduz-mortes-de-maes-e-bebes-no-nordeste.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde",
+        "Folha de S.Paulo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-20T07:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 107.6,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "f2335f15ef72",
+      "titulo": "Por que temos a sensação crescente de que nunca sobre tempo para nada?",
+      "resumo": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a depositarem seu tempo em um banco especial. Eles prometem devolvê-lo, com juros, quando necessário. Em troca, pedem apenas uma coisa: agilizar todas as conversas, encurtar todas as visitas e substituir o lazer pela eficiência. Os moradores ac...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/20/por-que-temos-a-sensacao-crescente-de-que-nunca-sobre-tempo-para-nada.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-20T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 96.1,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "146876271b89",
+      "titulo": "Pessoas que bebem cerveja e usam cannabis podem atrair mais mosquitos, diz estudo",
+      "resumo": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLOS Neglected Tropical Diseases, realizado com 465 voluntários. Leia mais (12/20/2026 - 11h40)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/pessoas-que-bebem-cerveja-e-usam-cannabis-podem-atrair-mais-mosquitos-diz-estudo.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-20T14:40:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 96.0,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "e1d9311f3b5d",
+      "titulo": "Dar gole de álcool a crianças eleva chance de consumo precoce futuramente",
+      "resumo": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
+      "link": "https://www.metropoles.com/saude/dar-gole-de-alcool-a-criancas-eleva-chance-de-consumo-precoce-futuramente",
+      "fonte": "Metrópoles",
+      "fontes": [
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-20T14:08:47.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 95.4,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "61561263f4f2",
+      "titulo": "Disfunção erétil passa a ser considerada alerta para problemas no coração; entenda",
+      "resumo": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretrizes de importantes organizações médicas dos Estados Unidos. Em alerta: fungo 'comedor de cérebros' tem avanço de casos nos EUA Com limitações: por que as bebidas zero álcool não são a alternativa ideal? Entre as entidades que revisaram seus...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/19/disfuncao-eretil-passa-a-ser-considerada-alerta-para-problemas-no-coracao-saiba-quando.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T17:41:34.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 94.3,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "1a38c1b308d2",
+      "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
+      "resumo": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram contabilizados cerca de 95,6 mil casos. O número indica a possibilidade de o país fechar o ano com menos de 100 mil notificações. Em 2025, o país registrou aproximadamente 118 mil casos...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-19T19:51:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 92.4,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "5f849a122286",
+      "titulo": "Substância encontrada em alimentos comuns pode inibir crescimento do câncer relacionado ao estresse",
+      "resumo": "Um composto natural presente na alimentação pode neutralizar os efeitos do estresse crônico no crescimento de tumores, segundo uma nova pesquisa pré-clínica. Segundo os cientistas, a depressão pode favorecer o crescimento e a disseminação do câncer de mama por meio dos hormônios do estresse. E o composto natural quercetina, encontrado em diversas frutas e verduras, pode ajudar a interromper esse processo. O estudo...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/20/substancia-encontrada-em-alimentos-comuns-pode-inibir-crescimento-do-cancer-relacionado-ao-estresse.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-20T14:35:38.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 90.0,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "cad3cfe13d9f",
+      "titulo": "Novas regras mudam diagnóstico de infarto e diferenciam homens e mulheres",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcHFmN1NPVTJwcmNBeFNfLVlaMHQ5aHpOcnRoVTJTWDZOaWNiUUFpZ2xpTlZNOEd5bWZJd3BReWJfcEptMUhBb2hCU0d2b0dlWkRRLW5qRGo0MmFVWFZRcnJCQmx0WHlSOC1ENnpjdG1RSHpGMUxBUXc2U3FYSHl6bkpiaXlRRUpwbkUyRmpBbnpDbDhFMlFDcWpfTFVxVHhiWllEYVR3?oc=5",
+      "fonte": "Band",
+      "fontes": [
+        "Band"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-20T09:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 89.7,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "87c6e28e0038",
+      "titulo": "Cubatão amplia atendimento do Samu com bases em três bairros",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0JHdEdBc0ZQbVozcUNRWUFHMmlDTU5TZzJQaW9VZmdRYjRJMUZjT3hwMHVDd2RSYlVGV2xZRDRVQjdaSEYtSVFtRm5SWXJnam1kTVJ2cE9GZ3lfakNBcE9mMldqUk9LbkEySWlWU0N0ZnN5YUFITUVQaklrRFQtdkVVWVpydjNrY2JCbVB6NjBXREt4VEFVZ0xZWF9iRnBUMDV3aUtHeHVobWNKSVA5ZHpHNktUYTFpNW5sODUyNDLSAc8BQVVfeXFMT3I0M0dlSldXY1N5WFNaVU0xc3VXZGw4Rk9mTnMwd2RmbTNPWDY2RmgwdjgyOFY4QkZPLUJEZ0JnWUluMEdXVmFHSEo3WVZsd0JHdWFlLXhVeUpxYkxEYU5nUVV3RXBoVFk4a3A4bTMyMmZvTkhkWXV5Y25POE1JM3pmSDI2WW9kRmZNYW92amlURzYyNGpCNUZrS3VDcGI5dm1nN05iRWNkZVJXUGdUalk4Mk9fQTJFd2V3ZDNUYjM5VlZxU0Y1emtQQW9Fc1BZ?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-20T14:38:43.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 88.0,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "c27bb5b1a5b6",
+      "titulo": "Turista sofre infarto em cruzeiro e é levado em estado grave para hospital em Búzios",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQV9GYkROdWM2Tm9pQTFGU1BTX0ozcHJxQkFNSWF1U0NPeTlXaFNSZXZXZFNVclhFc1ZHb0dEVFRLUnZkcmxoM1dELXNVNzBuNU5kRllpbElLcDA0bzNNMWRNWThFQ0Y3R2dxdU0ybWF4VFpjWWo2cldmd1ZXMG1xOXdqc1dETTlsalRBdGZlS21ncHk1WDRQY2d1cWhvOVJxXy1ERngwTFdYbWFQSHc1ODFnMUlnOFRsS3FwUk9GUmZOTklBeHphUzNMNTlUUzJURHdCb29vUV9EaXRNWWEySFFQQi3SAfMBQVVfeXFMTzBSX1Z1VDVvNFpESnlDd21DUGJpdVFEMmt0Tnd4MFlRZFg4QnMtSkRuM1hGWi1xSklBY1Jqa1loUXZtOHEyc0JJRFRrX21OTks4ZDEtRF9hNTViNjItNXBYeXdEbmVGSkp6aVVBbnUwM2t6dWxEZGhsY2lIdzk5UUpxaGI1WE40RmNLdjVxZmtHRFZ4Q2dZM3EzQ3VUSnphZ284X3NTOGpJd3BmcFpLNlF1eTIxQUVtRjV5TVJpQjhMeGsycDk0Q25Ec0p5YUVaV1ZkNGFyd2hHMnZmTzdXOTUwaVl2VUlqeno0bXZmcVRCSlNZ?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T22:02:40.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 86.6,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "0c3fb5154d89",
+      "titulo": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina",
+      "resumo": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+      "link": "https://jornal.usp.br/ciencias/gravidade-das-infeccoes-respiratorias-infantis-eleva-custos-e-riscos-a-saude-na-america-latina/",
+      "fonte": "Jornal da USP",
+      "fontes": [
+        "Jornal da USP"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-18T13:54:33.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 83.8,
+      "coletada": "2026-12-18T19:37:18.3969816+00:00"
+    },
+    {
+      "id": "4c8421a32afd",
+      "titulo": "Sarney permanece internado na UTI em São Paulo e tem quadro estável",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSmI1VjZhVW5WdWFvMWZfVHNlc1RhSk9TZjlsWDZyTnotc1ZVNWtCLWc4ZlR3MEZpVEc2N3JXS0JmSThmSVQ3MlVZWU54bjJfN3o3ZlZkWDQ1Q0tXNUlCSGZPSF9ucnpDQk0wdzhNcDZaZTUwWTIzZ0hzWlV2aWt0R1VVZmRHcnRIUmlfdEp5TThTR19OVF91cWYzS0U5bGZNcWo2VlE5M2c3bjlaVVBUUQ?oc=5",
+      "fonte": "SBT News",
+      "fontes": [
+        "SBT News",
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T20:08:42.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 81.4,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "3950e5d69331",
+      "titulo": "Na UTI com broncopneumonia e infecção, Sarney tem quadro clínico estável",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVNKSDZFQjVMbUx1RlJpc1RQSjhjZ3Q4QWxvb1l0dHdINVpEbGJDNTczREM2QldEZWVnM1FmVHFuOFNFMlNCTjFvWmhfWURpd2FHdlJidTgxdnU3bUVKYjVjTkZTdm9xaHI4dEEtN0h6OEFlVzNFLVVjUXZ0NEJSaTRfRW55VmM3MWI4cGtkSVhpRDhuN1VkSFV3dHQ0b2RoRmpJZlBlTXg?oc=5",
+      "fonte": "Metrópoles",
+      "fontes": [
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T19:59:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 80.4,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    },
+    {
+      "id": "12eec0649cbd",
+      "titulo": "Sarney está estável e segue em tratamento na UTI, diz boletim médico",
+      "resumo": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
+      "link": "https://www.cnnbrasil.com.br/politica/sarney-esta-estavel-e-segue-em-tratamento-na-uti-diz-boletim-medico/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil",
+        "SBT News"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-18T18:15:52.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 79.6,
+      "coletada": "2026-12-18T19:37:18.3969816+00:00"
+    },
+    {
+      "id": "c318b9111d0e",
+      "titulo": "Paradas cardíacas e UTI aérea: a saga do bebê do Acre que retirou milho do pulmão em SC; veja cronologia",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeFFvYzN0NGJwVE1MRnI1UmtmNTE3MHFJYzdnRlMxZjdINjNKaWVVNGdHTzdlUFAtZmQwVjdOOTI3NjVUSF8ya0xKRXZPakpGdHg2a081WlFSYUZlbnNFUHJPUlA3Tk9CdXRPYTRSX3dPNFZGamttdGdhWmd6RkdrdnctUTlmaGpvVFBUdVFuaGlTNFVERG0xUzRiei13a2NFQmRGVGc0djFxTkk4bFVOb1Rpbm1ZSHQ0Ry1nYU9rcmhabmNXMlBlbjY5b9IB2gFBVV95cUxPcVlROW5LMjhBZWxqWUdITnZ0U0ZxdnVRcTN2S1RrRF9UWDhxZmI1eFMzQmF0alA1VnVaMmdENXpmVFlIOXNEb0IycnIwLUY1eWU1M1NxSkZraklBYzRDclNTeVVWMUFIQWRJdVNLb0xLZmNqeHB0cnBSR1RCRXdwT2xFN0VydWZMMGlqaW5yTVhQYjZrTldKQk92OTY3ZHNyOS1mMnc5cFB1T1l3ZFh2WEdmNm95YWItN1NvLWgtTVJXd0c1YzZValNacHNIVTJXUkg5MmpZaG1jZw?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T14:03:37.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 78.1,
+      "coletada": "2026-12-19T14:29:55.0398613+00:00"
+    },
+    {
+      "id": "8893b9f28642",
+      "titulo": "Equipe médica atualiza estado de saúde de José Sarney, internado na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEJqNDhHMHpIVGdwaFYxUzdSVG81UXptV3ZuRWc3QktZOEtuUmNGMml6dzNPNmRKUHllNndpX1pKdnFmY3ctMkhpbnFiS3ZrMmV5bFU2djFITkppNU1EQ194RjNoWXJMX2VJTU5DUUlxSFhLSWo5NXRqRGh4TVdoNFFCSFFNeE5aaHlTMEdFT092RDNJU0F2WEI0TG94cXdoMUpOaEVUOWl2QQ?oc=5",
+      "fonte": "VEJA",
+      "fontes": [
+        "VEJA"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-19T21:21:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 76.6,
+      "coletada": "2026-12-20T14:45:19.3963450+00:00"
+    }
+  ]
+}

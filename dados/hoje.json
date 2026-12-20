@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-19",
-  "atualizado": "2026-12-19T14:29:55.0398613+00:00",
+  "data": "2026-12-20",
+  "atualizado": "2026-12-20T14:45:19.3963450+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "b77a2633b0c7",
-      "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "3859349937de",
-      "chamada": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no esta...",
+      "id": "7807518e571d",
+      "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "906678893b6d",
-      "chamada": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipert...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "0c3fb5154d89",
-      "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "12eec0649cbd",
-      "chamada": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
+      "id": "f2335f15ef72",
+      "chamada": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a de...",
       "por_que_importa": "",
       "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "146876271b89",
+      "chamada": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLO...",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "e1d9311f3b5d",
+      "chamada": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "5f849a122286",
+      "chamada": "Um composto natural presente na alimentação pode neutralizar os efeitos do estresse crônico no crescimento de tumores, segundo uma nova pesquisa pré-clínica. Segundo os cientist...",
+      "por_que_importa": "",
+      "formato": "Carrossel",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "b77a2633b0c7",
-        "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "906678893b6d",
-        "chamada": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipert...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "f1fc03141c73",
-        "chamada": "Brasil registrou mais de 225 mil acidentes com escorpiões em 2025, segundo o Butantan; calor e chuvas favorecem a atividade dos animais, e crianças têm maior risco de desenvolve...",
+        "id": "7807518e571d",
+        "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "a427e50f4e32",
-        "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
+        "id": "f2335f15ef72",
+        "chamada": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a de...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "7ef0ef7f9bca",
+        "id": "61561263f4f2",
+        "chamada": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretri...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "cad3cfe13d9f",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "87c6e28e0038",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -80,36 +80,36 @@
     ],
     "pediatria": [
       {
-        "id": "b77a2633b0c7",
-        "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "3859349937de",
-        "chamada": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no esta...",
+        "id": "7807518e571d",
+        "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "f1fc03141c73",
-        "chamada": "Brasil registrou mais de 225 mil acidentes com escorpiões em 2025, segundo o Butantan; calor e chuvas favorecem a atividade dos animais, e crianças têm maior risco de desenvolve...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "0c3fb5154d89",
-        "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+        "id": "146876271b89",
+        "chamada": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLO...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "93d3c9a7a36f",
-        "chamada": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impu...",
+        "id": "e1d9311f3b5d",
+        "chamada": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "61561263f4f2",
+        "chamada": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretri...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "1a38c1b308d2",
+        "chamada": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -117,47 +117,54 @@
     ],
     "clinica": [
       {
-        "id": "b77a2633b0c7",
-        "chamada": "Dezembro é um mês de festas e, para alguns, os excessos podem afetar a saúde do coração. Os médicos têm até um nome para o fenômeno, que altera o funcionamento cardíaco: síndrom...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "3859349937de",
-        "chamada": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no esta...",
+        "id": "7807518e571d",
+        "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "906678893b6d",
-        "chamada": "Uma pouco conhecida fruta pode ser um aliado para controlar a pressão arterial. Segundo um novo estudo, a feijoa (Acca sellowiana) é um caminho promissor para o combate à hipert...",
+        "id": "f2335f15ef72",
+        "chamada": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a de...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "146876271b89",
+        "chamada": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLO...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "0c3fb5154d89",
-        "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+        "id": "e1d9311f3b5d",
+        "chamada": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "a427e50f4e32",
-        "chamada": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas renata.moehlecke Sex, 18/12/2026 - 12:53",
+        "id": "61561263f4f2",
+        "chamada": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretri...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Reels",
         "gancho": ""
       }
     ],
     "intensiva": [
       {
-        "id": "0c3fb5154d89",
-        "chamada": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI",
+        "id": "c27bb5b1a5b6",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "4c8421a32afd",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -175,17 +182,10 @@
         "gancho": ""
       },
       {
-        "id": "0a96146e5c25",
+        "id": "8893b9f28642",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "f96f95063af0",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Reels",
         "gancho": ""
       }
     ]
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "b77a2633b0c7",
-        "906678893b6d",
-        "f1fc03141c73",
-        "d913cd29cb69"
+        "7807518e571d",
+        "f2335f15ef72",
+        "61561263f4f2",
+        "cad3cfe13d9f"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome"
+          "formato": "Reels",
+          "ideia": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Conheça a frutinha exótica que ajuda a controlar a pressão arterial, segundo estudo"
+          "formato": "Notícia rápida",
+          "ideia": "Por que temos a sensação crescente de que nunca sobre tempo para nada?"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "b77a2633b0c7",
-        "3859349937de",
-        "f1fc03141c73",
-        "0c3fb5154d89"
+        "7807518e571d",
+        "146876271b89",
+        "e1d9311f3b5d",
+        "61561263f4f2"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome"
+          "formato": "Reels",
+          "ideia": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste"
         },
         {
-          "formato": "Reels",
-          "ideia": "Rio alerta para mudança na circulação do vírus da Influenza A"
+          "formato": "Carrossel",
+          "ideia": "Pessoas que bebem cerveja e usam cannabis podem atrair mais mosquitos, diz estudo"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "b77a2633b0c7",
-        "3859349937de",
-        "906678893b6d",
-        "0c3fb5154d89"
+        "7807518e571d",
+        "f2335f15ef72",
+        "146876271b89",
+        "e1d9311f3b5d"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Coração de feriado: festas de fim de ano podem colocar sua saúde em risco; conheça a síndrome"
+          "formato": "Reels",
+          "ideia": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste"
         },
         {
-          "formato": "Reels",
-          "ideia": "Rio alerta para mudança na circulação do vírus da Influenza A"
+          "formato": "Notícia rápida",
+          "ideia": "Por que temos a sensação crescente de que nunca sobre tempo para nada?"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "c27bb5b1a5b6",
         "0c3fb5154d89",
-        "12eec0649cbd",
-        "c318b9111d0e",
-        "0a96146e5c25"
+        "4c8421a32afd",
+        "3950e5d69331"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
+          "formato": "Notícia rápida",
+          "ideia": "Turista sofre infarto em cruzeiro e é levado em estado grave para hospital em Búzios"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Sarney está estável e segue em tratamento na UTI, diz boletim médico"
+          "formato": "Carrossel",
+          "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
         }
       ],
       "especialidade": "intensiva"
