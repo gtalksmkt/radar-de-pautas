@@ -1,6 +1,6 @@
 {
   "data": "2026-12-21",
-  "atualizado": "2026-12-21T18:08:48.7022533+00:00",
+  "atualizado": "2026-12-21T22:27:37.9056739+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
@@ -19,10 +19,10 @@
       "gancho": ""
     },
     {
-      "id": "254a5d297ce7",
-      "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+      "id": "3730910ad8c4",
+      "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
       "por_que_importa": "",
-      "formato": "Notícia rápida",
+      "formato": "Debate",
       "gancho": ""
     },
     {
@@ -33,10 +33,10 @@
       "gancho": ""
     },
     {
-      "id": "c12b4d39efbd",
-      "chamada": "Aconselhamento genético e testes realizados durante a fertilização in vitro permitem identificar alterações nos embriões e reduzir os riscos",
+      "id": "027f96366e99",
+      "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão do produto Stop Mofo, comercializado em marketplaces na internet, como sites de revenda e também no In...",
       "por_que_importa": "",
-      "formato": "Notícia rápida",
+      "formato": "Debate",
       "gancho": ""
     }
   ],
@@ -57,10 +57,17 @@
         "gancho": ""
       },
       {
-        "id": "1aff318ec744",
-        "chamada": "",
+        "id": "a25ae8318ade",
+        "chamada": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "c1e35e0614e6",
+        "chamada": "Um novo alerta da Agência Nacional de Vigilância Sanitária (Anvisa) para o verão, que começa nesta segunda-feira (21), orienta sobre a principal forma de prevenção contra o cânc...",
+        "por_que_importa": "",
+        "formato": "Reels",
         "gancho": ""
       },
       {
@@ -69,28 +76,28 @@
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
-      },
-      {
-        "id": "3e5aed808a10",
-        "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
       }
     ],
     "pediatria": [
       {
-        "id": "254a5d297ce7",
-        "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+        "id": "3730910ad8c4",
+        "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Debate",
         "gancho": ""
       },
       {
-        "id": "3e5aed808a10",
-        "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
+        "id": "60974e410b68",
+        "chamada": "Mais de 95% das crianças com menos de dois anos internadas pela Covid-19 nas últimas oito semanas não estavam vacinadas contra a doença, mostra um levantamento realizado pelo Mi...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "4632e3eb6055",
+        "chamada": "Nova resolução da Agência Nacional de Vigilância sanitária (Anvisa) determina a apreensão do produto Stop Mofo que contém \"fabricado por: CNPJ nº 29.314.495/0001-50\" no rótulo....",
+        "por_que_importa": "",
+        "formato": "Debate",
         "gancho": ""
       },
       {
@@ -106,13 +113,6 @@
         "por_que_importa": "",
         "formato": "Debate",
         "gancho": ""
-      },
-      {
-        "id": "c56aeb01df0f",
-        "chamada": "Pesquisa com 108 mulheres com doença renal crônica identificou menos complicações entre as que receberam suplemento diário da bebida",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
       }
     ],
     "clinica": [
@@ -124,17 +124,17 @@
         "gancho": ""
       },
       {
-        "id": "254a5d297ce7",
-        "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+        "id": "3730910ad8c4",
+        "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Debate",
         "gancho": ""
       },
       {
-        "id": "1aff318ec744",
-        "chamada": "",
+        "id": "c1e35e0614e6",
+        "chamada": "Um novo alerta da Agência Nacional de Vigilância Sanitária (Anvisa) para o verão, que começa nesta segunda-feira (21), orienta sobre a principal forma de prevenção contra o cânc...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Reels",
         "gancho": ""
       },
       {
@@ -145,21 +145,14 @@
         "gancho": ""
       },
       {
-        "id": "3e5aed808a10",
-        "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
+        "id": "1aff318ec744",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "intensiva": [
-      {
-        "id": "254a5d297ce7",
-        "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
       {
         "id": "167924bbea60",
         "chamada": "",
@@ -187,6 +180,13 @@
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
+      },
+      {
+        "id": "392dd5f782e1",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
       }
     ]
   },
@@ -197,8 +197,8 @@
       "ids": [
         "60e8e927c582",
         "1799e86e8c94",
-        "1aff318ec744",
-        "dcf6449c98ab"
+        "a25ae8318ade",
+        "c1e35e0614e6"
       ],
       "ideias": [
         {
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "254a5d297ce7",
-        "3e5aed808a10",
+        "3730910ad8c4",
         "60974e410b68",
+        "4632e3eb6055",
         "3c454e7bdec9"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
+          "formato": "Debate",
+          "ideia": "Justiça manda União fornecer remédio de R$ 7 milhões a bebê com atrofia muscular espinhal"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Saúde no Lula 4: governo mira a substituição da Tabela SUS e a ampliação de parcerias com hospitais privados"
+          "formato": "Reels",
+          "ideia": "Covid: mais de 95% das crianças menores de 2 anos internadas não estão vacinadas, alerta Ministério da Saúde"
         }
       ],
       "especialidade": "pediatria"
@@ -238,8 +238,8 @@
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
         "60e8e927c582",
-        "254a5d297ce7",
-        "1aff318ec744",
+        "3730910ad8c4",
+        "c1e35e0614e6",
         "dcf6449c98ab"
       ],
       "ideias": [
@@ -248,8 +248,8 @@
           "ideia": "Nav. ed. pt Retrospectiva 2026 Ondas de calor"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
+          "formato": "Debate",
+          "ideia": "Justiça manda União fornecer remédio de R$ 7 milhões a bebê com atrofia muscular espinhal"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "254a5d297ce7",
         "167924bbea60",
         "61e2ff45fbe2",
-        "65ad78e8bd91"
+        "65ad78e8bd91",
+        "3f3deb12bda3"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
-        },
-        {
           "formato": "Carrossel",
           "ideia": "Bebês internados em hospital no Pará ganham ensaio de primeiro Natal; veja FOTOS"
+        },
+        {
+          "formato": "Notícia rápida",
+          "ideia": "HGR procura familiares de paciente internada na UTI"
         }
       ],
       "especialidade": "intensiva"

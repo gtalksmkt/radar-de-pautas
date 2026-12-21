@@ -1,7 +1,7 @@
 {
   "pauta": {
     "data": "2026-12-21",
-    "atualizado": "2026-12-21T18:08:48.7022533+00:00",
+    "atualizado": "2026-12-21T22:27:37.9056739+00:00",
     "curadoria": "regras",
     "curadoria_especialidades": "regras",
     "destaques": [
@@ -20,10 +20,10 @@
         "gancho": ""
       },
       {
-        "id": "254a5d297ce7",
-        "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+        "id": "3730910ad8c4",
+        "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Debate",
         "gancho": ""
       },
       {
@@ -34,10 +34,10 @@
         "gancho": ""
       },
       {
-        "id": "c12b4d39efbd",
-        "chamada": "Aconselhamento genético e testes realizados durante a fertilização in vitro permitem identificar alterações nos embriões e reduzir os riscos",
+        "id": "027f96366e99",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão do produto Stop Mofo, comercializado em marketplaces na internet, como sites de revenda e também no In...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Debate",
         "gancho": ""
       }
     ],
@@ -58,10 +58,17 @@
           "gancho": ""
         },
         {
-          "id": "1aff318ec744",
-          "chamada": "",
+          "id": "a25ae8318ade",
+          "chamada": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O...",
           "por_que_importa": "",
-          "formato": "Notícia rápida",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "c1e35e0614e6",
+          "chamada": "Um novo alerta da Agência Nacional de Vigilância Sanitária (Anvisa) para o verão, que começa nesta segunda-feira (21), orienta sobre a principal forma de prevenção contra o cânc...",
+          "por_que_importa": "",
+          "formato": "Reels",
           "gancho": ""
         },
         {
@@ -70,28 +77,28 @@
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
-        },
-        {
-          "id": "3e5aed808a10",
-          "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
         }
       ],
       "pediatria": [
         {
-          "id": "254a5d297ce7",
-          "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+          "id": "3730910ad8c4",
+          "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
           "por_que_importa": "",
-          "formato": "Notícia rápida",
+          "formato": "Debate",
           "gancho": ""
         },
         {
-          "id": "3e5aed808a10",
-          "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
+          "id": "60974e410b68",
+          "chamada": "Mais de 95% das crianças com menos de dois anos internadas pela Covid-19 nas últimas oito semanas não estavam vacinadas contra a doença, mostra um levantamento realizado pelo Mi...",
           "por_que_importa": "",
-          "formato": "Notícia rápida",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4632e3eb6055",
+          "chamada": "Nova resolução da Agência Nacional de Vigilância sanitária (Anvisa) determina a apreensão do produto Stop Mofo que contém \"fabricado por: CNPJ nº 29.314.495/0001-50\" no rótulo....",
+          "por_que_importa": "",
+          "formato": "Debate",
           "gancho": ""
         },
         {
@@ -107,13 +114,6 @@
           "por_que_importa": "",
           "formato": "Debate",
           "gancho": ""
-        },
-        {
-          "id": "c56aeb01df0f",
-          "chamada": "Pesquisa com 108 mulheres com doença renal crônica identificou menos complicações entre as que receberam suplemento diário da bebida",
-          "por_que_importa": "",
-          "formato": "Carrossel",
-          "gancho": ""
         }
       ],
       "clinica": [
@@ -125,17 +125,17 @@
           "gancho": ""
         },
         {
-          "id": "254a5d297ce7",
-          "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+          "id": "3730910ad8c4",
+          "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
           "por_que_importa": "",
-          "formato": "Notícia rápida",
+          "formato": "Debate",
           "gancho": ""
         },
         {
-          "id": "1aff318ec744",
-          "chamada": "",
+          "id": "c1e35e0614e6",
+          "chamada": "Um novo alerta da Agência Nacional de Vigilância Sanitária (Anvisa) para o verão, que começa nesta segunda-feira (21), orienta sobre a principal forma de prevenção contra o cânc...",
           "por_que_importa": "",
-          "formato": "Notícia rápida",
+          "formato": "Reels",
           "gancho": ""
         },
         {
@@ -146,21 +146,14 @@
           "gancho": ""
         },
         {
-          "id": "3e5aed808a10",
-          "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
+          "id": "1aff318ec744",
+          "chamada": "",
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
         }
       ],
       "intensiva": [
-        {
-          "id": "254a5d297ce7",
-          "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
         {
           "id": "167924bbea60",
           "chamada": "",
@@ -188,6 +181,13 @@
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
+        },
+        {
+          "id": "392dd5f782e1",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
         }
       ]
     },
@@ -198,8 +198,8 @@
         "ids": [
           "60e8e927c582",
           "1799e86e8c94",
-          "1aff318ec744",
-          "dcf6449c98ab"
+          "a25ae8318ade",
+          "c1e35e0614e6"
         ],
         "ideias": [
           {
@@ -217,19 +217,19 @@
         "tema": "Pediatria",
         "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "254a5d297ce7",
-          "3e5aed808a10",
+          "3730910ad8c4",
           "60974e410b68",
+          "4632e3eb6055",
           "3c454e7bdec9"
         ],
         "ideias": [
           {
-            "formato": "Notícia rápida",
-            "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
+            "formato": "Debate",
+            "ideia": "Justiça manda União fornecer remédio de R$ 7 milhões a bebê com atrofia muscular espinhal"
           },
           {
-            "formato": "Notícia rápida",
-            "ideia": "Saúde no Lula 4: governo mira a substituição da Tabela SUS e a ampliação de parcerias com hospitais privados"
+            "formato": "Reels",
+            "ideia": "Covid: mais de 95% das crianças menores de 2 anos internadas não estão vacinadas, alerta Ministério da Saúde"
           }
         ],
         "especialidade": "pediatria"
@@ -239,8 +239,8 @@
         "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
         "ids": [
           "60e8e927c582",
-          "254a5d297ce7",
-          "1aff318ec744",
+          "3730910ad8c4",
+          "c1e35e0614e6",
           "dcf6449c98ab"
         ],
         "ideias": [
@@ -249,8 +249,8 @@
             "ideia": "Nav. ed. pt Retrospectiva 2026 Ondas de calor"
           },
           {
-            "formato": "Notícia rápida",
-            "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
+            "formato": "Debate",
+            "ideia": "Justiça manda União fornecer remédio de R$ 7 milhões a bebê com atrofia muscular espinhal"
           }
         ],
         "especialidade": "clinica"
@@ -259,19 +259,19 @@
         "tema": "Medicina intensiva",
         "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "254a5d297ce7",
           "167924bbea60",
           "61e2ff45fbe2",
-          "65ad78e8bd91"
+          "65ad78e8bd91",
+          "3f3deb12bda3"
         ],
         "ideias": [
           {
-            "formato": "Notícia rápida",
-            "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
-          },
-          {
             "formato": "Carrossel",
             "ideia": "Bebês internados em hospital no Pará ganham ensaio de primeiro Natal; veja FOTOS"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "HGR procura familiares de paciente internada na UTI"
           }
         ],
         "especialidade": "intensiva"
@@ -297,7 +297,7 @@
         "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 105.3,
+      "pontos": 103.1,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     },
     {
@@ -320,29 +320,91 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 103.8,
+      "pontos": 101.6,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     },
     {
-      "id": "254a5d297ce7",
-      "titulo": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015",
-      "resumo": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers), levantando a possibilidade de que o patógeno esteja circulando sem ser detectado em animais ou pessoas. Anvisa esclarece: Papel de chiclete é comestível? Saúde no Lula 4: Governo mira a substituição da Tabela SUS e a ampliação de parcerias...",
-      "link": "https://oglobo.globo.com/saude/noticia/2026/12/21/oms-investiga-disseminacao-inexplicada-de-coronavirus-que-causa-mers-na-china-a-1a-desde-2015.ghtml",
+      "id": "3730910ad8c4",
+      "titulo": "Justiça manda União fornecer remédio de R$ 7 milhões a bebê com atrofia muscular espinhal",
+      "resumo": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 meses que vive com AME (atrofia muscular espinhal) tipo 1, uma das formas mais graves da doença. O remédio é um dos mais caros do mundo, com valor de R$ 7 milhões por dose. Leia mais (12/21/2026 - 16h34)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/justica-manda-uniao-fornecer-remedio-de-r-7-milhoes-a-bebe-com-atrofia-muscular-espinhal.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde",
+        "Folha de S.Paulo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T19:34:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 100.3,
+      "coletada": "2026-12-21T22:27:37.9056739+00:00"
+    },
+    {
+      "id": "a25ae8318ade",
+      "titulo": "Câmara aprova exigência de educador físico em academias; veja regras",
+      "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O texto segue para análise do Senado, onde também precisa tramitar e ser votado para poder entrar em vigor. Entre as obrigações está manter, no mínimo, um profissional de educação física devidamente habilitado em cada unidade durante o períod...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-21T19:20:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 100.3,
+      "coletada": "2026-12-21T22:27:37.9056739+00:00"
+    },
+    {
+      "id": "c1e35e0614e6",
+      "titulo": "Câncer de pele no verão: principal forma de prevenção é simples, alerta Anvisa",
+      "resumo": "Um novo alerta da Agência Nacional de Vigilância Sanitária (Anvisa) para o verão, que começa nesta segunda-feira (21), orienta sobre a principal forma de prevenção contra o câncer de pele. A estação, que vai até março de 2027, pode ser especialmente perigosa para a pele, devido aos danos da radiação ultravioleta (UV). A autarquia explica que a redução de ozônio na estratosfera diminui a capacidade natural de filtr...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/21/cancer-de-pele-no-verao-principal-forma-de-prevencao-e-simples-alerta-anvisa.ghtml",
       "fonte": "O Globo",
       "fontes": [
         "O Globo"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-21T13:41:57.0000000+00:00",
+      "data": "2026-12-21T21:08:00.0000000+00:00",
       "tags": [
-        "pediatria",
+        "emergencia",
         "clinica",
-        "intensiva",
         "geral"
       ],
-      "formato": "Notícia rápida",
-      "pontos": 101.8,
+      "formato": "Reels",
+      "pontos": 99.4,
+      "coletada": "2026-12-21T22:27:37.9056739+00:00"
+    },
+    {
+      "id": "dcf6449c98ab",
+      "titulo": "Suicídios na Alemanha atingem maior patamar em dez anos com morte assistida descriminalizada",
+      "resumo": "A contagem anual de suicídios na Alemanha aumentou em 9,3% no ano passado na comparação com 2024, chegando a 11.330 pessoas que tiraram a própria vida em 2025. O número é 15,6% maior do que a média dos últimos dez anos, segundo os dados do Departamento Federal de Estatísticas. Os suicídios por meio do uso de medicamentos, em particular, aumentaram quase 50%. Uma das causas prováveis é o número crescente de suicídi...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/21/suicidios-na-alemanha-crescem-com-morte-assistida-descriminalizada.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T18:03:39.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 97.8,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     },
     {
@@ -363,50 +425,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 100.0,
-      "coletada": "2026-12-21T18:08:48.7022533+00:00"
-    },
-    {
-      "id": "dcf6449c98ab",
-      "titulo": "Suicídios na Alemanha atingem maior patamar em dez anos com morte assistida descriminalizada",
-      "resumo": "A contagem anual de suicídios na Alemanha aumentou em 9,3% no ano passado na comparação com 2024, chegando a 11.330 pessoas que tiraram a própria vida em 2025. O número é 15,6% maior do que a média dos últimos dez anos, segundo os dados do Departamento Federal de Estatísticas. Os suicídios por meio do uso de medicamentos, em particular, aumentaram quase 50%. Uma das causas prováveis é o número crescente de suicídi...",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/21/suicidios-na-alemanha-crescem-com-morte-assistida-descriminalizada.ghtml",
-      "fonte": "G1",
-      "fontes": [
-        "G1"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-21T18:03:39.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 100.0,
-      "coletada": "2026-12-21T18:08:48.7022533+00:00"
-    },
-    {
-      "id": "3e5aed808a10",
-      "titulo": "Saúde no Lula 4: governo mira a substituição da Tabela SUS e a ampliação de parcerias com hospitais privados",
-      "resumo": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os planos do governo para o quarto mandato do presidente Luiz Inácio Lula da Silva (PT). Mantido no comando do Ministério da Saúde, Alexandre Padilha indicou que pretende consolidar mudanças iniciadas na atual gestão para enfrentar um dos prin...",
-      "link": "https://oglobo.globo.com/saude/noticia/2026/12/21/saude-no-lula-4-governo-mira-a-substituicao-da-tabela-sus-e-a-ampliacao-de-parcerias-com-hospitais-privados.ghtml",
-      "fonte": "O Globo",
-      "fontes": [
-        "O Globo"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-21T07:30:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 99.9,
+      "pontos": 97.8,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     },
     {
@@ -428,8 +447,29 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 99.2,
+      "pontos": 96.4,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "4632e3eb6055",
+      "titulo": "Anvisa determina apreensão de produtos para limpeza irregulares; saiba quais",
+      "resumo": "Nova resolução da Agência Nacional de Vigilância sanitária (Anvisa) determina a apreensão do produto Stop Mofo que contém \"fabricado por: CNPJ nº 29.314.495/0001-50\" no rótulo. Segundo a autarquia, ele não possui registro sanitário e é fabricado por empresa sem autorização de funcionamento. Saúde no Lula 4: governo mira a substituição da Tabela SUS e a ampliação de parcerias com hospitais privados Covid: mais de 9...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/21/anvisa-determinar-apreensao-de-produtos-para-limpeza-irregulares-saiba-quais.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T18:20:40.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 93.8,
+      "coletada": "2026-12-21T22:27:37.9056739+00:00"
     },
     {
       "id": "3c454e7bdec9",
@@ -448,7 +488,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 96.3,
+      "pontos": 93.6,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     },
     {
@@ -469,49 +509,27 @@
         "geral"
       ],
       "formato": "Debate",
-      "pontos": 95.4,
+      "pontos": 93.2,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     },
     {
-      "id": "c56aeb01df0f",
-      "titulo": "Suco de beterraba pode reduzir 70% de eventos graves na gravidez",
-      "resumo": "Pesquisa com 108 mulheres com doença renal crônica identificou menos complicações entre as que receberam suplemento diário da bebida",
-      "link": "https://www.metropoles.com/saude/suco-de-beterraba-pode-reduzir-70-de-eventos-graves-na-gravidez",
-      "fonte": "Metrópoles",
+      "id": "027f96366e99",
+      "titulo": "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
+      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão do produto Stop Mofo, comercializado em marketplaces na internet, como sites de revenda e também no Instagram. O produto, indicado para retirar mofo de superfícies como paredes, pisos e armários, não tem registro sanitário e a fabricante não tem autorização de funcionamento. Assim, estão proibidas a comercialização, a distribuição, a fabric...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario",
+      "fonte": "Agência Brasil · Saúde",
       "fontes": [
-        "Metrópoles"
+        "Agência Brasil · Saúde"
       ],
-      "nivel": 2,
+      "nivel": 1,
       "pais": "BR",
-      "data": "2026-12-21T14:39:50.0000000+00:00",
+      "data": "2026-12-21T20:35:00.0000000+00:00",
       "tags": [
-        "pediatria",
-        "clinica",
         "geral"
       ],
-      "formato": "Carrossel",
-      "pontos": 94.3,
-      "coletada": "2026-12-21T18:08:48.7022533+00:00"
-    },
-    {
-      "id": "c12b4d39efbd",
-      "titulo": "Doença genética na família: como a fertilização in vitro pode ajudar",
-      "resumo": "Aconselhamento genético e testes realizados durante a fertilização in vitro permitem identificar alterações nos embriões e reduzir os riscos",
-      "link": "https://saude.abril.com.br/medicina/doenca-genetica-familia-fertilizacao-in-vitro/",
-      "fonte": "Veja Saúde",
-      "fontes": [
-        "Veja Saúde"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-21T18:08:22.0000000+00:00",
-      "tags": [
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 90.0,
-      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+      "formato": "Debate",
+      "pontos": 90.9,
+      "coletada": "2026-12-21T22:27:37.9056739+00:00"
     },
     {
       "id": "167924bbea60",
@@ -531,7 +549,7 @@
         "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 87.0,
+      "pontos": 84.8,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     },
     {
@@ -551,7 +569,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 83.8,
+      "pontos": 81.6,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     },
     {
@@ -571,7 +589,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 82.7,
+      "pontos": 80.4,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     },
     {
@@ -592,7 +610,28 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 82.0,
+      "pontos": 79.8,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "392dd5f782e1",
+      "titulo": "Após bebê de 1 ano cruzar o país para cirurgia, médico explica como retirou pipoca do pulmão",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQkp2UUpyUTVOaTl6MG0yQU9yNW1idUFNT0pYQ3c3MUdIYlB3N0Z3bG1qdmVJeGtMbGdjOUxoTXh0Wnk1VTI5dnFqWFhoTlNSTVZqSUdCX1N2Yl9xRTljMWdjb243SzNlZ19pUU8tQXZsMXQ3UnZCVXltOHJ0bExvczJQV2c4Ri1DVHZHR2oyaC13T3JmaDdqVFlvWW94dlpMbm9COG40Nkw2VTBKd0NBdkFJN3lFVFZib0JJX0Q0Tjl3ZmtjYmQwbmpPSDBrR2Vrb3psczB5NWE0SXpYbUxnWWRzLV9HaFh6SE14TTREX3QzMFFD0gGDAkFVX3lxTE1HSmRENEk3MG9HNGlHZjRPT0p2eW9BVEdvdEktMnlOVXI5OUk1WllHc3lmdjh0TFFvV0J5Q1Y0a3RrUDQxRVNXWnhNeFl1NGhCOThuNjBzRi1kQVpOV2VzZmZsVzZ6RURuSVo4VncxX1E2a3haNXdDbnM1Ry1fZHlhMERzQkY2SExKVTJiaTRzdFRkcDFzYXkwQWNIX0dLR1hKZElXWm5WZGw3UHBwS0FHMzdEeDlFVHptaGR5YlA5MjV2V1J4V1BNS3BGYVZYb0o0WXB1aU5EQlFLUHRpS2NsNFMzY29ZR1AtSmhfSWx5ak1oZ3FiTFh6VjRFNi1mME5YRkU?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-20T23:57:06.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 79.2,
       "coletada": "2026-12-21T18:08:48.7022533+00:00"
     }
   ]
