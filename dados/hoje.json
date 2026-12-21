@@ -1,78 +1,78 @@
 {
-  "data": "2026-12-20",
-  "atualizado": "2026-12-20T14:45:19.3963450+00:00",
+  "data": "2026-12-21",
+  "atualizado": "2026-12-21T18:08:48.7022533+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "7807518e571d",
-      "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
+      "id": "60e8e927c582",
+      "chamada": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o cal...",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "1799e86e8c94",
+      "chamada": "",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "f2335f15ef72",
-      "chamada": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a de...",
+      "id": "254a5d297ce7",
+      "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
     },
     {
-      "id": "146876271b89",
-      "chamada": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLO...",
+      "id": "60974e410b68",
+      "chamada": "Mais de 95% das crianças com menos de dois anos internadas pela Covid-19 nas últimas oito semanas não estavam vacinadas contra a doença, mostra um levantamento realizado pelo Mi...",
       "por_que_importa": "",
-      "formato": "Carrossel",
+      "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "e1d9311f3b5d",
-      "chamada": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
+      "id": "c12b4d39efbd",
+      "chamada": "Aconselhamento genético e testes realizados durante a fertilização in vitro permitem identificar alterações nos embriões e reduzir os riscos",
       "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "5f849a122286",
-      "chamada": "Um composto natural presente na alimentação pode neutralizar os efeitos do estresse crônico no crescimento de tumores, segundo uma nova pesquisa pré-clínica. Segundo os cientist...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
+      "formato": "Notícia rápida",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "7807518e571d",
-        "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
+        "id": "60e8e927c582",
+        "chamada": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o cal...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "1799e86e8c94",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "f2335f15ef72",
-        "chamada": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a de...",
+        "id": "1aff318ec744",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "61561263f4f2",
-        "chamada": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretri...",
+        "id": "dcf6449c98ab",
+        "chamada": "A contagem anual de suicídios na Alemanha aumentou em 9,3% no ano passado na comparação com 2024, chegando a 11.330 pessoas que tiraram a própria vida em 2025. O número é 15,6%...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "cad3cfe13d9f",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "87c6e28e0038",
-        "chamada": "",
+        "id": "3e5aed808a10",
+        "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -80,109 +80,109 @@
     ],
     "pediatria": [
       {
-        "id": "7807518e571d",
-        "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
+        "id": "254a5d297ce7",
+        "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "146876271b89",
-        "chamada": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLO...",
+        "id": "3e5aed808a10",
+        "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "3c454e7bdec9",
+        "chamada": "A Sociedade Brasileira de Pediatria (SBP) instituiu o Grupo de Trabalho (GT) da Qualidade e Segurança no Cuidado Pediátrico, com o objetivo de contribuir para a qualificação do...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "8d383762f70b",
+        "chamada": "Diretriz de 2027 também muda a regra para gestantes. No Brasil, o remédio segue gratuito e é a base do tratamento no SUS",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "c56aeb01df0f",
+        "chamada": "Pesquisa com 108 mulheres com doença renal crônica identificou menos complicações entre as que receberam suplemento diário da bebida",
         "por_que_importa": "",
         "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "e1d9311f3b5d",
-        "chamada": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "61561263f4f2",
-        "chamada": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretri...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "1a38c1b308d2",
-        "chamada": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília...",
-        "por_que_importa": "",
-        "formato": "Reels",
         "gancho": ""
       }
     ],
     "clinica": [
       {
-        "id": "7807518e571d",
-        "chamada": "Quando chegou ao centro especializado em hipertensão e diabetes de Caxias (MA) , em maio de 2025, o servidor público Alexandre Henrique Pereira da Silva, 53, pesava cerca de 146...",
+        "id": "60e8e927c582",
+        "chamada": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o cal...",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "f2335f15ef72",
-        "chamada": "Em “Momo e o Senhor do Tempo”, o romance de Michael Ende publicado em 1973, figuras elegantes conhecidas como “homens cinzentos” percorrem a cidade convencendo os moradores a de...",
+        "id": "254a5d297ce7",
+        "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "146876271b89",
-        "chamada": "Pessoas que bebem cerveja , compartilham a cama e não usam protetor solar são especialmente atraentes para os mosquitos , segundo um estudo publicado recentemente na revista PLO...",
+        "id": "1aff318ec744",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "e1d9311f3b5d",
-        "chamada": "Pesquisas anteriores ao novo estudo afirmam que entre 20% e 50% das crianças já experimentaram bebida alcoólica antes dos 10 anos",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "61561263f4f2",
-        "chamada": "A disfunção erétil pode ser mais do que uma questão de saúde sexual. Ela também pode ser um sinal precoce de doença cardíaca. A conclusão baseou a atualização recente de diretri...",
+        "id": "dcf6449c98ab",
+        "chamada": "A contagem anual de suicídios na Alemanha aumentou em 9,3% no ano passado na comparação com 2024, chegando a 11.330 pessoas que tiraram a própria vida em 2025. O número é 15,6%...",
         "por_que_importa": "",
         "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "3e5aed808a10",
+        "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "intensiva": [
       {
-        "id": "c27bb5b1a5b6",
+        "id": "254a5d297ce7",
+        "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "167924bbea60",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "61e2ff45fbe2",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "4c8421a32afd",
+        "id": "65ad78e8bd91",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "12eec0649cbd",
-        "chamada": "Ex-presidente voltou a ser internado na quinta-feira (17) em São Luís (MA), três dias após receber alta; político foi transferido para São Paulo nesta sexta (18)",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "c318b9111d0e",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "8893b9f28642",
+        "id": "3f3deb12bda3",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "7807518e571d",
-        "f2335f15ef72",
-        "61561263f4f2",
-        "cad3cfe13d9f"
+        "60e8e927c582",
+        "1799e86e8c94",
+        "1aff318ec744",
+        "dcf6449c98ab"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste"
+          "formato": "Carrossel",
+          "ideia": "Nav. ed. pt Retrospectiva 2026 Ondas de calor"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Por que temos a sensação crescente de que nunca sobre tempo para nada?"
+          "formato": "Reels",
+          "ideia": "Professor morre após sofrer parada cardíaca em discurso de formatura em SP"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "7807518e571d",
-        "146876271b89",
-        "e1d9311f3b5d",
-        "61561263f4f2"
+        "254a5d297ce7",
+        "3e5aed808a10",
+        "60974e410b68",
+        "3c454e7bdec9"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste"
+          "formato": "Notícia rápida",
+          "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Pessoas que bebem cerveja e usam cannabis podem atrair mais mosquitos, diz estudo"
+          "formato": "Notícia rápida",
+          "ideia": "Saúde no Lula 4: governo mira a substituição da Tabela SUS e a ampliação de parcerias com hospitais privados"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "7807518e571d",
-        "f2335f15ef72",
-        "146876271b89",
-        "e1d9311f3b5d"
+        "60e8e927c582",
+        "254a5d297ce7",
+        "1aff318ec744",
+        "dcf6449c98ab"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Modelo de gestão reorganiza cuidado no SUS e reduz mortes de mães e bebês no Nordeste"
+          "formato": "Carrossel",
+          "ideia": "Nav. ed. pt Retrospectiva 2026 Ondas de calor"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Por que temos a sensação crescente de que nunca sobre tempo para nada?"
+          "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "c27bb5b1a5b6",
-        "0c3fb5154d89",
-        "4c8421a32afd",
-        "3950e5d69331"
+        "254a5d297ce7",
+        "167924bbea60",
+        "61e2ff45fbe2",
+        "65ad78e8bd91"
       ],
       "ideias": [
         {
           "formato": "Notícia rápida",
-          "ideia": "Turista sofre infarto em cruzeiro e é levado em estado grave para hospital em Búzios"
+          "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
         },
         {
           "formato": "Carrossel",
-          "ideia": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina"
+          "ideia": "Bebês internados em hospital no Pará ganham ensaio de primeiro Natal; veja FOTOS"
         }
       ],
       "especialidade": "intensiva"

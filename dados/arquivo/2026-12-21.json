@@ -1,0 +1,599 @@
+{
+  "pauta": {
+    "data": "2026-12-21",
+    "atualizado": "2026-12-21T18:08:48.7022533+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "60e8e927c582",
+        "chamada": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o cal...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "1799e86e8c94",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "254a5d297ce7",
+        "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "60974e410b68",
+        "chamada": "Mais de 95% das crianças com menos de dois anos internadas pela Covid-19 nas últimas oito semanas não estavam vacinadas contra a doença, mostra um levantamento realizado pelo Mi...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "c12b4d39efbd",
+        "chamada": "Aconselhamento genético e testes realizados durante a fertilização in vitro permitem identificar alterações nos embriões e reduzir os riscos",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "60e8e927c582",
+          "chamada": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o cal...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "1799e86e8c94",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "1aff318ec744",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "dcf6449c98ab",
+          "chamada": "A contagem anual de suicídios na Alemanha aumentou em 9,3% no ano passado na comparação com 2024, chegando a 11.330 pessoas que tiraram a própria vida em 2025. O número é 15,6%...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "3e5aed808a10",
+          "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "254a5d297ce7",
+          "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "3e5aed808a10",
+          "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "3c454e7bdec9",
+          "chamada": "A Sociedade Brasileira de Pediatria (SBP) instituiu o Grupo de Trabalho (GT) da Qualidade e Segurança no Cuidado Pediátrico, com o objetivo de contribuir para a qualificação do...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "8d383762f70b",
+          "chamada": "Diretriz de 2027 também muda a regra para gestantes. No Brasil, o remédio segue gratuito e é a base do tratamento no SUS",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "c56aeb01df0f",
+          "chamada": "Pesquisa com 108 mulheres com doença renal crônica identificou menos complicações entre as que receberam suplemento diário da bebida",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "60e8e927c582",
+          "chamada": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o cal...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "254a5d297ce7",
+          "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "1aff318ec744",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "dcf6449c98ab",
+          "chamada": "A contagem anual de suicídios na Alemanha aumentou em 9,3% no ano passado na comparação com 2024, chegando a 11.330 pessoas que tiraram a própria vida em 2025. O número é 15,6%...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "3e5aed808a10",
+          "chamada": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "254a5d297ce7",
+          "chamada": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers),...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "167924bbea60",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "61e2ff45fbe2",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "65ad78e8bd91",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "3f3deb12bda3",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "60e8e927c582",
+          "1799e86e8c94",
+          "1aff318ec744",
+          "dcf6449c98ab"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Nav. ed. pt Retrospectiva 2026 Ondas de calor"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Professor morre após sofrer parada cardíaca em discurso de formatura em SP"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "254a5d297ce7",
+          "3e5aed808a10",
+          "60974e410b68",
+          "3c454e7bdec9"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Saúde no Lula 4: governo mira a substituição da Tabela SUS e a ampliação de parcerias com hospitais privados"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "60e8e927c582",
+          "254a5d297ce7",
+          "1aff318ec744",
+          "dcf6449c98ab"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Nav. ed. pt Retrospectiva 2026 Ondas de calor"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "254a5d297ce7",
+          "167924bbea60",
+          "61e2ff45fbe2",
+          "65ad78e8bd91"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Bebês internados em hospital no Pará ganham ensaio de primeiro Natal; veja FOTOS"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "60e8e927c582",
+      "titulo": "Nav. ed. pt Retrospectiva 2026 Ondas de calor",
+      "resumo": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o calor extremo como ameaça à saúde pública e destacam a necessidade de fortalecer a agenda de adaptação, diante do aquecimento global e da intensificação e frequência de ondas de calor. Estudo foi liderado pela Fiocruz",
+      "link": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-ondas-de-calor",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-21T15:11:54.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 105.3,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "1799e86e8c94",
+      "titulo": "Professor morre após sofrer parada cardíaca em discurso de formatura em SP",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUkgxUE1JYy1ZZ1N1b0d5YlFWUGpNN3I2bzNxNGRuZGlUV3JqS0hmVFA2WE1KX0lyc2xfeWgtMl9qSlJVUkJkRXhUbGNZam01OHhuTjIxN2VLQ1haSXhLTVFOS0R4TmVDc01VdzItNzVSVHh2MnNQRTJ5azBsZy16b2dmcFlTZFZPUzhOSFFRS1Zac0liYkl0WDFfVEtPb1FLQThYc2JKZklqNV8tMlZ6dlJKYUZFRWtIcXhxMjJrSkNZYlhfNDdvdEc5MmtQbkpEcldxMTNRUmczNDkteEE?oc=5",
+      "fonte": "UOL Notícias",
+      "fontes": [
+        "UOL Notícias",
+        "G1",
+        "Estado de Minas",
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T13:59:16.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 103.8,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "254a5d297ce7",
+      "titulo": "OMS investiga disseminação inexplicada de coronavírus que causa MERS na China, a 1ª desde 2015",
+      "resumo": "A Organização Mundial da Saúde (OMS) investiga a origem de três infecções no Oeste da China por um coronavírus mortal que causa a síndrome respiratória do Oriente Médio (Mers), levantando a possibilidade de que o patógeno esteja circulando sem ser detectado em animais ou pessoas. Anvisa esclarece: Papel de chiclete é comestível? Saúde no Lula 4: Governo mira a substituição da Tabela SUS e a ampliação de parcerias...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/21/oms-investiga-disseminacao-inexplicada-de-coronavirus-que-causa-mers-na-china-a-1a-desde-2015.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T13:41:57.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 101.8,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "1aff318ec744",
+      "titulo": "Alterações da função renal estão associadas à maior mortalidade cardiovascular",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSDNKVkc1RlV4cWV1bXJfUmtMOVlJYVlJMXluUEJCZ3F1SUJVb2drQmJaLVpwcFdBQWlxOHJYbVZJVWxxTHU3ZkxUTzZaYzhsRmJ2alktLTRkY2dldVd3YTlpZXVBN3ptMTU2ZTdJbkdpb0I0YkIwYTYwNDJzM3p1ZDhIWHk1LWlHUWlpMXRONmNlZ3FoQzRMb2Fib3RXcGYyQzBqUDNRTllBa0QtVG03UE9lcm5QaWpq?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-21T17:58:29.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 100.0,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "dcf6449c98ab",
+      "titulo": "Suicídios na Alemanha atingem maior patamar em dez anos com morte assistida descriminalizada",
+      "resumo": "A contagem anual de suicídios na Alemanha aumentou em 9,3% no ano passado na comparação com 2024, chegando a 11.330 pessoas que tiraram a própria vida em 2025. O número é 15,6% maior do que a média dos últimos dez anos, segundo os dados do Departamento Federal de Estatísticas. Os suicídios por meio do uso de medicamentos, em particular, aumentaram quase 50%. Uma das causas prováveis é o número crescente de suicídi...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/21/suicidios-na-alemanha-crescem-com-morte-assistida-descriminalizada.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T18:03:39.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 100.0,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "3e5aed808a10",
+      "titulo": "Saúde no Lula 4: governo mira a substituição da Tabela SUS e a ampliação de parcerias com hospitais privados",
+      "resumo": "Mudar a forma como hospitais e clínicas são remunerados pelo Sistema Único de Saúde (SUS) e ampliar o acesso de pacientes da rede pública a unidades particulares estão entre os planos do governo para o quarto mandato do presidente Luiz Inácio Lula da Silva (PT). Mantido no comando do Ministério da Saúde, Alexandre Padilha indicou que pretende consolidar mudanças iniciadas na atual gestão para enfrentar um dos prin...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/21/saude-no-lula-4-governo-mira-a-substituicao-da-tabela-sus-e-a-ampliacao-de-parcerias-com-hospitais-privados.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 99.9,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "60974e410b68",
+      "titulo": "Covid: mais de 95% das crianças menores de 2 anos internadas não estão vacinadas, alerta Ministério da Saúde",
+      "resumo": "Mais de 95% das crianças com menos de dois anos internadas pela Covid-19 nas últimas oito semanas não estavam vacinadas contra a doença, mostra um levantamento realizado pelo Ministério da Saúde em meio à alta de casos no Brasil. Além disso, a pasta destaca que mais de 90% daquelas de 2 a 4 anos também não estavam imunizadas contra o coronavírus. Saúde no Lula 4: Governo mira a substituição da Tabela SUS e a ampli...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/21/covid-mais-de-95percent-das-criancas-menores-de-2-anos-internadas-nao-estao-vacinadas-alerta-ministerio-da-saude.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo",
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T12:42:09.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 99.2,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "3c454e7bdec9",
+      "titulo": "SBP cria Grupo de Trabalho da Qualidade e Segurança no Cuidado Pediátrico",
+      "resumo": "A Sociedade Brasileira de Pediatria (SBP) instituiu o Grupo de Trabalho (GT) da Qualidade e Segurança no Cuidado Pediátrico, com o objetivo de contribuir para a qualificação do cuidado a partir da prevenção de danos evitáveis na assistência à saúde de crianças e adolescentes, por meio da atualização científica dos pediatras e do fortalecimento da […] O post SBP cria Grupo de Trabalho da Qualidade e Segurança no Cu...",
+      "link": "https://www.sbp.com.br/sbp-cria-grupo-de-trabalho-da-qualidade-e-seguranca-no-cuidado-pediatrico/",
+      "fonte": "Sociedade Brasileira de Pediatria",
+      "fontes": [
+        "Sociedade Brasileira de Pediatria"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-21T14:56:38.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 96.3,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "8d383762f70b",
+      "titulo": "Metformina deixa de ser primeira escolha contra o diabetes em nova diretriz",
+      "resumo": "Diretriz de 2027 também muda a regra para gestantes. No Brasil, o remédio segue gratuito e é a base do tratamento no SUS",
+      "link": "https://saude.abril.com.br/medicina/metformina-diretriz-diabetes-terceira-linha/",
+      "fonte": "Veja Saúde",
+      "fontes": [
+        "Veja Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T17:33:06.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 95.4,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "c56aeb01df0f",
+      "titulo": "Suco de beterraba pode reduzir 70% de eventos graves na gravidez",
+      "resumo": "Pesquisa com 108 mulheres com doença renal crônica identificou menos complicações entre as que receberam suplemento diário da bebida",
+      "link": "https://www.metropoles.com/saude/suco-de-beterraba-pode-reduzir-70-de-eventos-graves-na-gravidez",
+      "fonte": "Metrópoles",
+      "fontes": [
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T14:39:50.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 94.3,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "c12b4d39efbd",
+      "titulo": "Doença genética na família: como a fertilização in vitro pode ajudar",
+      "resumo": "Aconselhamento genético e testes realizados durante a fertilização in vitro permitem identificar alterações nos embriões e reduzir os riscos",
+      "link": "https://saude.abril.com.br/medicina/doenca-genetica-familia-fertilizacao-in-vitro/",
+      "fonte": "Veja Saúde",
+      "fontes": [
+        "Veja Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T18:08:22.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.0,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "167924bbea60",
+      "titulo": "Bebês internados em hospital no Pará ganham ensaio de primeiro Natal; veja FOTOS",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcXkxNm8zb2NwQlRaTmI4NU1SdGQwWnh4YkdhZ1FPNWFhbm1ITUtVbGVfVS1IMllxRFRDTm1HQ0d3QmY4WGM5bUsyamxNcjExN3R2U0IwNjdjVldVc3Q4Y1lCcnlnay1VUnZwSldiXzUyQkxLUTdBSXdGdUtaUGpxaEx2VHY0QkZyem9iVk5kbWVEa3RlWWw3MHJmSnRmSTY1YWt2aHlneTlxQnFEaWZycTZaY2Q0OWVteElVUk15Ti0yWEZIbGg5UTAyaHFnQdIB3AFBVV95cUxOUmtBcnBHZzIxeG5Nakp5bHJPV0pIdFZzVVBJMUhZMkUyaDkxNmhhbTFWaHlCXzJ5UkVmZFdDSWRXQlluMExYZGFCbUc1T3hfY1I5VFhrcGN6UXVwYnA0YnZmS3ZiQ0ljZGI1ZXNDN0xub25zZTBTd0RSTkFINjZxZkluVEdmRzU3RFBiUE80VFA1M3RhaXNielA0OERzd0kzRm1uRXFRQmpxUzFGblV0U09JQzA5SWVrNUdCclk4c0ZTUE4zSktXUG5NbzdDWUhiUXBOeHJXLTVFUUc1?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T09:00:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 87.0,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "61e2ff45fbe2",
+      "titulo": "HGR procura familiares de paciente internada na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUEIzakV3ZV9VaXlPM1ppT0JRVGNWZTRILXVwRE1PUnNfbmZYN2huUXhaYU5COVhONDFCQjVHRGZqdVNQSEpVdExOYzhmS0lPSF9tVlJQeEl0SnRzZkhyODRsb1dRR3lYTjB2UFVmZGFDVU1fUE9mcVg1ZjZSRHBYMlBYZWY5dmo1bmVmTmZRSXFpYlo1MGhCMW5DM2NPQQ?oc=5",
+      "fonte": "Folha BV",
+      "fontes": [
+        "Folha BV"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T14:31:42.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 83.8,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "65ad78e8bd91",
+      "titulo": "Arthur Sales é internado na UTI após pancada na cabeça em treino do Mamelodi Sundowns",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQ3ZHQzliUjBoQkVpMms5ZGdoWUlVbjRYS1Z3V3VKLWxyNjJrZUtKNXNoX3hSRUJWRGRueVBob2lwMHhqUGZoY1A1UWVxc21VR0FZdG14em5HczVVYlAtVU41VnN1UUE5R3pWaHBVakIxZ043aFZTQXhjZHlqWVE?oc=5",
+      "fonte": "Espaço do Povo",
+      "fontes": [
+        "Espaço do Povo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T12:34:32.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 82.7,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    },
+    {
+      "id": "3f3deb12bda3",
+      "titulo": "Bebê que broncoaspirou caroço de pipoca recebe alta da UTI em Florianópolis",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbFJZWkUwRzk1TEJ6b3Z5U0N2dGdoX2hLMTBvYUJTakR1TFJzaFNaeG9Kd1N6T1N2THlUcTdvSUF5d29DVVYzU0dndDNOZGtlRmpwRGdPWGxSdzJjdVY3cjVubTdtbVJWRUNvSmdZZnItQmxIVkRMUXExbUNZeUtNbkNrbkZmeXpqRjgxajdycl9abFBmLTNydFItSEZEeHhwMUxFeUNpdzNaeGVJczg0LU53UTRRY0V4UmNISkR4WmwzM3drSnZFV1RUSTBTMFBsYlpMN2dRR07SAd4BQVVfeXFMT2d4SC13X2huX3h2Rzl1ZUNNcVR4Y1l6WURIYlN5cWtvVnN4LTJZUkpITk1mUmNzWk1pRkxuWHJuNFNPdkw1Xy1fbFBaRVROUmV3UXlhM3ExQWF3MTVwMnZUdTdaamJvZWJsVXoyTXh3SjBITXNOeDBza1JZN255NXVlaEpmSHJ4TDRwXzlXMXplb2UtT3pBQXV0X2I4eWMtU1pzOXMzTXo5YmEtbzZnMmtwVkVUYUxCOVNFWE11Q0lOTWlqcTVfcjZ5TDVUd0E4MVFLM09ZZmxQWlktRVhn?oc=5",
+      "fonte": "Correio Braziliense",
+      "fontes": [
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T00:06:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 82.0,
+      "coletada": "2026-12-21T18:08:48.7022533+00:00"
+    }
+  ]
+}
