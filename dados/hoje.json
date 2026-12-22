@@ -1,115 +1,115 @@
 {
-  "data": "2026-12-21",
-  "atualizado": "2026-12-21T22:27:37.9056739+00:00",
+  "data": "2026-12-22",
+  "atualizado": "2026-12-22T16:05:04.8499291+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "60e8e927c582",
-      "chamada": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o cal...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "1799e86e8c94",
-      "chamada": "",
+      "id": "be1118e1ea79",
+      "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "3730910ad8c4",
-      "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
-      "por_que_importa": "",
-      "formato": "Debate",
-      "gancho": ""
-    },
-    {
-      "id": "60974e410b68",
-      "chamada": "Mais de 95% das crianças com menos de dois anos internadas pela Covid-19 nas últimas oito semanas não estavam vacinadas contra a doença, mostra um levantamento realizado pelo Mi...",
+      "id": "e05451268809",
+      "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "027f96366e99",
-      "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão do produto Stop Mofo, comercializado em marketplaces na internet, como sites de revenda e também no In...",
+      "id": "b0502b0f90c7",
+      "chamada": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de lig...",
       "por_que_importa": "",
-      "formato": "Debate",
+      "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "da1a8861ecb0",
+      "chamada": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 - 12:56",
+      "por_que_importa": "",
+      "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "35bc3698ef57",
+      "chamada": "A China confirmou três casos de síndrome respiratória do Oriente Médio (Mers), doença causada por um coronavírus que pode provocar pneumonia grave e, em alguns casos, ser fatal....",
+      "por_que_importa": "",
+      "formato": "Reels",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "60e8e927c582",
-        "chamada": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o cal...",
+        "id": "be1118e1ea79",
+        "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "1799e86e8c94",
+        "id": "e05451268809",
+        "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "8fd08eeb0503",
+        "chamada": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "70dfdd6d56f8",
+        "chamada": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação,...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "a85cc8e85214",
         "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "a25ae8318ade",
-        "chamada": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "c1e35e0614e6",
-        "chamada": "Um novo alerta da Agência Nacional de Vigilância Sanitária (Anvisa) para o verão, que começa nesta segunda-feira (21), orienta sobre a principal forma de prevenção contra o cânc...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "dcf6449c98ab",
-        "chamada": "A contagem anual de suicídios na Alemanha aumentou em 9,3% no ano passado na comparação com 2024, chegando a 11.330 pessoas que tiraram a própria vida em 2025. O número é 15,6%...",
-        "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "pediatria": [
       {
-        "id": "3730910ad8c4",
-        "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "60974e410b68",
-        "chamada": "Mais de 95% das crianças com menos de dois anos internadas pela Covid-19 nas últimas oito semanas não estavam vacinadas contra a doença, mostra um levantamento realizado pelo Mi...",
+        "id": "be1118e1ea79",
+        "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "4632e3eb6055",
-        "chamada": "Nova resolução da Agência Nacional de Vigilância sanitária (Anvisa) determina a apreensão do produto Stop Mofo que contém \"fabricado por: CNPJ nº 29.314.495/0001-50\" no rótulo....",
+        "id": "e05451268809",
+        "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
         "por_que_importa": "",
-        "formato": "Debate",
+        "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "3c454e7bdec9",
-        "chamada": "A Sociedade Brasileira de Pediatria (SBP) instituiu o Grupo de Trabalho (GT) da Qualidade e Segurança no Cuidado Pediátrico, com o objetivo de contribuir para a qualificação do...",
+        "id": "70dfdd6d56f8",
+        "chamada": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação,...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "b0502b0f90c7",
+        "chamada": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de lig...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "8d383762f70b",
-        "chamada": "Diretriz de 2027 também muda a regra para gestantes. No Brasil, o remédio segue gratuito e é a base do tratamento no SUS",
+        "id": "3730910ad8c4",
+        "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
         "por_que_importa": "",
         "formato": "Debate",
         "gancho": ""
@@ -117,36 +117,36 @@
     ],
     "clinica": [
       {
-        "id": "60e8e927c582",
-        "chamada": "Nav. ed. pt Retrospectiva 2026 Ondas de calor renata.moehlecke Seg, 21/12/2026 - 12:11 Tipo de caixa Duplo horizontal Título Ondas de calor Imagem Chamada Achados reforçam o cal...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "3730910ad8c4",
-        "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "c1e35e0614e6",
-        "chamada": "Um novo alerta da Agência Nacional de Vigilância Sanitária (Anvisa) para o verão, que começa nesta segunda-feira (21), orienta sobre a principal forma de prevenção contra o cânc...",
+        "id": "be1118e1ea79",
+        "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "dcf6449c98ab",
-        "chamada": "A contagem anual de suicídios na Alemanha aumentou em 9,3% no ano passado na comparação com 2024, chegando a 11.330 pessoas que tiraram a própria vida em 2025. O número é 15,6%...",
+        "id": "e05451268809",
+        "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "1aff318ec744",
-        "chamada": "",
+        "id": "8fd08eeb0503",
+        "chamada": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "70dfdd6d56f8",
+        "chamada": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação,...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "b0502b0f90c7",
+        "chamada": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de lig...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -154,35 +154,35 @@
     ],
     "intensiva": [
       {
-        "id": "167924bbea60",
-        "chamada": "",
+        "id": "be1118e1ea79",
+        "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "61e2ff45fbe2",
+        "id": "e05451268809",
+        "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "35bc3698ef57",
+        "chamada": "A China confirmou três casos de síndrome respiratória do Oriente Médio (Mers), doença causada por um coronavírus que pode provocar pneumonia grave e, em alguns casos, ser fatal....",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "a85cc8e85214",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "65ad78e8bd91",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "3f3deb12bda3",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "392dd5f782e1",
+        "id": "117de922a393",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "60e8e927c582",
-        "1799e86e8c94",
-        "a25ae8318ade",
-        "c1e35e0614e6"
+        "be1118e1ea79",
+        "e05451268809",
+        "8fd08eeb0503",
+        "70dfdd6d56f8"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Nav. ed. pt Retrospectiva 2026 Ondas de calor"
+          "formato": "Reels",
+          "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
         },
         {
           "formato": "Reels",
-          "ideia": "Professor morre após sofrer parada cardíaca em discurso de formatura em SP"
+          "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "3730910ad8c4",
-        "60974e410b68",
-        "4632e3eb6055",
-        "3c454e7bdec9"
+        "be1118e1ea79",
+        "e05451268809",
+        "70dfdd6d56f8",
+        "119c32d3aa0a"
       ],
       "ideias": [
         {
-          "formato": "Debate",
-          "ideia": "Justiça manda União fornecer remédio de R$ 7 milhões a bebê com atrofia muscular espinhal"
+          "formato": "Reels",
+          "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
         },
         {
           "formato": "Reels",
-          "ideia": "Covid: mais de 95% das crianças menores de 2 anos internadas não estão vacinadas, alerta Ministério da Saúde"
+          "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "60e8e927c582",
-        "3730910ad8c4",
-        "c1e35e0614e6",
-        "dcf6449c98ab"
+        "be1118e1ea79",
+        "e05451268809",
+        "8fd08eeb0503",
+        "70dfdd6d56f8"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Nav. ed. pt Retrospectiva 2026 Ondas de calor"
+          "formato": "Reels",
+          "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
         },
         {
-          "formato": "Debate",
-          "ideia": "Justiça manda União fornecer remédio de R$ 7 milhões a bebê com atrofia muscular espinhal"
+          "formato": "Reels",
+          "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "167924bbea60",
-        "61e2ff45fbe2",
-        "65ad78e8bd91",
-        "3f3deb12bda3"
+        "be1118e1ea79",
+        "e05451268809",
+        "35bc3698ef57",
+        "a85cc8e85214"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Bebês internados em hospital no Pará ganham ensaio de primeiro Natal; veja FOTOS"
+          "formato": "Reels",
+          "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "HGR procura familiares de paciente internada na UTI"
+          "formato": "Reels",
+          "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
         }
       ],
       "especialidade": "intensiva"

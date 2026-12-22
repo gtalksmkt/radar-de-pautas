@@ -1,0 +1,520 @@
+{
+  "pauta": {
+    "data": "2026-12-22",
+    "atualizado": "2026-12-22T16:05:04.8499291+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "be1118e1ea79",
+        "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "e05451268809",
+        "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "b0502b0f90c7",
+        "chamada": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de lig...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "da1a8861ecb0",
+        "chamada": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 - 12:56",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "35bc3698ef57",
+        "chamada": "A China confirmou três casos de síndrome respiratória do Oriente Médio (Mers), doença causada por um coronavírus que pode provocar pneumonia grave e, em alguns casos, ser fatal....",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "be1118e1ea79",
+          "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "e05451268809",
+          "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "8fd08eeb0503",
+          "chamada": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "70dfdd6d56f8",
+          "chamada": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação,...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "a85cc8e85214",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "be1118e1ea79",
+          "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "e05451268809",
+          "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "70dfdd6d56f8",
+          "chamada": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação,...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "b0502b0f90c7",
+          "chamada": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de lig...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "3730910ad8c4",
+          "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "be1118e1ea79",
+          "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "e05451268809",
+          "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "8fd08eeb0503",
+          "chamada": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "70dfdd6d56f8",
+          "chamada": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação,...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "b0502b0f90c7",
+          "chamada": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de lig...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "be1118e1ea79",
+          "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "e05451268809",
+          "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "35bc3698ef57",
+          "chamada": "A China confirmou três casos de síndrome respiratória do Oriente Médio (Mers), doença causada por um coronavírus que pode provocar pneumonia grave e, em alguns casos, ser fatal....",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "a85cc8e85214",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "117de922a393",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "be1118e1ea79",
+          "e05451268809",
+          "8fd08eeb0503",
+          "70dfdd6d56f8"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "be1118e1ea79",
+          "e05451268809",
+          "70dfdd6d56f8",
+          "119c32d3aa0a"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "be1118e1ea79",
+          "e05451268809",
+          "8fd08eeb0503",
+          "70dfdd6d56f8"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "be1118e1ea79",
+          "e05451268809",
+          "35bc3698ef57",
+          "a85cc8e85214"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "be1118e1ea79",
+      "titulo": "Hemorio convoca voluntários para reforçar estoques de sangue no verão",
+      "resumo": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, duas mil a mais do que no mesmo período do ano passado. Com a chegada das festas de fim de ano e das férias de verão, a Secretaria de Estado de Saúde (SES-RJ) reforça o alerta para o risco de queda nos estoques de sangue . Entre o fim de dez...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/hemorio-convoca-voluntarios-para-reforcar-estoques-de-sangue-no-verao",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-22T10:28:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 117.7,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    },
+    {
+      "id": "e05451268809",
+      "titulo": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas",
+      "resumo": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estratégias mais conhecidas para tentar evitar a ressaca e o mal-estar do dia seguinte. Mas até que ponto esse hábito funciona? A hidratação ajuda a compensar parte da perda de líquidos provocada pelo álcool e pelo calor, além de favorecer o fu...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/22/beber-agua-entre-os-drinks-evita-a-ressaca-o-que-a-hidratacao-faz-pelo-corpo-durante-as-festas.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-22T07:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 109.0,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    },
+    {
+      "id": "8fd08eeb0503",
+      "titulo": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades",
+      "resumo": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção da população e reforçado ações de vigilância das autoridades de saúde.Dados do Ministério da Saúde (MS) mostram que até 12 de novembro foram 1.009 notificações confirmadas e uma morte pela doença. Os estados que mais acumulam casos são São...",
+      "link": "https://agencia.fiocruz.br/mpox-alta-de-casos-no-rio-de-janeiro-sao-paulo-ceara-e-distrito-federal-tem-acendido-alerta-das",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-22T14:12:25.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 105.9,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    },
+    {
+      "id": "70dfdd6d56f8",
+      "titulo": "Pistola de massagem causa AVC? Aparelho é aliado contra dor muscular, mas uso incorreto traz riscos; saiba como usar",
+      "resumo": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação, corrida ou crossfit, a casos de acidente vascular cerebral (AVC). Especialistas ouvidos pelo g1 dizem que não há motivo para pânico, mas que é preciso cuidado com o uso, seguindo as orientações do fabricante, que pede para evitar tempo exce...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/22/pistola-de-massagem-causa-avc-aparelho-e-aliado-contra-dor-muscular-mas-uso-incorreto-traz-riscos-saiba-como-usar.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-22T08:00:01.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.6,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    },
+    {
+      "id": "119c32d3aa0a",
+      "titulo": "VÍDEO: bebê com 14 graus de miopia viraliza ao enxergar a mãe com nitidez pela primeira vez",
+      "resumo": "Bebê com 14 graus de miopia viraliza ao enxergar com nitidez pela primeira vez Um vídeo com a reação de Rafael ao ver com nitidez, pela primeira vez, o rosto da mãe viralizou nas redes sociais. Assim que coloca os óculos, o menino se emociona ao perceber que ela sorri para ele. Rafael, de dois anos, tem 14 graus de miopia nos dois olhos. A mãe percebia que ele tinha comportamentos como pegar o brinquedo muito pert...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/22/video-bebe-com-14-graus-de-miopia-viraliza-ao-enxergar-a-mae-com-nitidez-pela-primeira-vez.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-22T08:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 101.6,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    },
+    {
+      "id": "b0502b0f90c7",
+      "titulo": "Live da SBP aborda diagnóstico e início da insulinoterapia no diabetes tipo 1",
+      "resumo": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de ligas acadêmicas e pediatras da Região Norte. O encontro foi moderado pela dra. Adelma Figueiredo, coordenadora de Integração Regional da SBP na Região Norte, e teve como palestrante a dra. […] O post Live da SBP aborda diagnóstico e início da...",
+      "link": "https://www.sbp.com.br/live-da-sbp-aborda-diagnostico-e-inicio-da-insulinoterapia-no-diabetes-tipo-1/",
+      "fonte": "Sociedade Brasileira de Pediatria",
+      "fontes": [
+        "Sociedade Brasileira de Pediatria"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-22T13:32:58.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 101.3,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    },
+    {
+      "id": "da1a8861ecb0",
+      "titulo": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+      "resumo": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 - 12:56",
+      "link": "https://agencia.fiocruz.br/novas-vacinas-contra-tuberculose-podem-evitar-15-milhao-de-casos-ate-2050",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-22T15:56:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 97.0,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    },
+    {
+      "id": "35bc3698ef57",
+      "titulo": "Mers na China: o que se sabe sobre o coronavírus que causou três casos e uma morte e é investigado pela OMS",
+      "resumo": "A China confirmou três casos de síndrome respiratória do Oriente Médio (Mers), doença causada por um coronavírus que pode provocar pneumonia grave e, em alguns casos, ser fatal. Um dos pacientes morreu. 1ª desde 2015: OMS investiga disseminação inexplicada de coronavírus que causa MERS na China Anvisa esclarece: Papel de chiclete é comestível? Esses foram os primeiros casos conhecidos de Mers no país desde 2015. E...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/22/mers-na-china-o-que-se-sabe-sobre-o-coronavirus-que-causou-tres-casos-e-uma-morte-e-e-investigado-pela-oms.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-22T13:03:57.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 96.3,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    },
+    {
+      "id": "a85cc8e85214",
+      "titulo": "Mulher sofre infarto e marido deixa de trabalhar para acompanhá-la na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOEpMc3BiWTItZzB3dzNzZEpIZmw0OTVEbk81NDVZcDg0ak5TYWRGRlR5MU5fWGJ6ZlBBZVk1ZDhlODdRbm9hLVZsTEZnTGY5UFg1VDQyUnQxWkdZOHVfVlhhTUx6cWxZSlBrWWdiSlMyaDY3MXJwbUlvQUVfRWs1NzNwQlpyeWw2RHFoY2JKR0VDek9jSzZNLTRvT3Y5UHJVTnBqaGsxbXRraThFMk9EUVJoVXVCV1oxQmZvNjNmY0xQUnJ4bllpbjdVa21TX2VueUdNZWczbnEtd1k0bUd6MXZqSkZFSVI3?oc=5",
+      "fonte": "Terra",
+      "fontes": [
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-22T12:03:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 93.8,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    },
+    {
+      "id": "3730910ad8c4",
+      "titulo": "Justiça manda União fornecer remédio de R$ 7 milhões a bebê com atrofia muscular espinhal",
+      "resumo": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 meses que vive com AME (atrofia muscular espinhal) tipo 1, uma das formas mais graves da doença. O remédio é um dos mais caros do mundo, com valor de R$ 7 milhões por dose. Leia mais (12/21/2026 - 16h34)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/justica-manda-uniao-fornecer-remedio-de-r-7-milhoes-a-bebe-com-atrofia-muscular-espinhal.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde",
+        "Folha de S.Paulo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T19:34:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 90.3,
+      "coletada": "2026-12-21T22:27:37.9056739+00:00"
+    },
+    {
+      "id": "117de922a393",
+      "titulo": "Juiz de Cuiabá é internado em UTI após cair de bicicleta; cachorro teria provocado acidente",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd19FLXlJamtjYzUwbmlUaFA0R1JwS0dWZWNsMXVKUGtkLWFDN2gwMTJsYktKd2N4Rk9xQkN3ZEJmczJpLXNHMkpPbU82REdzZWNDZFJJaTJvaE14SDY0SGxlSEo1MDhHXzBCN2hDMjVRaWlUaFF6NDBQUnRjQ3Z3a1JBZ3lsNEVBTDRWV1dxdzNrbXY0WkpnZk1JdkhQNV83SWhVRVJ0dWtnWHRhMHpqdUFBNzNUeFlaS3RzS3NaNDZ4SFlidDBMNV80ZnZTZDk5SGc?oc=5",
+      "fonte": "folha de mato grosso",
+      "fontes": [
+        "folha de mato grosso"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-21T22:07:04.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 86.0,
+      "coletada": "2026-12-22T16:05:04.8499291+00:00"
+    }
+  ]
+}
