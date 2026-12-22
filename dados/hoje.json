@@ -1,19 +1,26 @@
 {
   "data": "2026-12-22",
-  "atualizado": "2026-12-22T16:05:04.8499291+00:00",
+  "atualizado": "2026-12-22T20:44:57.3212341+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "be1118e1ea79",
-      "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
+      "id": "a13f0e70edf5",
+      "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "e05451268809",
-      "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+      "id": "399820ca7a5f",
+      "chamada": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas...",
+      "por_que_importa": "",
+      "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "8fd08eeb0503",
+      "chamada": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
@@ -26,15 +33,8 @@
       "gancho": ""
     },
     {
-      "id": "da1a8861ecb0",
-      "chamada": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 - 12:56",
-      "por_que_importa": "",
-      "formato": "Reels",
-      "gancho": ""
-    },
-    {
-      "id": "35bc3698ef57",
-      "chamada": "A China confirmou três casos de síndrome respiratória do Oriente Médio (Mers), doença causada por um coronavírus que pode provocar pneumonia grave e, em alguns casos, ser fatal....",
+      "id": "c3d865ca7a38",
+      "chamada": "Mais de 70 pessoas são colocadas em quarentena na Suíça após casos de sarampo Adobe Stock Mais de 70 pessoas foram colocadas em quarentena nas proximidades de Basileia, na Suíça...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
@@ -43,15 +43,8 @@
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "be1118e1ea79",
-        "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "e05451268809",
-        "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+        "id": "a13f0e70edf5",
+        "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -64,38 +57,31 @@
         "gancho": ""
       },
       {
-        "id": "70dfdd6d56f8",
-        "chamada": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação,...",
+        "id": "c87f5b61e9e3",
+        "chamada": "A apresentadora Sandra Annenberg Divulgação/TV Globo A jornalista Sandra Annenberg revelou nesta terça-feira (22) que passou por uma cirurgia para retirar um tumor ósseo do fêmu...",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "a85cc8e85214",
-        "chamada": "",
+        "id": "995006d1c58f",
+        "chamada": "Fiocruz divulga novos materiais sobre poluição do ar frente às queimadas na Amazônia renata.moehlecke Ter, 22/12/2026 - 12:33",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
-      }
-    ],
-    "pediatria": [
+      },
       {
         "id": "be1118e1ea79",
         "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
-      },
+      }
+    ],
+    "pediatria": [
       {
-        "id": "e05451268809",
-        "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "70dfdd6d56f8",
-        "chamada": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação,...",
+        "id": "a13f0e70edf5",
+        "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -108,24 +94,38 @@
         "gancho": ""
       },
       {
-        "id": "3730910ad8c4",
-        "chamada": "O TRF-5 (Tribunal Regional Federal da 5ª Região) determinou, na última quinta-feira (17), que a União forneça, no prazo de 20 dias, o medicamento Zolgensma a uma bebê de 10 mese...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      }
-    ],
-    "clinica": [
-      {
-        "id": "be1118e1ea79",
-        "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
+        "id": "c3d865ca7a38",
+        "chamada": "Mais de 70 pessoas são colocadas em quarentena na Suíça após casos de sarampo Adobe Stock Mais de 70 pessoas foram colocadas em quarentena nas proximidades de Basileia, na Suíça...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "e05451268809",
-        "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+        "id": "6cb66314fc51",
+        "chamada": "A Anvisa (Agência Nacional de Vigilância Sanitária) monitora seis notificações de gravidez durante o uso concomitante de contraceptivos e canetas emagrecedoras de semaglutida ou...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "119c32d3aa0a",
+        "chamada": "Bebê com 14 graus de miopia viraliza ao enxergar com nitidez pela primeira vez Um vídeo com a reação de Rafael ao ver com nitidez, pela primeira vez, o rosto da mãe viralizou na...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "clinica": [
+      {
+        "id": "a13f0e70edf5",
+        "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "399820ca7a5f",
+        "chamada": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -138,10 +138,10 @@
         "gancho": ""
       },
       {
-        "id": "70dfdd6d56f8",
-        "chamada": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação,...",
+        "id": "c87f5b61e9e3",
+        "chamada": "A apresentadora Sandra Annenberg Divulgação/TV Globo A jornalista Sandra Annenberg revelou nesta terça-feira (22) que passou por uma cirurgia para retirar um tumor ósseo do fêmu...",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
@@ -154,24 +154,24 @@
     ],
     "intensiva": [
       {
-        "id": "be1118e1ea79",
-        "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
+        "id": "a13f0e70edf5",
+        "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "e05451268809",
-        "chamada": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estr...",
+        "id": "399820ca7a5f",
+        "chamada": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "35bc3698ef57",
-        "chamada": "A China confirmou três casos de síndrome respiratória do Oriente Médio (Mers), doença causada por um coronavírus que pode provocar pneumonia grave e, em alguns casos, ser fatal....",
+        "id": "83e6456a0e71",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -182,7 +182,7 @@
         "gancho": ""
       },
       {
-        "id": "117de922a393",
+        "id": "df627c6cc730",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "be1118e1ea79",
-        "e05451268809",
+        "a13f0e70edf5",
         "8fd08eeb0503",
-        "70dfdd6d56f8"
+        "c87f5b61e9e3",
+        "995006d1c58f"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
+          "ideia": "Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o cenário nacional"
         },
         {
           "formato": "Reels",
-          "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
+          "ideia": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "be1118e1ea79",
-        "e05451268809",
-        "70dfdd6d56f8",
-        "119c32d3aa0a"
+        "a13f0e70edf5",
+        "b0502b0f90c7",
+        "c3d865ca7a38",
+        "b8d90f4623ee"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
+          "ideia": "Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o cenário nacional"
         },
         {
-          "formato": "Reels",
-          "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
+          "formato": "Notícia rápida",
+          "ideia": "Live da SBP aborda diagnóstico e início da insulinoterapia no diabetes tipo 1"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "be1118e1ea79",
-        "e05451268809",
+        "a13f0e70edf5",
+        "399820ca7a5f",
         "8fd08eeb0503",
-        "70dfdd6d56f8"
+        "c87f5b61e9e3"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
+          "ideia": "Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o cenário nacional"
         },
         {
           "formato": "Reels",
-          "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
+          "ideia": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "be1118e1ea79",
-        "e05451268809",
-        "35bc3698ef57",
+        "a13f0e70edf5",
+        "399820ca7a5f",
+        "83e6456a0e71",
         "a85cc8e85214"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
+          "ideia": "Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o cenário nacional"
         },
         {
           "formato": "Reels",
-          "ideia": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas"
+          "ideia": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação"
         }
       ],
       "especialidade": "intensiva"
