@@ -1,78 +1,78 @@
 {
-  "data": "2026-12-22",
-  "atualizado": "2026-12-22T20:44:57.3212341+00:00",
+  "data": "2026-12-23",
+  "atualizado": "2026-12-23T15:56:56.2766197+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "a13f0e70edf5",
-      "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
+      "id": "2cceba9ce30a",
+      "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "399820ca7a5f",
-      "chamada": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas...",
+      "id": "8b91a6c9618c",
+      "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "1ca13ee48a44",
+      "chamada": "Anvisa investiga seis casos de gravidez indesejada com uso de canetas Reprodução/TV Globo A Agência Nacional de Vigilância Sanitária (Anvisa) monitora seis notificações de gravi...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "8fd08eeb0503",
-      "chamada": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção...",
+      "id": "986b5cfccf9b",
+      "chamada": "Crianças diagnosticadas com deformidades graves na coluna vertebral nos primeiros anos de vida podem precisar passar por sucessivas cirurgias ao longo da infância e da adolescên...",
       "por_que_importa": "",
-      "formato": "Reels",
+      "formato": "Opinião",
       "gancho": ""
     },
     {
-      "id": "b0502b0f90c7",
-      "chamada": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de lig...",
+      "id": "2a7c7743161e",
+      "chamada": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I renata.moehlecke Qua, 23/12/2026 - 10:58",
       "por_que_importa": "",
       "formato": "Notícia rápida",
-      "gancho": ""
-    },
-    {
-      "id": "c3d865ca7a38",
-      "chamada": "Mais de 70 pessoas são colocadas em quarentena na Suíça após casos de sarampo Adobe Stock Mais de 70 pessoas foram colocadas em quarentena nas proximidades de Basileia, na Suíça...",
-      "por_que_importa": "",
-      "formato": "Reels",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "a13f0e70edf5",
-        "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
+        "id": "2cceba9ce30a",
+        "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "8fd08eeb0503",
-        "chamada": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "c87f5b61e9e3",
-        "chamada": "A apresentadora Sandra Annenberg Divulgação/TV Globo A jornalista Sandra Annenberg revelou nesta terça-feira (22) que passou por uma cirurgia para retirar um tumor ósseo do fêmu...",
+        "id": "8b91a6c9618c",
+        "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "995006d1c58f",
-        "chamada": "Fiocruz divulga novos materiais sobre poluição do ar frente às queimadas na Amazônia renata.moehlecke Ter, 22/12/2026 - 12:33",
+        "id": "bb6adce8e0bc",
+        "chamada": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "be1118e1ea79",
-        "chamada": "As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, d...",
+        "id": "355a35abb041",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "4a8cf0c1fd44",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -80,36 +80,36 @@
     ],
     "pediatria": [
       {
-        "id": "a13f0e70edf5",
-        "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
+        "id": "2cceba9ce30a",
+        "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "b0502b0f90c7",
-        "chamada": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de lig...",
+        "id": "bb6adce8e0bc",
+        "chamada": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "c3d865ca7a38",
-        "chamada": "Mais de 70 pessoas são colocadas em quarentena na Suíça após casos de sarampo Adobe Stock Mais de 70 pessoas foram colocadas em quarentena nas proximidades de Basileia, na Suíça...",
+        "id": "844ad7f91995",
+        "chamada": "Nova determinação da Agência Nacional de Vigilância Sanitária (Anvisa), desta quarta-feira (23), iniciou o recolhimento de lotes de três medicamentos industrializados. No caso d...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "1ca13ee48a44",
+        "chamada": "Anvisa investiga seis casos de gravidez indesejada com uso de canetas Reprodução/TV Globo A Agência Nacional de Vigilância Sanitária (Anvisa) monitora seis notificações de gravi...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "6cb66314fc51",
-        "chamada": "A Anvisa (Agência Nacional de Vigilância Sanitária) monitora seis notificações de gravidez durante o uso concomitante de contraceptivos e canetas emagrecedoras de semaglutida ou...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "119c32d3aa0a",
-        "chamada": "Bebê com 14 graus de miopia viraliza ao enxergar com nitidez pela primeira vez Um vídeo com a reação de Rafael ao ver com nitidez, pela primeira vez, o rosto da mãe viralizou na...",
+        "id": "08881c8dfc25",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -117,24 +117,31 @@
     ],
     "clinica": [
       {
-        "id": "a13f0e70edf5",
-        "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
+        "id": "2cceba9ce30a",
+        "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "399820ca7a5f",
-        "chamada": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas...",
+        "id": "8b91a6c9618c",
+        "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "8fd08eeb0503",
-        "chamada": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção...",
+        "id": "355a35abb041",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "b0332b089cca",
+        "chamada": "O que diz a ciência sobre as dicas de treino cerebral que prometem prevenir o declínio cognitivo Halfpoint/Shutterstock Andar de costas, escovar os dentes com a mão não dominant...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -143,46 +150,39 @@
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
-      },
-      {
-        "id": "b0502b0f90c7",
-        "chamada": "A Sociedade Brasileira de Pediatria (SBP) promoveu a live “Diabetes e Insulinoterapia: o que todo pediatra precisa saber?”, voltada a residentes de Pediatria, integrantes de lig...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
       }
     ],
     "intensiva": [
       {
-        "id": "a13f0e70edf5",
-        "chamada": "Os novos casos de mpox, em alta desde o fim de setembro no país, estão caindo em cinco estados brasileiros, incluindo os dois mais afetados pela doença, São Paulo e Rio de Janei...",
+        "id": "4a8cf0c1fd44",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "399820ca7a5f",
-        "chamada": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas...",
+        "id": "89d31b859e48",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "d5d780556986",
+        "chamada": "Um médico de 35 anos desmaiou enquanto tentava reanimar uma paciente em estado grave, recuperou a consciência poucos instantes depois e voltou imediatamente ao atendimento. O ep...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "60ad15315047",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
         "id": "83e6456a0e71",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "a85cc8e85214",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "df627c6cc730",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "a13f0e70edf5",
-        "8fd08eeb0503",
-        "c87f5b61e9e3",
-        "995006d1c58f"
+        "2cceba9ce30a",
+        "8b91a6c9618c",
+        "bb6adce8e0bc",
+        "355a35abb041"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o cenário nacional"
+          "ideia": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar"
         },
         {
-          "formato": "Reels",
-          "ideia": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades"
+          "formato": "Carrossel",
+          "ideia": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "a13f0e70edf5",
-        "b0502b0f90c7",
-        "c3d865ca7a38",
-        "b8d90f4623ee"
+        "2cceba9ce30a",
+        "bb6adce8e0bc",
+        "844ad7f91995",
+        "1ca13ee48a44"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o cenário nacional"
+          "ideia": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Live da SBP aborda diagnóstico e início da insulinoterapia no diabetes tipo 1"
+          "ideia": "Solidão aumenta risco de infarto, AVC e depressão; saiba como enfrentar"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "a13f0e70edf5",
-        "399820ca7a5f",
-        "8fd08eeb0503",
-        "c87f5b61e9e3"
+        "2cceba9ce30a",
+        "8b91a6c9618c",
+        "355a35abb041",
+        "999cb14a32a9"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o cenário nacional"
+          "ideia": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar"
         },
         {
-          "formato": "Reels",
-          "ideia": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação"
+          "formato": "Carrossel",
+          "ideia": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "a13f0e70edf5",
-        "399820ca7a5f",
-        "83e6456a0e71",
-        "a85cc8e85214"
+        "4a8cf0c1fd44",
+        "89d31b859e48",
+        "d5d780556986",
+        "60ad15315047"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o cenário nacional"
+          "ideia": "Sepse e sinais de alerta: como médicos identificam risco de piora no hospital"
         },
         {
-          "formato": "Reels",
-          "ideia": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação"
+          "formato": "Notícia rápida",
+          "ideia": "Batizado na UTI: bebê internado em hospital de Manaus tem fisioterapeuta como madrinha"
         }
       ],
       "especialidade": "intensiva"

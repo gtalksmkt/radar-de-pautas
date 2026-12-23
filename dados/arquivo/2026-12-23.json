@@ -1,0 +1,641 @@
+{
+  "pauta": {
+    "data": "2026-12-23",
+    "atualizado": "2026-12-23T15:56:56.2766197+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "2cceba9ce30a",
+        "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "8b91a6c9618c",
+        "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "1ca13ee48a44",
+        "chamada": "Anvisa investiga seis casos de gravidez indesejada com uso de canetas Reprodução/TV Globo A Agência Nacional de Vigilância Sanitária (Anvisa) monitora seis notificações de gravi...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "986b5cfccf9b",
+        "chamada": "Crianças diagnosticadas com deformidades graves na coluna vertebral nos primeiros anos de vida podem precisar passar por sucessivas cirurgias ao longo da infância e da adolescên...",
+        "por_que_importa": "",
+        "formato": "Opinião",
+        "gancho": ""
+      },
+      {
+        "id": "2a7c7743161e",
+        "chamada": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I renata.moehlecke Qua, 23/12/2026 - 10:58",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "2cceba9ce30a",
+          "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "8b91a6c9618c",
+          "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "bb6adce8e0bc",
+          "chamada": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "355a35abb041",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "4a8cf0c1fd44",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "2cceba9ce30a",
+          "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "bb6adce8e0bc",
+          "chamada": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "844ad7f91995",
+          "chamada": "Nova determinação da Agência Nacional de Vigilância Sanitária (Anvisa), desta quarta-feira (23), iniciou o recolhimento de lotes de três medicamentos industrializados. No caso d...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "1ca13ee48a44",
+          "chamada": "Anvisa investiga seis casos de gravidez indesejada com uso de canetas Reprodução/TV Globo A Agência Nacional de Vigilância Sanitária (Anvisa) monitora seis notificações de gravi...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "08881c8dfc25",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "2cceba9ce30a",
+          "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "8b91a6c9618c",
+          "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "355a35abb041",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "b0332b089cca",
+          "chamada": "O que diz a ciência sobre as dicas de treino cerebral que prometem prevenir o declínio cognitivo Halfpoint/Shutterstock Andar de costas, escovar os dentes com a mão não dominant...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "c87f5b61e9e3",
+          "chamada": "A apresentadora Sandra Annenberg Divulgação/TV Globo A jornalista Sandra Annenberg revelou nesta terça-feira (22) que passou por uma cirurgia para retirar um tumor ósseo do fêmu...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "4a8cf0c1fd44",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "89d31b859e48",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "d5d780556986",
+          "chamada": "Um médico de 35 anos desmaiou enquanto tentava reanimar uma paciente em estado grave, recuperou a consciência poucos instantes depois e voltou imediatamente ao atendimento. O ep...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "60ad15315047",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "83e6456a0e71",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "2cceba9ce30a",
+          "8b91a6c9618c",
+          "bb6adce8e0bc",
+          "355a35abb041"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "2cceba9ce30a",
+          "bb6adce8e0bc",
+          "844ad7f91995",
+          "1ca13ee48a44"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Solidão aumenta risco de infarto, AVC e depressão; saiba como enfrentar"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "2cceba9ce30a",
+          "8b91a6c9618c",
+          "355a35abb041",
+          "999cb14a32a9"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "4a8cf0c1fd44",
+          "89d31b859e48",
+          "d5d780556986",
+          "60ad15315047"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Sepse e sinais de alerta: como médicos identificam risco de piora no hospital"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Batizado na UTI: bebê internado em hospital de Manaus tem fisioterapeuta como madrinha"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "2cceba9ce30a",
+      "titulo": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar",
+      "resumo": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescência. Ele era um ciclista experiente de estrada, mas aquela era sua primeira vez em uma bicicleta moderna de suspensão total, e aquilo era um pouco inebriante. Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/23/tem-mais-de-40-anos-veja-como-evitar-lesoes-ao-se-exercitar.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T07:00:01.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.0,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "8b91a6c9618c",
+      "titulo": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet",
+      "resumo": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insular do Pacífico, exibe uma saúde observada, em média, aos 65 na população global. Já em San Marino, um pequeno país europeu, esse mesmo perfil de doenças ligadas ao envelhecimento aparece somente aos 77 anos. Essa desigualdade é evidenciada...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/23/envelhecimento-doencas-relacionadas-a-idade-chegam-ate-35-anos-mais-cedo-em-alguns-paises-aponta-estudo-na-lancet.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T14:30:13.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 99.4,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "bb6adce8e0bc",
+      "titulo": "Solidão aumenta risco de infarto, AVC e depressão; saiba como enfrentar",
+      "resumo": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
+      "link": "https://saude.abril.com.br/coluna/check-up-com-sidney-klajner/solidao-risco-infarto-avc-depressao/",
+      "fonte": "Veja Saúde",
+      "fontes": [
+        "Veja Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T12:25:06.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 98.8,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "355a35abb041",
+      "titulo": "Horário de verão não eleva taxas de infarto nem de lesões agudas, aponta estudo",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeGsyOGYtXzRSTDFUOGFaT0w3SnZKSTVVeUprQ3NDYWozcHRMMm4wRjlyN01ybnE2cy1kMmdXSml6Z3pkMExIM2JFaXdoTGc4WkhtTlctZXFEYUtJbXI0QUNpZ0RlMnEybW5pR2k5eTN1ai14UW8yd1MzMVN3VEI4TEhKODVRSGhoOTNnYzA3SDhwdXdhbk5yQlh5Vk1NTFlCRXlmS0NQbUk4Wm9yaVlGRi1R?oc=5",
+      "fonte": "Medscape",
+      "fontes": [
+        "Medscape"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-23T12:38:46.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 98.3,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "999cb14a32a9",
+      "titulo": "Por que algumas pessoas são infiéis mesmo quando estão felizes com seus parceiros? 'Assim é a vida', afirma psicólogo",
+      "resumo": "O padrão recorrente em sua prática levou o psicólogo e psicanalista Lucas Charafeddine Bulamah a examinar a infidelidade mais de perto. Ele encontrou mulheres casadas que, apesar de já frequentarem terapia, buscaram a ajuda de um segundo terapeuta para confessar que traíam seus maridos — algo que tinham muito medo de contar ao primeiro analista. Vício em sexo? Veja os sinais de alerta para identificar comportament...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/23/por-que-algumas-pessoas-sao-infieis-mesmo-quando-estao-felizes-com-seus-parceiros-assim-e-a-vida-afirma-psicologo.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 95.6,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "4a8cf0c1fd44",
+      "titulo": "Sepse e sinais de alerta: como médicos identificam risco de piora no hospital",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT3VLdXNIaUFQSm9NRzZjSzl2NjhoUGc5SFp6UW14ZlMwcmJKZlVlMjdxZ3pZNTdydWFQaUpsOXBYOUl2ZVRVeU9zRzN6a2tFbzZULVZEMFBhZG5uWG1OcWtIMkZzRDlHYS1URTBIYkdPazczSW5nUlMtVW9oVm43YVpSWnBDSTdaSXEwbkdNM2x4aXQ2cWZCOE8yOW5zVnFmMFVWTHdQek4yelJRdkd2Wk1FclQtQQ?oc=5",
+      "fonte": "Folha Desbravador",
+      "fontes": [
+        "Folha Desbravador"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T14:51:48.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 95.4,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "b0332b089cca",
+      "titulo": "O que diz a ciência sobre as dicas de treino cerebral que prometem prevenir o declínio cognitivo",
+      "resumo": "O que diz a ciência sobre as dicas de treino cerebral que prometem prevenir o declínio cognitivo Halfpoint/Shutterstock Andar de costas, escovar os dentes com a mão não dominante e encostar repetidamente o polegar no dedo mínimo estão entre as atividades divulgadas nas redes sociais como formas de proteger o cérebro contra o declínio cognitivo. O apelo é compreensível. A maioria de nós leva uma vida agitada, e a p...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/23/o-que-diz-a-ciencia-sobre-as-dicas-de-treino-cerebral-que-prometem-prevenir-o-declinio-cognitivo.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T07:00:01.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 95.0,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "c87f5b61e9e3",
+      "titulo": "Sandra Annenberg revela que retirou tumor ósseo descoberto após queda; entenda o que é condrossarcoma",
+      "resumo": "A apresentadora Sandra Annenberg Divulgação/TV Globo A jornalista Sandra Annenberg revelou nesta terça-feira (22) que passou por uma cirurgia para retirar um tumor ósseo do fêmur em abril deste ano. O diagnóstico foi de condrossarcoma grau 2, um tipo de câncer que se desenvolve a partir de células produtoras de cartilagem. Em uma publicação nas redes sociais, Sandra contou que a descoberta ocorreu por acaso, depoi...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/22/sandra-annenberg-revela-que-retirou-tumor-osseo-descoberto-apos-queda-entenda-o-que-e-condrossarcoma.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-22T19:16:15.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 94.3,
+      "coletada": "2026-12-22T20:44:57.3212341+00:00"
+    },
+    {
+      "id": "844ad7f91995",
+      "titulo": "Anvisa determina recolhimento de 3 medicamentos e suspende fórmulas manipuladas",
+      "resumo": "Nova determinação da Agência Nacional de Vigilância Sanitária (Anvisa), desta quarta-feira (23), iniciou o recolhimento de lotes de três medicamentos industrializados. No caso dos três, ficam suspensos a comercialização, a distribuição e o uso dos respectivos lotes. Lotes de medicamentos afetados Lote 5198859 do medicamento injetável fosfato dissódico de dexametasona 4,0 mg/mL, fabricado pelo Laboratório Teuto Bra...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/23/anvisa-determina-recolhimento-de-3-medicamentos-e-suspende-comercializacao-de-formulas-manipuladas.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T12:30:22.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 94.3,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "1ca13ee48a44",
+      "titulo": "Anvisa monitora seis casos de gravidez em mulheres que usavam canetas emagrecedoras; saiba o que fazer se você usa",
+      "resumo": "Anvisa investiga seis casos de gravidez indesejada com uso de canetas Reprodução/TV Globo A Agência Nacional de Vigilância Sanitária (Anvisa) monitora seis notificações de gravidez em mulheres que usavam canetas emagrecedoras. Todas foram registradas em São Paulo, e parte delas descreve gestações ocorridas apesar do uso de anticoncepcional. Os dados estão no painel de farmacovigilância da agência, que reúne relato...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/23/anvisa-monitora-gravidez-de-seis-mulheres-que-usavam-canetas-emagrecedoras-saiba-o-que-fazer-se-voce-usa.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T11:26:18.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 93.2,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "08881c8dfc25",
+      "titulo": "Bebê de 11 meses é encaminhado para abrigo após atendimento na UPA - Clic Folha da Manhã - Passos MG",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFRFNmoyOXpuRy0yazE1SU1xNmNSLTEzdEs3VzhhZ21keHdhMWVvdVY3RmVVOTZzYUpIcHM3TlhaWHV6eUY1RWlfTFAyRGRMaFlIWGVkNXlmTTJNamM2b2xaWHY2TVBNOTRaaFljUEgtaGVEbk93czdYVF91YS10bExxSlRoREpLMW9YN2prQjVodDl4blBz?oc=5",
+      "fonte": "Folha da Manhã - Passos MG",
+      "fontes": [
+        "Folha da Manhã - Passos MG"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T11:40:36.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.8,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "986b5cfccf9b",
+      "titulo": "Novas técnicas cirúrgicas podem reduzir operações em crianças com deformidades na coluna",
+      "resumo": "Crianças diagnosticadas com deformidades graves na coluna vertebral nos primeiros anos de vida podem precisar passar por sucessivas cirurgias ao longo da infância e da adolescência. Avanços nas técnicas cirúrgicas, entretanto, permitem reduzir o número de intervenções em determinados pacientes, acompanhar o crescimento infantil e preservar a mobilidade da coluna. Uma das principais inovações está […] The post Nova...",
+      "link": "https://medicinasa.com.br/tecnicas-cirurgicas-coluna/",
+      "fonte": "Medicina S/A",
+      "fontes": [
+        "Medicina S/A"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T08:07:52.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Opinião",
+      "pontos": 91.6,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "2a7c7743161e",
+      "titulo": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I",
+      "resumo": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I renata.moehlecke Qua, 23/12/2026 - 10:58",
+      "link": "https://agencia.fiocruz.br/fiocruz-e-universidade-de-aveiro-renovam-cooperacao-em-cti",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-23T13:58:05.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.9,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "89d31b859e48",
+      "titulo": "Batizado na UTI: bebê internado em hospital de Manaus tem fisioterapeuta como madrinha",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeU9EcjdZVTYxS2xqQXN0dWtnNkg5V3ZOang5OFVmUEhpUV9IaTdRNXhJTlJUaHBZNFlEdUdzT3BhaWI3NTdTQ2p5ZzVHcGpyaWE2enk1MHp0d2tGZnZzN3FhaHpTOGpPX2VvcUt3UTQ3dDRPaXk2ellhT3YwQ1pubUlGUzd6MVh2Nzd3WjRXaF9tdWlZRGpqd0pPeEJhWGtOVlZ3VzN1eVYxazlrS0RmUWVRMnJEbFdNdWRyVGVSeEQtdlBJc2xRSEtDTGFwNXlIVmdLeGUwYzA1QnfSAeoBQVVfeXFMTldkekY1Nk5raUc4dFdzUDRuN2xrRkxoNWJZZ0RScWwwRlpfcU56LU9mTjYzYmd5YjZTUHBwMW1sTnNLWVlCU2N3Qkh6OVNUZk1GQlJQeHptMEZHQ25rOGVwclM1NUtPdS0ya1U2dTdDYUFMQWlYZkQ0OXNpZWZIZG9IaGg3bDdxLTBLZEt5NGZNeG43VUgzcndDaWpIVDNnX0pYVnp3bEo1RXdVcDFXRzhLejAzQ2xfekxETWhBUHFXVHJsb1IzTldTT1lFdzN5Zlg5MUp2TGthcTdkNGVCRWNSc2hiRmdwaE9n?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T12:16:56.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 89.8,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "d5d780556986",
+      "titulo": "Médico desmaia durante reanimação de paciente, recupera a consciência e volta ao atendimento no Cazaquistão; vídeo",
+      "resumo": "Um médico de 35 anos desmaiou enquanto tentava reanimar uma paciente em estado grave, recuperou a consciência poucos instantes depois e voltou imediatamente ao atendimento. O episódio inusitado aconteceu na unidade de terapia intensiva do hospital distrital de Tarbagatai, na aldeia de Akzhar, no leste do Cazaquistão. Mpox: casos caem em 5 estados, incluindo SP e RJ, diz Ministério da Saúde; veja o cenário nacional...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/23/medico-desmaia-durante-reanimacao-de-paciente-recupera-a-consciencia-e-volta-ao-atendimento-no-cazaquistao-video.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T12:27:21.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 86.3,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "60ad15315047",
+      "titulo": "Bebê que tirou milho do pulmão brinca em hospital de SC após deixar UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3BmdEFLeUt6NmoxTGlRQ0hlYWZxajFERkVEWnBySWlVenNlSHRPWnlxNk5IRi1EOUMzT3FRUVdnTE5vZEZFUEZPVjJhNjRfdlF0UGhXQXM0cXB0bTJzb3duUnVRbkVQVmVBRUE5MDJ2UDhvTjRQWk1ZTWVHemo4VVhzMktJdXlUeElnWVNrSFllcmFwREpDMG5WNWg4WnlEdVp3UGtRbnBfZFE1TzVSTUtVOU04bVl5M3ZweUpBWmNqSHh4YllSbGp5NHpPTVpaQklkNmhvOFZZYWNEaFdpOFpaTHQ?oc=5",
+      "fonte": "UOL Notícias",
+      "fontes": [
+        "UOL Notícias"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-22T21:10:44.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 81.4,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "83e6456a0e71",
+      "titulo": "Renato Albani atualiza estado de saúde da filha prematura internada na UTI neonatal",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOd1h2MjBJcklDSGxnMmplTjg4VTMtNHZuRGNUWUtEU3JtTDNEQnN0NnZtb0hLOUliZmkyNjFsaGlpb0JFeWF0Zk0wcWFTOUZnODFkSWg0M3ZTblIxejNFQ0h5OVk3VmtOcXZiZ0hsRE5JU1B4U3lQNHJ4SFhQX0E5QzlZYzVlbzFyamZ3T3dvSnFsMHZOekV4dXhmM01LWndFWFJEZ25RU29PRVdzVWxSdG1MY1JfRTJXLTRoZ0R2MjQxVWpNX2IzektpUjNzTHk3N083bjl1S0JyNlJOWTM4NS0xV1FuWlJvTzZEaGdDWGVJUC14OXg4LWduYW5VUQ?oc=5",
+      "fonte": "Terra",
+      "fontes": [
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-22T19:53:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 80.9,
+      "coletada": "2026-12-22T20:44:57.3212341+00:00"
+    }
+  ]
+}
