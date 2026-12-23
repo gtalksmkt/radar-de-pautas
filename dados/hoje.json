@@ -1,12 +1,19 @@
 {
   "data": "2026-12-23",
-  "atualizado": "2026-12-23T15:56:56.2766197+00:00",
+  "atualizado": "2026-12-23T20:31:19.6271737+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "2cceba9ce30a",
-      "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
+      "id": "5fb6760ed78d",
+      "chamada": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender a...",
+      "por_que_importa": "",
+      "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "d4f355c6ba9c",
+      "chamada": "Reprodução Os casos de Mpox no Brasil estão em tendência de queda em cinco estados com mais registros da doença, mas há um alerta para o surgimento e crescimento de notificações...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
@@ -19,36 +26,22 @@
       "gancho": ""
     },
     {
-      "id": "1ca13ee48a44",
-      "chamada": "Anvisa investiga seis casos de gravidez indesejada com uso de canetas Reprodução/TV Globo A Agência Nacional de Vigilância Sanitária (Anvisa) monitora seis notificações de gravi...",
-      "por_que_importa": "",
-      "formato": "Reels",
-      "gancho": ""
-    },
-    {
-      "id": "986b5cfccf9b",
-      "chamada": "Crianças diagnosticadas com deformidades graves na coluna vertebral nos primeiros anos de vida podem precisar passar por sucessivas cirurgias ao longo da infância e da adolescên...",
-      "por_que_importa": "",
-      "formato": "Opinião",
-      "gancho": ""
-    },
-    {
-      "id": "2a7c7743161e",
-      "chamada": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I renata.moehlecke Qua, 23/12/2026 - 10:58",
+      "id": "bb6adce8e0bc",
+      "chamada": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
       "por_que_importa": "",
       "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "6956492c6484",
+      "chamada": "A Sociedade Mineira de Pediatria (SMP) tem uma nova diretoria. A dra. Gabriela Araújo Costa tomou posse como presidente da entidade para o biênio 2027-2028 na noite de sexta-fei...",
+      "por_que_importa": "",
+      "formato": "Debate",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
-      {
-        "id": "2cceba9ce30a",
-        "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
       {
         "id": "8b91a6c9618c",
         "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
@@ -71,26 +64,47 @@
         "gancho": ""
       },
       {
-        "id": "4a8cf0c1fd44",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      }
-    ],
-    "pediatria": [
-      {
-        "id": "2cceba9ce30a",
-        "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
+        "id": "a5421ce9b963",
+        "chamada": "Primeiro-vice-presidente e premiê, Luis Galarreta representará o Peru no encontro do Escudo das Américas, na Flórida",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
+        "id": "ea9841632daf",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "pediatria": [
+      {
         "id": "bb6adce8e0bc",
         "chamada": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
         "por_que_importa": "",
         "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "6956492c6484",
+        "chamada": "A Sociedade Mineira de Pediatria (SMP) tem uma nova diretoria. A dra. Gabriela Araújo Costa tomou posse como presidente da entidade para o biênio 2027-2028 na noite de sexta-fei...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "b1e0a0e3d8a1",
+        "chamada": "O Congresso Nacional promulgou nesta quarta-feira (23) a derrubada de uma resolução do Ministério de Direitos Humanos sobre o atendimento humanizado a menores vítimas de violênc...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "2cceba9ce30a",
+        "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
+        "por_que_importa": "",
+        "formato": "Reels",
         "gancho": ""
       },
       {
@@ -99,26 +113,19 @@
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
-      },
-      {
-        "id": "1ca13ee48a44",
-        "chamada": "Anvisa investiga seis casos de gravidez indesejada com uso de canetas Reprodução/TV Globo A Agência Nacional de Vigilância Sanitária (Anvisa) monitora seis notificações de gravi...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "08881c8dfc25",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
       }
     ],
     "clinica": [
       {
-        "id": "2cceba9ce30a",
-        "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
+        "id": "5fb6760ed78d",
+        "chamada": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender a...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "d4f355c6ba9c",
+        "chamada": "Reprodução Os casos de Mpox no Brasil estão em tendência de queda em cinco estados com mais registros da doença, mas há um alerta para o surgimento e crescimento de notificações...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -138,21 +145,28 @@
         "gancho": ""
       },
       {
-        "id": "b0332b089cca",
-        "chamada": "O que diz a ciência sobre as dicas de treino cerebral que prometem prevenir o declínio cognitivo Halfpoint/Shutterstock Andar de costas, escovar os dentes com a mão não dominant...",
+        "id": "0e82a302438a",
+        "chamada": "Covid-19: linhagem PJ.2.1 do Sars-Cov-2 se espalha para todas as regiões do Brasil renata.moehlecke Qua, 23/12/2026 - 11:10",
         "por_que_importa": "",
         "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "c87f5b61e9e3",
-        "chamada": "A apresentadora Sandra Annenberg Divulgação/TV Globo A jornalista Sandra Annenberg revelou nesta terça-feira (22) que passou por uma cirurgia para retirar um tumor ósseo do fêmu...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
         "gancho": ""
       }
     ],
     "intensiva": [
+      {
+        "id": "d4f355c6ba9c",
+        "chamada": "Reprodução Os casos de Mpox no Brasil estão em tendência de queda em cinco estados com mais registros da doença, mas há um alerta para o surgimento e crescimento de notificações...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "ea9841632daf",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
       {
         "id": "4a8cf0c1fd44",
         "chamada": "",
@@ -161,31 +175,17 @@
         "gancho": ""
       },
       {
-        "id": "89d31b859e48",
+        "id": "6664d19b9669",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "d5d780556986",
-        "chamada": "Um médico de 35 anos desmaiou enquanto tentava reanimar uma paciente em estado grave, recuperou a consciência poucos instantes depois e voltou imediatamente ao atendimento. O ep...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "60ad15315047",
+        "id": "1de30890a91f",
         "chamada": "",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "83e6456a0e71",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Carrossel",
         "gancho": ""
       }
     ]
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "2cceba9ce30a",
         "8b91a6c9618c",
         "bb6adce8e0bc",
-        "355a35abb041"
+        "355a35abb041",
+        "a5421ce9b963"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar"
-        },
-        {
           "formato": "Carrossel",
           "ideia": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet"
+        },
+        {
+          "formato": "Notícia rápida",
+          "ideia": "Solidão aumenta risco de infarto, AVC e depressão; saiba como enfrentar"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "2cceba9ce30a",
         "bb6adce8e0bc",
-        "844ad7f91995",
-        "1ca13ee48a44"
+        "6956492c6484",
+        "b1e0a0e3d8a1",
+        "2cceba9ce30a"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar"
-        },
-        {
           "formato": "Notícia rápida",
           "ideia": "Solidão aumenta risco de infarto, AVC e depressão; saiba como enfrentar"
+        },
+        {
+          "formato": "Debate",
+          "ideia": "Dra. Gabriela Araújo Costa assume a presidência da SMP com chamado ao encantamento e à coragem"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "2cceba9ce30a",
+        "5fb6760ed78d",
+        "d4f355c6ba9c",
         "8b91a6c9618c",
-        "355a35abb041",
-        "999cb14a32a9"
+        "355a35abb041"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Tem mais de 40 anos? Veja como evitar lesões ao se exercitar"
+          "formato": "Notícia rápida",
+          "ideia": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet"
+          "formato": "Reels",
+          "ideia": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "d4f355c6ba9c",
+        "ea9841632daf",
         "4a8cf0c1fd44",
-        "89d31b859e48",
-        "d5d780556986",
-        "60ad15315047"
+        "6664d19b9669"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Sepse e sinais de alerta: como médicos identificam risco de piora no hospital"
+          "ideia": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Batizado na UTI: bebê internado em hospital de Manaus tem fisioterapeuta como madrinha"
+          "ideia": "Com UTI operando no dobro da capacidade, HPS restringe internações de queimados; veja orientações"
         }
       ],
       "especialidade": "intensiva"
