@@ -1,58 +1,65 @@
 {
   "pauta": {
     "data": "2026-12-24",
-    "atualizado": "2026-12-24T15:52:04.6948182+00:00",
+    "atualizado": "2026-12-24T20:31:40.8509571+00:00",
     "curadoria": "regras",
     "curadoria_especialidades": "regras",
     "destaques": [
       {
-        "id": "91c65652c384",
-        "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+        "id": "83f8b23dd61e",
+        "chamada": "Nesta semana, o Ministério da Saúde se reuniu com diferentes setores para reforçar ações de prevenção à mpox no Brasil, que incluem mensagens no aplicativo de encontros Grindr e...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "3b2fbef039e7",
-        "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+        "id": "58baab873bec",
+        "chamada": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com meno...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "5fb6760ed78d",
-        "chamada": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender a...",
+        "id": "4d6de05f8ff8",
+        "chamada": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser be...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "77cae7b2c384",
-        "chamada": "Congresso sustou resolução que orientava o atendimento a crianças e adolescentes vítimas de violência sexual; hipóteses de aborto legal não foram alteradas",
+        "id": "04ce1517019b",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou...",
         "por_que_importa": "",
-        "formato": "Debate",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "7367641585b0",
-        "chamada": "Nova nota técnica substitui a de 2022, prevê notificação em até 24 horas e recomenda a suspensão de visitas; Brasil soma 3.408 casos e seis mortes em 2026",
+        "id": "6359fe6fd3f0",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "por_especialidade": {
       "emergencia": [
         {
-          "id": "91c65652c384",
-          "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+          "id": "83f8b23dd61e",
+          "chamada": "Nesta semana, o Ministério da Saúde se reuniu com diferentes setores para reforçar ações de prevenção à mpox no Brasil, que incluem mensagens no aplicativo de encontros Grindr e...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
         },
         {
-          "id": "3b2fbef039e7",
-          "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+          "id": "6359fe6fd3f0",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "add81b87254a",
+          "chamada": "A insolação pode levar a sintomas como dor de cabeça, tontura, desidratação e até morte. Saiba como evitá-la. The post Insolação pode ser grave. Veja como tratá-la e evitá-la fi...",
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
@@ -65,31 +72,24 @@
           "gancho": ""
         },
         {
-          "id": "22acfa1e6231",
-          "chamada": "",
+          "id": "91c65652c384",
+          "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
           "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "b7e3462f11d5",
-          "chamada": "Anvisa recomenda atenção à validade dos produtos, à higienização dos alimentos e ao tempo de exposição dos pratos fora da geladeira",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
+          "formato": "Reels",
           "gancho": ""
         }
       ],
       "pediatria": [
         {
-          "id": "91c65652c384",
-          "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+          "id": "83f8b23dd61e",
+          "chamada": "Nesta semana, o Ministério da Saúde se reuniu com diferentes setores para reforçar ações de prevenção à mpox no Brasil, que incluem mensagens no aplicativo de encontros Grindr e...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
         },
         {
-          "id": "3b2fbef039e7",
-          "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+          "id": "58baab873bec",
+          "chamada": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com meno...",
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
@@ -99,6 +99,13 @@
           "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
           "por_que_importa": "",
           "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4eb582d6c444",
+          "chamada": "A nova linhagem PJ.2.1 do vírus Sars-CoV-2, causador da Covid-19, já se espalhou para todas as regiões do Brasil e passou a ser a predominante no país, mostra um levantamento In...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
           "gancho": ""
         },
         {
@@ -107,47 +114,40 @@
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
-        },
-        {
-          "id": "77cae7b2c384",
-          "chamada": "Congresso sustou resolução que orientava o atendimento a crianças e adolescentes vítimas de violência sexual; hipóteses de aborto legal não foram alteradas",
-          "por_que_importa": "",
-          "formato": "Debate",
-          "gancho": ""
         }
       ],
       "clinica": [
         {
-          "id": "91c65652c384",
-          "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+          "id": "83f8b23dd61e",
+          "chamada": "Nesta semana, o Ministério da Saúde se reuniu com diferentes setores para reforçar ações de prevenção à mpox no Brasil, que incluem mensagens no aplicativo de encontros Grindr e...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
         },
         {
-          "id": "3b2fbef039e7",
-          "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+          "id": "58baab873bec",
+          "chamada": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com meno...",
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
         },
         {
-          "id": "d53dea3d83b8",
-          "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "5fb6760ed78d",
-          "chamada": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender a...",
+          "id": "4d6de05f8ff8",
+          "chamada": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser be...",
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
         },
         {
-          "id": "1e5936190577",
-          "chamada": "Diretrizes da Associação Brasileira de Medicina do Tráfego (Abramet) apontam que a sonolência e a fadiga ao volante estão associadas a até 42% dos acidentes viários no país",
+          "id": "04ce1517019b",
+          "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "4eb582d6c444",
+          "chamada": "A nova linhagem PJ.2.1 do vírus Sars-CoV-2, causador da Covid-19, já se espalhou para todas as regiões do Brasil e passou a ser a predominante no país, mostra um levantamento In...",
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
@@ -155,10 +155,17 @@
       ],
       "intensiva": [
         {
-          "id": "91c65652c384",
-          "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+          "id": "6359fe6fd3f0",
+          "chamada": "",
           "por_que_importa": "",
-          "formato": "Reels",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "ec56e22f46c3",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
           "gancho": ""
         },
         {
@@ -181,13 +188,6 @@
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
-        },
-        {
-          "id": "6664d19b9669",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
         }
       ]
     },
@@ -196,19 +196,19 @@
         "tema": "Medicina de emergência",
         "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "91c65652c384",
-          "3b2fbef039e7",
-          "d53dea3d83b8",
-          "d246176eaeeb"
+          "83f8b23dd61e",
+          "6359fe6fd3f0",
+          "add81b87254a",
+          "d53dea3d83b8"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
+            "ideia": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros"
           },
           {
             "formato": "Notícia rápida",
-            "ideia": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro"
+            "ideia": "Mulher queimada pelo ex no Acre é extubada, mas segue na UTI; suspeito ainda está foragido"
           }
         ],
         "especialidade": "emergencia"
@@ -217,19 +217,19 @@
         "tema": "Pediatria",
         "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "91c65652c384",
-          "3b2fbef039e7",
+          "83f8b23dd61e",
+          "58baab873bec",
           "d53dea3d83b8",
           "4eb582d6c444"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
+            "ideia": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros"
           },
           {
             "formato": "Notícia rápida",
-            "ideia": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro"
+            "ideia": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia"
           }
         ],
         "especialidade": "pediatria"
@@ -238,19 +238,19 @@
         "tema": "Clínica médica",
         "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "91c65652c384",
-          "3b2fbef039e7",
-          "d53dea3d83b8",
-          "d246176eaeeb"
+          "83f8b23dd61e",
+          "58baab873bec",
+          "4d6de05f8ff8",
+          "04ce1517019b"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
+            "ideia": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros"
           },
           {
             "formato": "Notícia rápida",
-            "ideia": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro"
+            "ideia": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia"
           }
         ],
         "especialidade": "clinica"
@@ -259,19 +259,19 @@
         "tema": "Medicina intensiva",
         "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "91c65652c384",
+          "6359fe6fd3f0",
+          "ec56e22f46c3",
           "57e0ec8681ad",
-          "ea9841632daf",
-          "4a8cf0c1fd44"
+          "ea9841632daf"
         ],
         "ideias": [
           {
-            "formato": "Reels",
-            "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
+            "formato": "Notícia rápida",
+            "ideia": "Mulher queimada pelo ex no Acre é extubada, mas segue na UTI; suspeito ainda está foragido"
           },
           {
             "formato": "Notícia rápida",
-            "ideia": "Internado, José Sarney passa por novo procedimento na UTI"
+            "ideia": "José Sarney apresenta melhora após drenagem torácica em São Paulo"
           }
         ],
         "especialidade": "intensiva"
@@ -280,49 +280,132 @@
   },
   "noticias": [
     {
-      "id": "91c65652c384",
-      "titulo": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência",
-      "resumo": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também existe um risco à saúde relacionado à manipulação, ao preparo, ao armazenamento e ao transporte inadequados dos alimentos, situações que podem favorecer o surgimento de infecções e intoxicações gastrointestinais. Ceias de fim de ano: Veja p...",
-      "link": "https://oglobo.globo.com/saude/noticia/2026/12/24/intoxicacoes-alimentares-no-natal-os-erros-que-podem-levar-uma-familia-a-emergencia.ghtml",
+      "id": "83f8b23dd61e",
+      "titulo": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros",
+      "resumo": "Nesta semana, o Ministério da Saúde se reuniu com diferentes setores para reforçar ações de prevenção à mpox no Brasil, que incluem mensagens no aplicativo de encontros Grindr e medidas em aeroportos. O país vive uma alta de casos da doença desde o fim de setembro, tendo ultrapassado a marca de três mil infecções em 2026. No entanto, de acordo com a pasta, a tendência tem sido de queda nas últimas semanas. Veja o...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/24/mpox-ministerio-da-saude-articula-acoes-com-anvisa-aeroportos-e-aplicativo-de-encontros.ghtml",
       "fonte": "O Globo",
       "fontes": [
-        "O Globo"
+        "O Globo",
+        "UOL Notícias"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-24T15:27:37.0000000+00:00",
+      "data": "2026-12-24T18:17:22.0000000+00:00",
       "tags": [
         "emergencia",
         "pediatria",
         "clinica",
-        "intensiva",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 114.0,
-      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+      "pontos": 110.9,
+      "coletada": "2026-12-24T20:31:40.8509571+00:00"
     },
     {
-      "id": "3b2fbef039e7",
-      "titulo": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro",
-      "resumo": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagens bonitas, frases curtas ou mensagens originais para WhatsApp, Facebook , Instagram ou cartões , compartilhamos mais de 100 mensagens prontas para copiar, divididas em três grupos: mensagens curtas para as redes sociais, mensagens para pess...",
-      "link": "https://oglobo.globo.com/saude/noticia/2026/12/24/natal-de-2026-100-frases-curtas-para-compartilhar-na-vespera-das-festas-e-no-dia-25-de-dezembro.ghtml",
-      "fonte": "O Globo",
+      "id": "58baab873bec",
+      "titulo": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia",
+      "resumo": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença. A autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram e...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
+      "fonte": "Agência Brasil · Saúde",
       "fontes": [
-        "O Globo"
+        "Agência Brasil · Saúde",
+        "SBT News"
       ],
-      "nivel": 2,
+      "nivel": 1,
       "pais": "BR",
-      "data": "2026-12-24T12:23:11.0000000+00:00",
+      "data": "2026-12-24T14:17:12.0000000+00:00",
       "tags": [
-        "emergencia",
         "pediatria",
         "clinica",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 104.3,
+      "pontos": 105.7,
       "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "4d6de05f8ff8",
+      "titulo": "Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano",
+      "resumo": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser bem diferente. Leia mais (12/24/2026 - 16h00)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/natal-sem-apetite-como-canetas-emagrecedoras-mudaram-as-ceias-de-fim-de-ano.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde",
+        "G1",
+        "BBC News Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T19:00:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 100.9,
+      "coletada": "2026-12-24T20:31:40.8509571+00:00"
+    },
+    {
+      "id": "04ce1517019b",
+      "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou já distribuídos para venda. Motivadas por irregularidades sanitárias e de rotulagem, as medidas preventivas constam de três resoluções da Gerência-Geral de Inspeção e Fiscalização Sanitária, publicadas no Diário Oficial da União desta quint...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-24T18:32:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 95.9,
+      "coletada": "2026-12-24T20:31:40.8509571+00:00"
+    },
+    {
+      "id": "6359fe6fd3f0",
+      "titulo": "Mulher queimada pelo ex no Acre é extubada, mas segue na UTI; suspeito ainda está foragido",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQemJ5MUNPdERoRmEwSDJBV3p0NGdBeGRMWkUxY3N6LW83cUxqTThEY21HVHVoTFY5ZGZXTDNPX2VzNG5mWmNUM2lXSzNNRUlON1ZJaXlKUjhnQzBLdWpfZm5hTUtVT0xFVlB0M20wTkYzN0NhQXN4RkkwcVFXc1dZZENHNmhIRHU1Y2c4cGlMSllFNnM0OTN0QWtDdHlqM29iVGR1alBmbTVKMUdvQS1YdDNYUmFVZGc4eHlZMzZHVE5HQ3F4dUozdWxKWlJZTXU5SkJQY0RaS0Vjd9IB6AFBVV95cUxQcElXejN3OFBPOGxydUUtRlJwNmQtWnV3bS1EN2tLTFFDYUVaaWstNFdiSWo5bkkwMjlIVlZjYUZwNjdjMF9zMXdZRm54cm1HNVBsTGpkZlRQbFR2TmUxUUlrTXZvTlFyWXVEU203S3plUFZqSEZnZGJjWHR4QWZiMnB3MEV2cHJNNjVLaXB1bG5nVDhzZnNEblU2VzBTV1E4N2ZWaWRoaENBMmQ4RVo3Y2hnbDczN2VGSFdIQjA2RUxabUhEQlp1eW9jcGFRNTNWT3lJOGlfU1A0YTFiZkt1SzhFN2dTZ3Vu?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T18:55:55.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 94.9,
+      "coletada": "2026-12-24T20:31:40.8509571+00:00"
+    },
+    {
+      "id": "add81b87254a",
+      "titulo": "Insolação pode ser grave. Veja como tratá-la e evitá-la",
+      "resumo": "A insolação pode levar a sintomas como dor de cabeça, tontura, desidratação e até morte. Saiba como evitá-la. The post Insolação pode ser grave. Veja como tratá-la e evitá-la first appeared on Portal Drauzio Varella .",
+      "link": "https://drauziovarella.uol.com.br/clinica-geral/insolacao-pode-ser-grave-veja-como-trata-la-e-evita-la/",
+      "fonte": "Portal Drauzio Varella",
+      "fontes": [
+        "Portal Drauzio Varella"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T18:00:34.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 93.3,
+      "coletada": "2026-12-24T20:31:40.8509571+00:00"
     },
     {
       "id": "d53dea3d83b8",
@@ -339,32 +422,30 @@
       "tags": [
         "emergencia",
         "pediatria",
-        "clinica",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 101.0,
+      "pontos": 93.2,
       "coletada": "2026-12-24T15:52:04.6948182+00:00"
     },
     {
-      "id": "d246176eaeeb",
-      "titulo": "Solidão: especialista aponta 5 maneiras de lidar com esse sentimento que cresce na época do Natal",
-      "resumo": "O Natal costuma ser considerado uma época de conexão, aconchego e pertencimento. Pelo menos, essa é a ideia que se tem. Mas, para muitas pessoas, a realidade é bem diferente: isoladora, carregada de emoção e repleta de comparações dolorosas. Quer você esteja passando o Natal sozinho, lidando com o luto ou simplesmente não se sentindo no clima festivo, pode parecer que você se desconectou do resto do mundo. No enta...",
-      "link": "https://oglobo.globo.com/saude/noticia/2026/12/24/solidao-especialista-aponta-5-maneiras-de-lidar-com-esse-sentimento-que-cresce-na-epoca-do-natal.ghtml",
+      "id": "91c65652c384",
+      "titulo": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência",
+      "resumo": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também existe um risco à saúde relacionado à manipulação, ao preparo, ao armazenamento e ao transporte inadequados dos alimentos, situações que podem favorecer o surgimento de infecções e intoxicações gastrointestinais. Ceias de fim de ano: Veja p...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/24/intoxicacoes-alimentares-no-natal-os-erros-que-podem-levar-uma-familia-a-emergencia.ghtml",
       "fonte": "O Globo",
       "fontes": [
         "O Globo"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-24T07:30:00.0000000+00:00",
+      "data": "2026-12-24T15:27:37.0000000+00:00",
       "tags": [
         "emergencia",
-        "clinica",
         "geral"
       ],
-      "formato": "Notícia rápida",
-      "pontos": 95.6,
+      "formato": "Reels",
+      "pontos": 92.2,
       "coletada": "2026-12-24T15:52:04.6948182+00:00"
     },
     {
@@ -385,7 +466,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 94.3,
+      "pontos": 92.1,
       "coletada": "2026-12-24T15:52:04.6948182+00:00"
     },
     {
@@ -406,110 +487,28 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 93.4,
+      "pontos": 91.2,
       "coletada": "2026-12-24T15:52:04.6948182+00:00"
     },
     {
-      "id": "b7e3462f11d5",
-      "titulo": "Ceia de Natal exige cuidados com armazenamento e preparo para evitar intoxicação alimentar; veja orientações",
-      "resumo": "Anvisa recomenda atenção à validade dos produtos, à higienização dos alimentos e ao tempo de exposição dos pratos fora da geladeira",
-      "link": "https://www.cnnbrasil.com.br/saude/ceia-de-natal-exige-cuidados-com-armazenamento-e-preparo-para-evitar-intoxicacao-alimentar-veja-orientacoes/",
-      "fonte": "CNN Brasil",
+      "id": "ec56e22f46c3",
+      "titulo": "José Sarney apresenta melhora após drenagem torácica em São Paulo",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejhIb25CSW9mV3oyQ29lX1NicjNMRHBOVFpFblNGUnRyTl9RRktKSTByMUNoY1RlckNYeTJEelhVM3JkTFR6NS01VXBUQjgwTGRFbU5pc0l0X0Vhei05TERHamd6ZElUcUNMblczUW01RlRRNVBMZG5Db1pDQzlkelc4ZlBWOVRHVmpxMmZFM1M5X1hEX2RmOVBnc3BLVTdKV08xdkxING1IaXBNaEMyeE4wVUxGQTA?oc=5",
+      "fonte": "Correio do Povo Penedo",
       "fontes": [
-        "CNN Brasil"
+        "Correio do Povo Penedo"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-24T10:46:19.0000000+00:00",
+      "data": "2026-12-24T17:35:03.0000000+00:00",
       "tags": [
-        "emergencia",
+        "intensiva",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 92.2,
-      "coletada": "2026-12-24T15:52:04.6948182+00:00"
-    },
-    {
-      "id": "5fb6760ed78d",
-      "titulo": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
-      "resumo": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender aproximadamente 10 mil pacientes que tratam cinco tipos de câncer. A estimativa foi anunciada, nesta quarta-feira (23), pelo ministro da Saúde, Alexandre Padilha. Notícias relacionadas: Saúde abre consulta pública sobre inclusão de remédio c...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde",
-        "Agência Brasil"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-23T19:55:00.0000000+00:00",
-      "tags": [
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 91.9,
-      "coletada": "2026-12-23T20:31:19.6271737+00:00"
-    },
-    {
-      "id": "1e5936190577",
-      "titulo": "Viagem longa: veja quando parar e como evitar o cansaço ao volante",
-      "resumo": "Diretrizes da Associação Brasileira de Medicina do Tráfego (Abramet) apontam que a sonolência e a fadiga ao volante estão associadas a até 42% dos acidentes viários no país",
-      "link": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7559122-viagem-longa-veja-quando-parar-e-como-evitar-o-cansaco-ao-volante.html",
-      "fonte": "Correio Braziliense",
-      "fontes": [
-        "Correio Braziliense"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-23T22:45:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 90.6,
-      "coletada": "2026-12-24T15:52:04.6948182+00:00"
-    },
-    {
-      "id": "77cae7b2c384",
-      "titulo": "Suspensão de norma sobre aborto legal gera insegurança, diz advogada; entenda o que muda na prática",
-      "resumo": "Congresso sustou resolução que orientava o atendimento a crianças e adolescentes vítimas de violência sexual; hipóteses de aborto legal não foram alteradas",
-      "link": "https://www.cnnbrasil.com.br/nacional/brasil/suspensao-de-norma-sobre-aborto-legal-gera-inseguranca-diz-advogada-entenda-o-que-muda-na-pratica/",
-      "fonte": "CNN Brasil",
-      "fontes": [
-        "CNN Brasil"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-24T14:15:27.0000000+00:00",
-      "tags": [
-        "pediatria",
-        "geral"
-      ],
-      "formato": "Debate",
-      "pontos": 89.9,
-      "coletada": "2026-12-24T15:52:04.6948182+00:00"
-    },
-    {
-      "id": "7367641585b0",
-      "titulo": "Mpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame",
-      "resumo": "Nova nota técnica substitui a de 2022, prevê notificação em até 24 horas e recomenda a suspensão de visitas; Brasil soma 3.408 casos e seis mortes em 2026",
-      "link": "https://www.cnnbrasil.com.br/saude/mpox-anvisa-atualiza-orientacoes-para-hospitais-e-postos-e-recomenda-isolar-suspeitos-antes-mesmo-do-resultado-do-exame/",
-      "fonte": "CNN Brasil",
-      "fontes": [
-        "CNN Brasil"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-24T15:10:08.0000000+00:00",
-      "tags": [
-        "clinica",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 89.4,
-      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+      "pontos": 84.3,
+      "coletada": "2026-12-24T20:31:40.8509571+00:00"
     },
     {
       "id": "57e0ec8681ad",
@@ -528,7 +527,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 84.9,
+      "pontos": 82.7,
       "coletada": "2026-12-24T15:52:04.6948182+00:00"
     },
     {
@@ -549,7 +548,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 84.3,
+      "pontos": 81.6,
       "coletada": "2026-12-23T20:31:19.6271737+00:00"
     },
     {
@@ -570,28 +569,8 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 82.1,
+      "pontos": 79.3,
       "coletada": "2026-12-23T15:56:56.2766197+00:00"
-    },
-    {
-      "id": "6664d19b9669",
-      "titulo": "Traqueostomia percutânea versus cirúrgica: o que muda nos desfechos clínicos?",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNURDcnZkLTExRUMwV2UtOTd5bUxMNkV5cnpyNUYxQTkwMkl6dG1CbFlTOGJZQjI4TzMySmpTS0RBZ3JTQnFUMWJVNTBZTHRONVpNWUdadXpJTTgxZnJrZ0t3TERESFBLYzBtMUY1NXV3YWU4a0dzWGNwTWNBMnZkanozRWVrZHhfWWkzdUswcXVNT2VRTERKV0h4LWdqaUZOSUhEUFFwY1lfZ29VSEZZNXBzMEwyRVdoQXFBUQ?oc=5",
-      "fonte": "Afya",
-      "fontes": [
-        "Afya"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-23T18:31:00.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 81.3,
-      "coletada": "2026-12-23T20:31:19.6271737+00:00"
     }
   ]
 }
