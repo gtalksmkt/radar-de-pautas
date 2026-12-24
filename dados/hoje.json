@@ -1,9 +1,23 @@
 {
-  "data": "2026-12-23",
-  "atualizado": "2026-12-23T20:31:19.6271737+00:00",
+  "data": "2026-12-24",
+  "atualizado": "2026-12-24T15:52:04.6948182+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
+    {
+      "id": "91c65652c384",
+      "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+      "por_que_importa": "",
+      "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "3b2fbef039e7",
+      "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+      "por_que_importa": "",
+      "formato": "Notícia rápida",
+      "gancho": ""
+    },
     {
       "id": "5fb6760ed78d",
       "chamada": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender a...",
@@ -12,67 +26,53 @@
       "gancho": ""
     },
     {
-      "id": "d4f355c6ba9c",
-      "chamada": "Reprodução Os casos de Mpox no Brasil estão em tendência de queda em cinco estados com mais registros da doença, mas há um alerta para o surgimento e crescimento de notificações...",
-      "por_que_importa": "",
-      "formato": "Reels",
-      "gancho": ""
-    },
-    {
-      "id": "8b91a6c9618c",
-      "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "bb6adce8e0bc",
-      "chamada": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
-      "gancho": ""
-    },
-    {
-      "id": "6956492c6484",
-      "chamada": "A Sociedade Mineira de Pediatria (SMP) tem uma nova diretoria. A dra. Gabriela Araújo Costa tomou posse como presidente da entidade para o biênio 2027-2028 na noite de sexta-fei...",
+      "id": "77cae7b2c384",
+      "chamada": "Congresso sustou resolução que orientava o atendimento a crianças e adolescentes vítimas de violência sexual; hipóteses de aborto legal não foram alteradas",
       "por_que_importa": "",
       "formato": "Debate",
+      "gancho": ""
+    },
+    {
+      "id": "7367641585b0",
+      "chamada": "Nova nota técnica substitui a de 2022, prevê notificação em até 24 horas e recomenda a suspensão de visitas; Brasil soma 3.408 casos e seis mortes em 2026",
+      "por_que_importa": "",
+      "formato": "Reels",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "8b91a6c9618c",
-        "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "bb6adce8e0bc",
-        "chamada": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "355a35abb041",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "a5421ce9b963",
-        "chamada": "Primeiro-vice-presidente e premiê, Luis Galarreta representará o Peru no encontro do Escudo das Américas, na Flórida",
+        "id": "91c65652c384",
+        "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "ea9841632daf",
+        "id": "3b2fbef039e7",
+        "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "d53dea3d83b8",
+        "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "22acfa1e6231",
         "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "b7e3462f11d5",
+        "chamada": "Anvisa recomenda atenção à validade dos produtos, à higienização dos alimentos e ao tempo de exposição dos pratos fora da geladeira",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -80,42 +80,63 @@
     ],
     "pediatria": [
       {
-        "id": "bb6adce8e0bc",
-        "chamada": "Sentimento atinge sobretudo crianças, adolescentes e idosos e pode afetar o corpo e a mente; entenda os impactos e como lidar",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "6956492c6484",
-        "chamada": "A Sociedade Mineira de Pediatria (SMP) tem uma nova diretoria. A dra. Gabriela Araújo Costa tomou posse como presidente da entidade para o biênio 2027-2028 na noite de sexta-fei...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "b1e0a0e3d8a1",
-        "chamada": "O Congresso Nacional promulgou nesta quarta-feira (23) a derrubada de uma resolução do Ministério de Direitos Humanos sobre o atendimento humanizado a menores vítimas de violênc...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "2cceba9ce30a",
-        "chamada": "Quando Ken Greene saiu em uma bicicleta de montanha em um parque perto de sua casa em Austin, Texas, em agosto de 2020, ele não andava seriamente de bicicleta desde a adolescênc...",
+        "id": "91c65652c384",
+        "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "844ad7f91995",
-        "chamada": "Nova determinação da Agência Nacional de Vigilância Sanitária (Anvisa), desta quarta-feira (23), iniciou o recolhimento de lotes de três medicamentos industrializados. No caso d...",
+        "id": "3b2fbef039e7",
+        "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "d53dea3d83b8",
+        "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "22acfa1e6231",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "77cae7b2c384",
+        "chamada": "Congresso sustou resolução que orientava o atendimento a crianças e adolescentes vítimas de violência sexual; hipóteses de aborto legal não foram alteradas",
+        "por_que_importa": "",
+        "formato": "Debate",
         "gancho": ""
       }
     ],
     "clinica": [
+      {
+        "id": "91c65652c384",
+        "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "3b2fbef039e7",
+        "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "d53dea3d83b8",
+        "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
       {
         "id": "5fb6760ed78d",
         "chamada": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender a...",
@@ -124,29 +145,8 @@
         "gancho": ""
       },
       {
-        "id": "d4f355c6ba9c",
-        "chamada": "Reprodução Os casos de Mpox no Brasil estão em tendência de queda em cinco estados com mais registros da doença, mas há um alerta para o surgimento e crescimento de notificações...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "8b91a6c9618c",
-        "chamada": "O envelhecer não é o mesmo ao redor do mundo: a carga de doenças relacionadas à idade surge até 35 anos antes em alguns países. Um indivíduo de 42 anos de Nauru, uma nação insul...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "355a35abb041",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "0e82a302438a",
-        "chamada": "Covid-19: linhagem PJ.2.1 do Sars-Cov-2 se espalha para todas as regiões do Brasil renata.moehlecke Qua, 23/12/2026 - 11:10",
+        "id": "1e5936190577",
+        "chamada": "Diretrizes da Associação Brasileira de Medicina do Tráfego (Abramet) apontam que a sonolência e a fadiga ao volante estão associadas a até 42% dos acidentes viários no país",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -154,10 +154,17 @@
     ],
     "intensiva": [
       {
-        "id": "d4f355c6ba9c",
-        "chamada": "Reprodução Os casos de Mpox no Brasil estão em tendência de queda em cinco estados com mais registros da doença, mas há um alerta para o surgimento e crescimento de notificações...",
+        "id": "91c65652c384",
+        "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
         "por_que_importa": "",
         "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "57e0ec8681ad",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -180,13 +187,6 @@
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
-      },
-      {
-        "id": "1de30890a91f",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
       }
     ]
   },
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "8b91a6c9618c",
-        "bb6adce8e0bc",
-        "355a35abb041",
-        "a5421ce9b963"
+        "91c65652c384",
+        "3b2fbef039e7",
+        "d53dea3d83b8",
+        "d246176eaeeb"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Envelhecimento: doenças relacionadas à idade chegam até 35 anos mais cedo em alguns países, aponta estudo na Lancet"
+          "formato": "Reels",
+          "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Solidão aumenta risco de infarto, AVC e depressão; saiba como enfrentar"
+          "ideia": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "bb6adce8e0bc",
-        "6956492c6484",
-        "b1e0a0e3d8a1",
-        "2cceba9ce30a"
+        "91c65652c384",
+        "3b2fbef039e7",
+        "d53dea3d83b8",
+        "4eb582d6c444"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "Solidão aumenta risco de infarto, AVC e depressão; saiba como enfrentar"
+          "formato": "Reels",
+          "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
         },
         {
-          "formato": "Debate",
-          "ideia": "Dra. Gabriela Araújo Costa assume a presidência da SMP com chamado ao encantamento e à coragem"
+          "formato": "Notícia rápida",
+          "ideia": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "5fb6760ed78d",
-        "d4f355c6ba9c",
-        "8b91a6c9618c",
-        "355a35abb041"
+        "91c65652c384",
+        "3b2fbef039e7",
+        "d53dea3d83b8",
+        "d246176eaeeb"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS"
+          "formato": "Reels",
+          "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
         },
         {
-          "formato": "Reels",
-          "ideia": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS"
+          "formato": "Notícia rápida",
+          "ideia": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "d4f355c6ba9c",
+        "91c65652c384",
+        "57e0ec8681ad",
         "ea9841632daf",
-        "4a8cf0c1fd44",
-        "6664d19b9669"
+        "4a8cf0c1fd44"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS"
+          "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Com UTI operando no dobro da capacidade, HPS restringe internações de queimados; veja orientações"
+          "ideia": "Internado, José Sarney passa por novo procedimento na UTI"
         }
       ],
       "especialidade": "intensiva"

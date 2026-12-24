@@ -1,0 +1,597 @@
+{
+  "pauta": {
+    "data": "2026-12-24",
+    "atualizado": "2026-12-24T15:52:04.6948182+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "91c65652c384",
+        "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "3b2fbef039e7",
+        "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "5fb6760ed78d",
+        "chamada": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender a...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "77cae7b2c384",
+        "chamada": "Congresso sustou resolução que orientava o atendimento a crianças e adolescentes vítimas de violência sexual; hipóteses de aborto legal não foram alteradas",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "7367641585b0",
+        "chamada": "Nova nota técnica substitui a de 2022, prevê notificação em até 24 horas e recomenda a suspensão de visitas; Brasil soma 3.408 casos e seis mortes em 2026",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "91c65652c384",
+          "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "3b2fbef039e7",
+          "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "d53dea3d83b8",
+          "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "22acfa1e6231",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "b7e3462f11d5",
+          "chamada": "Anvisa recomenda atenção à validade dos produtos, à higienização dos alimentos e ao tempo de exposição dos pratos fora da geladeira",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "91c65652c384",
+          "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "3b2fbef039e7",
+          "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "d53dea3d83b8",
+          "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "22acfa1e6231",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "77cae7b2c384",
+          "chamada": "Congresso sustou resolução que orientava o atendimento a crianças e adolescentes vítimas de violência sexual; hipóteses de aborto legal não foram alteradas",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "91c65652c384",
+          "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "3b2fbef039e7",
+          "chamada": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagen...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "d53dea3d83b8",
+          "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "5fb6760ed78d",
+          "chamada": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender a...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "1e5936190577",
+          "chamada": "Diretrizes da Associação Brasileira de Medicina do Tráfego (Abramet) apontam que a sonolência e a fadiga ao volante estão associadas a até 42% dos acidentes viários no país",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "91c65652c384",
+          "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "57e0ec8681ad",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "ea9841632daf",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "4a8cf0c1fd44",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "6664d19b9669",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "91c65652c384",
+          "3b2fbef039e7",
+          "d53dea3d83b8",
+          "d246176eaeeb"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "91c65652c384",
+          "3b2fbef039e7",
+          "d53dea3d83b8",
+          "4eb582d6c444"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "91c65652c384",
+          "3b2fbef039e7",
+          "d53dea3d83b8",
+          "d246176eaeeb"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "91c65652c384",
+          "57e0ec8681ad",
+          "ea9841632daf",
+          "4a8cf0c1fd44"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Internado, José Sarney passa por novo procedimento na UTI"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "91c65652c384",
+      "titulo": "Intoxicações alimentares no Natal: os erros que podem levar uma família à emergência",
+      "resumo": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também existe um risco à saúde relacionado à manipulação, ao preparo, ao armazenamento e ao transporte inadequados dos alimentos, situações que podem favorecer o surgimento de infecções e intoxicações gastrointestinais. Ceias de fim de ano: Veja p...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/24/intoxicacoes-alimentares-no-natal-os-erros-que-podem-levar-uma-familia-a-emergencia.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T15:27:37.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 114.0,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "3b2fbef039e7",
+      "titulo": "Natal de 2026: 100 frases curtas para compartilhar na véspera das festas e no dia 25 de dezembro",
+      "resumo": "O Natal de 2026 chega na sexta-feira, 25 de dezembro, e é um dos dias mais especiais para enviar votos de felicidades à família, aos amigos e aos colegas. Se você procura imagens bonitas, frases curtas ou mensagens originais para WhatsApp, Facebook , Instagram ou cartões , compartilhamos mais de 100 mensagens prontas para copiar, divididas em três grupos: mensagens curtas para as redes sociais, mensagens para pess...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/24/natal-de-2026-100-frases-curtas-para-compartilhar-na-vespera-das-festas-e-no-dia-25-de-dezembro.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T12:23:11.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 104.3,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "d53dea3d83b8",
+      "titulo": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone",
+      "resumo": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a realização de lipoaspiração e cirurgias de aumento das mamas com próteses de silicone em adolescentes menores de 18 anos, quando os procedimentos têm finalidade exclusivamente estética. A recomendação faz parte de um parecer técnico elaborado pe...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/24/cirurgia-plastica-na-adolescencia-sbcp-recomenda-esperar-ate-os-18-anos-para-lipo-e-silicone.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T07:00:01.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.0,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "d246176eaeeb",
+      "titulo": "Solidão: especialista aponta 5 maneiras de lidar com esse sentimento que cresce na época do Natal",
+      "resumo": "O Natal costuma ser considerado uma época de conexão, aconchego e pertencimento. Pelo menos, essa é a ideia que se tem. Mas, para muitas pessoas, a realidade é bem diferente: isoladora, carregada de emoção e repleta de comparações dolorosas. Quer você esteja passando o Natal sozinho, lidando com o luto ou simplesmente não se sentindo no clima festivo, pode parecer que você se desconectou do resto do mundo. No enta...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/24/solidao-especialista-aponta-5-maneiras-de-lidar-com-esse-sentimento-que-cresce-na-epoca-do-natal.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 95.6,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "4eb582d6c444",
+      "titulo": "Covid: nova variante PJ.2.1 se espalha para todas as regiões do Brasil, diz Fiocruz",
+      "resumo": "A nova linhagem PJ.2.1 do vírus Sars-CoV-2, causador da Covid-19, já se espalhou para todas as regiões do Brasil e passou a ser a predominante no país, mostra um levantamento Instituto Oswaldo Cruz (IOC/Fiocruz) com base em sequenciamentos genômicos de amostras do patógeno disponibilizadas até o último dia 20. Ceias de fim de ano: Veja passo a passo da Anvisa para evitar problemas com a comida Natal de 2026: 100 f...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/24/covid-nova-variante-pj21-se-espalha-para-todas-as-regioes-do-brasil-diz-fiocruz.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T13:03:07.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 94.3,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "22acfa1e6231",
+      "titulo": "Mãe é presa após filho de 6 anos deixado com a irmã ter convulsão ao tomar remédio da adolescente em Birigui",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQdU5GdWdvZlN1MXBwNG9wUVdSUGIwX2FhVVVYTWNYODkyaTItc2tUcGdaQmt2cWg5YWJ3ZS00NTFmZHo0MXZCbDlDUzdCZWJOb1J3aWF3SjlCRW5tTzFmQjd6V0pIT2ZYRzVKLVZkcjlaVVJ1NlJfcTRpVjEyc1Aya2tMb3JaczJEVFZTMEExZ194ZGU5ZGFMOVQ3eG54eGc0X1pVSXJ0R2xsTE9IemFOWTZIbGNpU0FCNnNMQVhweVg1a1o1QndscWI0eC1TeDRLNENYV05Ta3lKNjA2Z2thaWphNkVYRHNWeHFXSDNuRlZrNF9aeXhjRmJNQzVGa1FRai1QSkpJOG5ZUGFaV1BNUWdIOGZiX3RX0gGnAkFVX3lxTE44aDhVcWl3OWJJYkJlSnRmNjZjRl9TZTk4bklEQUZMV3VSUjlGQXBCQ0tRYm9lZEVxaWdmWlZRSXQySU1vR1Z1VEpwRE5BR1R2R2pMTWJZOXpQSEJXSGJ0Mjg1elBIUUlaY19YdFJWeHdJUWtnR1otRm5PXzJNVmJhNDd6NG4yY1FPQmFsb002UWpUMExUa1VFN05kMTZZMjQ0V2tKaDZEOUFkQ2lfQXJLdDJUcXBGb2RvbDM1Ynl3OFUzS1d4eGthLVoya2ZWdnhsdEhYYWd5QjBWWFRkaE9SVFlacG1FRldnZUhObnppamlVaThRcEVBSFFsQzlwUVVIR2ZydjlpdHR0d0IwRkZfR2xfUndheWRDRHBxNUlBQ0VGR2NpaEU?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T15:13:38.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 93.4,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "b7e3462f11d5",
+      "titulo": "Ceia de Natal exige cuidados com armazenamento e preparo para evitar intoxicação alimentar; veja orientações",
+      "resumo": "Anvisa recomenda atenção à validade dos produtos, à higienização dos alimentos e ao tempo de exposição dos pratos fora da geladeira",
+      "link": "https://www.cnnbrasil.com.br/saude/ceia-de-natal-exige-cuidados-com-armazenamento-e-preparo-para-evitar-intoxicacao-alimentar-veja-orientacoes/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T10:46:19.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 92.2,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "5fb6760ed78d",
+      "titulo": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+      "resumo": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender aproximadamente 10 mil pacientes que tratam cinco tipos de câncer. A estimativa foi anunciada, nesta quarta-feira (23), pelo ministro da Saúde, Alexandre Padilha. Notícias relacionadas: Saúde abre consulta pública sobre inclusão de remédio c...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-23T19:55:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.9,
+      "coletada": "2026-12-23T20:31:19.6271737+00:00"
+    },
+    {
+      "id": "1e5936190577",
+      "titulo": "Viagem longa: veja quando parar e como evitar o cansaço ao volante",
+      "resumo": "Diretrizes da Associação Brasileira de Medicina do Tráfego (Abramet) apontam que a sonolência e a fadiga ao volante estão associadas a até 42% dos acidentes viários no país",
+      "link": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7559122-viagem-longa-veja-quando-parar-e-como-evitar-o-cansaco-ao-volante.html",
+      "fonte": "Correio Braziliense",
+      "fontes": [
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T22:45:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.6,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "77cae7b2c384",
+      "titulo": "Suspensão de norma sobre aborto legal gera insegurança, diz advogada; entenda o que muda na prática",
+      "resumo": "Congresso sustou resolução que orientava o atendimento a crianças e adolescentes vítimas de violência sexual; hipóteses de aborto legal não foram alteradas",
+      "link": "https://www.cnnbrasil.com.br/nacional/brasil/suspensao-de-norma-sobre-aborto-legal-gera-inseguranca-diz-advogada-entenda-o-que-muda-na-pratica/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T14:15:27.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 89.9,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "7367641585b0",
+      "titulo": "Mpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame",
+      "resumo": "Nova nota técnica substitui a de 2022, prevê notificação em até 24 horas e recomenda a suspensão de visitas; Brasil soma 3.408 casos e seis mortes em 2026",
+      "link": "https://www.cnnbrasil.com.br/saude/mpox-anvisa-atualiza-orientacoes-para-hospitais-e-postos-e-recomenda-isolar-suspeitos-antes-mesmo-do-resultado-do-exame/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T15:10:08.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 89.4,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "57e0ec8681ad",
+      "titulo": "Internado, José Sarney passa por novo procedimento na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN0xkRFRuN2ZwNHYyR3lwNkJ6bzlNOVE1cG5sc3FVOXRlNGtEX3dsWlJScFp0TWpxM19FWGUxaF9GcEtkeUctVEYxTHJsdk1BeFVOenhWSzJsZ0hzRkZDejJaR3VMa2ZqQ1ViSlJQVmpLNEdGWGFydUVwZHNXTjBZLUNIc01GOU92NXJIUjB5TXNUc3V3V0o3ZmRjbWtBQXg0czBJN1dHX1Flb1FiVWltdTUwVVZsSEJDZkJVeTYxTnVpTzlvWFVPQnYwMzk5UVhXOEtscHMydDA2dw?oc=5",
+      "fonte": "Terra",
+      "fontes": [
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T14:03:27.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.9,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "ea9841632daf",
+      "titulo": "Com UTI operando no dobro da capacidade, HPS restringe internações de queimados; veja orientações",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVnBDdlV0T1dFSnVkQ2N5OVpocllWWFRLVm42ZEZIZjNCcHEtRWcyY0d6WExsOG5WcDJPZWFNSmpXOUFCNjFmRHQzcll6UUdMaFNSMkJUb00xLTIzT0ZOcDJ0WmRncWhxc2dMaVpQUXU1UzhZUFA1bjRqLUdaMURGTGFwaDFhRUtvTlc4eU9uc1daQlo0X2ZqdEF3emxQWUZzMkdBbFJEMWhZSk54em1XT21VWnZPV0pFdUxRbWxGTm1tYTdUSmRKbDdscDVzaVJjOVQwaTEwdVdhSGxvdURIeEdwTkFpRE0wcmZLaWptZjhFMENvTlhneTlwNnJYYWNnM3A0eHZpT1J3aGxLd2QwUGZodw?oc=5",
+      "fonte": "GZH",
+      "fontes": [
+        "GZH"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T18:44:10.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.3,
+      "coletada": "2026-12-23T20:31:19.6271737+00:00"
+    },
+    {
+      "id": "4a8cf0c1fd44",
+      "titulo": "Sepse e sinais de alerta: como médicos identificam risco de piora no hospital",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT3VLdXNIaUFQSm9NRzZjSzl2NjhoUGc5SFp6UW14ZlMwcmJKZlVlMjdxZ3pZNTdydWFQaUpsOXBYOUl2ZVRVeU9zRzN6a2tFbzZULVZEMFBhZG5uWG1OcWtIMkZzRDlHYS1URTBIYkdPazczSW5nUlMtVW9oVm43YVpSWnBDSTdaSXEwbkdNM2x4aXQ2cWZCOE8yOW5zVnFmMFVWTHdQek4yelJRdkd2Wk1FclQtQQ?oc=5",
+      "fonte": "Folha Desbravador",
+      "fontes": [
+        "Folha Desbravador"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-23T14:51:48.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 82.1,
+      "coletada": "2026-12-23T15:56:56.2766197+00:00"
+    },
+    {
+      "id": "6664d19b9669",
+      "titulo": "Traqueostomia percutânea versus cirúrgica: o que muda nos desfechos clínicos?",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNURDcnZkLTExRUMwV2UtOTd5bUxMNkV5cnpyNUYxQTkwMkl6dG1CbFlTOGJZQjI4TzMySmpTS0RBZ3JTQnFUMWJVNTBZTHRONVpNWUdadXpJTTgxZnJrZ0t3TERESFBLYzBtMUY1NXV3YWU4a0dzWGNwTWNBMnZkanozRWVrZHhfWWkzdUswcXVNT2VRTERKV0h4LWdqaUZOSUhEUFFwY1lfZ29VSEZZNXBzMEwyRVdoQXFBUQ?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-23T18:31:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 81.3,
+      "coletada": "2026-12-23T20:31:19.6271737+00:00"
+    }
+  ]
+}
