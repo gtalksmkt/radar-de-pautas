@@ -1,12 +1,12 @@
 {
-  "data": "2026-12-24",
-  "atualizado": "2026-12-24T20:31:40.8509571+00:00",
+  "data": "2026-12-25",
+  "atualizado": "2026-12-25T15:55:54.3411703+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "83f8b23dd61e",
-      "chamada": "Nesta semana, o Ministério da Saúde se reuniu com diferentes setores para reforçar ações de prevenção à mpox no Brasil, que incluem mensagens no aplicativo de encontros Grindr e...",
+      "id": "f396cd3ec82c",
+      "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
@@ -19,22 +19,22 @@
       "gancho": ""
     },
     {
+      "id": "46bf903013a4",
+      "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+      "por_que_importa": "",
+      "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "c6bf67e55a84",
+      "chamada": "Todo mês de dezembro há um momento que sempre me faz chorar. Acontece quando menos espero. Para mim, o gatilho é \"When a Child Is Born\", de Johnny Mathis, a música de Natal favo...",
+      "por_que_importa": "",
+      "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
       "id": "4d6de05f8ff8",
       "chamada": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser be...",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
-      "gancho": ""
-    },
-    {
-      "id": "04ce1517019b",
-      "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou...",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
-      "gancho": ""
-    },
-    {
-      "id": "6359fe6fd3f0",
-      "chamada": "",
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
@@ -43,36 +43,36 @@
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "83f8b23dd61e",
-        "chamada": "Nesta semana, o Ministério da Saúde se reuniu com diferentes setores para reforçar ações de prevenção à mpox no Brasil, que incluem mensagens no aplicativo de encontros Grindr e...",
+        "id": "f396cd3ec82c",
+        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "6359fe6fd3f0",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "add81b87254a",
-        "chamada": "A insolação pode levar a sintomas como dor de cabeça, tontura, desidratação e até morte. Saiba como evitá-la. The post Insolação pode ser grave. Veja como tratá-la e evitá-la fi...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "d53dea3d83b8",
-        "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
+        "id": "46bf903013a4",
+        "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "91c65652c384",
-        "chamada": "As celebrações de Natal e Ano-Novo costumam ser acompanhadas de reuniões familiares, jantares especiais e preparações tradicionais. No entanto, por trás desses encontros também...",
+        "id": "b2585c52e75c",
+        "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "67581c0aee26",
+        "chamada": "Técnica combina cinco golpes nas costas e cinco compressões no tórax enquanto se aguarda o socorro médico; prevenção exige atenção durante alimentação e brincadeiras",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "7600705a69e4",
+        "chamada": "A ‘inteligência epidemiológica’ avançou muito com a incorporação de novas tecnologias. Porém, especialistas discutem os desafios para que se torne acessível à realidade brasilei...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -80,8 +80,8 @@
     ],
     "pediatria": [
       {
-        "id": "83f8b23dd61e",
-        "chamada": "Nesta semana, o Ministério da Saúde se reuniu com diferentes setores para reforçar ações de prevenção à mpox no Brasil, que incluem mensagens no aplicativo de encontros Grindr e...",
+        "id": "f396cd3ec82c",
+        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -94,22 +94,22 @@
         "gancho": ""
       },
       {
-        "id": "d53dea3d83b8",
-        "chamada": "Cirurgia plástica na adolescência: SBCP recomenda esperar até os 18 anos para lipo e silicone Adobe Stock A Sociedade Brasileira de Cirurgia Plástica (SBCP) propõe adiar a reali...",
+        "id": "46bf903013a4",
+        "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "4eb582d6c444",
-        "chamada": "A nova linhagem PJ.2.1 do vírus Sars-CoV-2, causador da Covid-19, já se espalhou para todas as regiões do Brasil e passou a ser a predominante no país, mostra um levantamento In...",
+        "id": "b2585c52e75c",
+        "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "22acfa1e6231",
-        "chamada": "",
+        "id": "67581c0aee26",
+        "chamada": "Técnica combina cinco golpes nas costas e cinco compressões no tórax enquanto se aguarda o socorro médico; prevenção exige atenção durante alimentação e brincadeiras",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -117,8 +117,8 @@
     ],
     "clinica": [
       {
-        "id": "83f8b23dd61e",
-        "chamada": "Nesta semana, o Ministério da Saúde se reuniu com diferentes setores para reforçar ações de prevenção à mpox no Brasil, que incluem mensagens no aplicativo de encontros Grindr e...",
+        "id": "f396cd3ec82c",
+        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -131,28 +131,49 @@
         "gancho": ""
       },
       {
-        "id": "4d6de05f8ff8",
-        "chamada": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser be...",
+        "id": "46bf903013a4",
+        "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "04ce1517019b",
-        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou...",
+        "id": "b2585c52e75c",
+        "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "4eb582d6c444",
-        "chamada": "A nova linhagem PJ.2.1 do vírus Sars-CoV-2, causador da Covid-19, já se espalhou para todas as regiões do Brasil e passou a ser a predominante no país, mostra um levantamento In...",
+        "id": "7600705a69e4",
+        "chamada": "A ‘inteligência epidemiológica’ avançou muito com a incorporação de novas tecnologias. Porém, especialistas discutem os desafios para que se torne acessível à realidade brasilei...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Reels",
         "gancho": ""
       }
     ],
     "intensiva": [
+      {
+        "id": "f396cd3ec82c",
+        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "c03d96a783b9",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "51ad5f02a96a",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
       {
         "id": "6359fe6fd3f0",
         "chamada": "",
@@ -161,31 +182,10 @@
         "gancho": ""
       },
       {
-        "id": "ec56e22f46c3",
+        "id": "40913fc5f371",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "57e0ec8681ad",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "ea9841632daf",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "4a8cf0c1fd44",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Reels",
         "gancho": ""
       }
     ]
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "83f8b23dd61e",
-        "6359fe6fd3f0",
-        "add81b87254a",
-        "d53dea3d83b8"
+        "f396cd3ec82c",
+        "46bf903013a4",
+        "b2585c52e75c",
+        "05fad5b7643e"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros"
+          "ideia": "O planeta escaldante"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Mulher queimada pelo ex no Acre é extubada, mas segue na UTI; suspeito ainda está foragido"
+          "formato": "Reels",
+          "ideia": "Onda de calor: saiba reconhecer os sinais de insolação e o que fazer"
         }
       ],
       "especialidade": "emergencia"
@@ -216,15 +216,15 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "83f8b23dd61e",
+        "f396cd3ec82c",
         "58baab873bec",
-        "d53dea3d83b8",
-        "4eb582d6c444"
+        "46bf903013a4",
+        "b2585c52e75c"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros"
+          "ideia": "O planeta escaldante"
         },
         {
           "formato": "Notícia rápida",
@@ -237,15 +237,15 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "83f8b23dd61e",
+        "f396cd3ec82c",
         "58baab873bec",
-        "4d6de05f8ff8",
-        "04ce1517019b"
+        "46bf903013a4",
+        "b2585c52e75c"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros"
+          "ideia": "O planeta escaldante"
         },
         {
           "formato": "Notícia rápida",
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "6359fe6fd3f0",
-        "ec56e22f46c3",
-        "57e0ec8681ad",
-        "ea9841632daf"
+        "f396cd3ec82c",
+        "c03d96a783b9",
+        "51ad5f02a96a",
+        "6359fe6fd3f0"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "Mulher queimada pelo ex no Acre é extubada, mas segue na UTI; suspeito ainda está foragido"
+          "formato": "Reels",
+          "ideia": "O planeta escaldante"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "José Sarney apresenta melhora após drenagem torácica em São Paulo"
+          "ideia": "Suspeito de ataque a tiros que deixou criança na UTI em MG é identificado"
         }
       ],
       "especialidade": "intensiva"

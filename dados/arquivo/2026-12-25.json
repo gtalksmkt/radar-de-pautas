@@ -1,0 +1,564 @@
+{
+  "pauta": {
+    "data": "2026-12-25",
+    "atualizado": "2026-12-25T15:55:54.3411703+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "f396cd3ec82c",
+        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "58baab873bec",
+        "chamada": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com meno...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "46bf903013a4",
+        "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "c6bf67e55a84",
+        "chamada": "Todo mês de dezembro há um momento que sempre me faz chorar. Acontece quando menos espero. Para mim, o gatilho é \"When a Child Is Born\", de Johnny Mathis, a música de Natal favo...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "4d6de05f8ff8",
+        "chamada": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser be...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "f396cd3ec82c",
+          "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "46bf903013a4",
+          "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "b2585c52e75c",
+          "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "67581c0aee26",
+          "chamada": "Técnica combina cinco golpes nas costas e cinco compressões no tórax enquanto se aguarda o socorro médico; prevenção exige atenção durante alimentação e brincadeiras",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "7600705a69e4",
+          "chamada": "A ‘inteligência epidemiológica’ avançou muito com a incorporação de novas tecnologias. Porém, especialistas discutem os desafios para que se torne acessível à realidade brasilei...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "f396cd3ec82c",
+          "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "58baab873bec",
+          "chamada": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com meno...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "46bf903013a4",
+          "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "b2585c52e75c",
+          "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "67581c0aee26",
+          "chamada": "Técnica combina cinco golpes nas costas e cinco compressões no tórax enquanto se aguarda o socorro médico; prevenção exige atenção durante alimentação e brincadeiras",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "f396cd3ec82c",
+          "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "58baab873bec",
+          "chamada": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com meno...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "46bf903013a4",
+          "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "b2585c52e75c",
+          "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "7600705a69e4",
+          "chamada": "A ‘inteligência epidemiológica’ avançou muito com a incorporação de novas tecnologias. Porém, especialistas discutem os desafios para que se torne acessível à realidade brasilei...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "f396cd3ec82c",
+          "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "c03d96a783b9",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "51ad5f02a96a",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "6359fe6fd3f0",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "40913fc5f371",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f396cd3ec82c",
+          "46bf903013a4",
+          "b2585c52e75c",
+          "05fad5b7643e"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "O planeta escaldante"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Onda de calor: saiba reconhecer os sinais de insolação e o que fazer"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f396cd3ec82c",
+          "58baab873bec",
+          "46bf903013a4",
+          "b2585c52e75c"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "O planeta escaldante"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f396cd3ec82c",
+          "58baab873bec",
+          "46bf903013a4",
+          "b2585c52e75c"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "O planeta escaldante"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f396cd3ec82c",
+          "c03d96a783b9",
+          "51ad5f02a96a",
+          "6359fe6fd3f0"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "O planeta escaldante"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Suspeito de ataque a tiros que deixou criança na UTI em MG é identificado"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "f396cd3ec82c",
+      "titulo": "O planeta escaldante",
+      "resumo": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode alcançar 40°C, Cuiabá e Teresina, 39°C, e São Paulo e Porto Alegre, 38°C. Boa Vista e Florianópolis podem chegar a 37°C. Em algumas áreas do país, a temperatura poderá ficar mais de cinco graus acima da média para esta época do ano. É um a...",
+      "link": "https://oglobo.globo.com/saude/ludhmila-hajjar/noticia/2026/12/25/o-planeta-escaldante.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 109.6,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "58baab873bec",
+      "titulo": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia",
+      "resumo": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença. A autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram e...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "SBT News",
+        "CNN Brasil",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-24T14:17:12.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 106.6,
+      "coletada": "2026-12-24T15:52:04.6948182+00:00"
+    },
+    {
+      "id": "46bf903013a4",
+      "titulo": "Onda de calor: saiba reconhecer os sinais de insolação e o que fazer",
+      "resumo": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época do ano. O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de grande perigo para áreas das regiões Centro-Oeste, Sudeste, Sul e do interior do Nordeste, válido até segunda-feira (28/12). A previsão também indica pouca chuva em gra...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/25/insolacao-calor.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T10:16:09.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 102.7,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "b2585c52e75c",
+      "titulo": "Tomar cerveja acaba com a ressaca? Veja o que dizem os estudos sobre os efeitos do álcool no organismo",
+      "resumo": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fatores, à desidratação, que ocorre porque o álcool inibe a ação do hormônio antidiurético. Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros Covid: nova variante PJ.2.1 se espalha para todas as regiões d...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/25/tomar-cerveja-acaba-com-a-ressaca-veja-o-que-dizem-os-estudos-sobre-os-efeitos-do-alcool-no-organismo.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T07:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 101.0,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "05fad5b7643e",
+      "titulo": "Surto de salmonela mata uma pessoa e deixa 43 doentes; manga pré-cortada é apontada como motivo de infecções",
+      "resumo": "Autoridades do Reino Unido apontam que um surto de salmonela que matou uma pessoa e deixou 43 pessoas doentes foi \"muito provavelmente\" causado por pedaços de manga vendidos no supermercado. Dos 43 casos, 36 foram registrados na Inglaterra, enquanto houve dois em Gales, dois na ilha de Jersey, dois na Irlanda do Norte e um na Escócia. Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/25/surto-de-salmonela-mata-uma-pessoa-e-deixa-43-doentes-manga-pre-cortada-e-apontada-como-motivo-de-infeccoes.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T15:02:43.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 99.4,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "67581c0aee26",
+      "titulo": "Engasgo e a manobra de Heimlich: saiba como agir e evitar acidentes com bebês e crianças",
+      "resumo": "Técnica combina cinco golpes nas costas e cinco compressões no tórax enquanto se aguarda o socorro médico; prevenção exige atenção durante alimentação e brincadeiras",
+      "link": "https://www.cnnbrasil.com.br/saude/engasgo-e-a-manobra-de-heimlich-saiba-como-agir-e-evitar-acidentes-com-bebes-e-criancas/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T08:00:06.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 96.6,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "c6bf67e55a84",
+      "titulo": "5 maneiras de lidar com o luto no Natal, época do ano que mais desperta memórias",
+      "resumo": "Todo mês de dezembro há um momento que sempre me faz chorar. Acontece quando menos espero. Para mim, o gatilho é \"When a Child Is Born\", de Johnny Mathis, a música de Natal favorita do meu padrasto. Em segundos, ao ouvi-lo, volto a ser criança, contagiado pelo seu amor pela época festiva. Já se passaram quase 20 anos desde a sua morte, mas nesses momentos sinto a sua presença com muita intensidade. Saiba mais: o a...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/25/5-maneiras-de-lidar-com-o-luto-no-natal-epoca-do-ano-que-mais-desperta-memorias.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T14:48:08.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 95.4,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "7600705a69e4",
+      "titulo": "Inteligência epidemiológica: como a tecnologia pode ajudar o Brasil a prever surtos de doenças",
+      "resumo": "A ‘inteligência epidemiológica’ avançou muito com a incorporação de novas tecnologias. Porém, especialistas discutem os desafios para que se torne acessível à realidade brasileira. Cristine Rochol/PMPA, via Wikimedia, CC BY As emergências em saúde pública exigem respostas coordenadas dos sistemas de saúde. Na pandemia de Covid-19 as fragilidades dos sistemas de vigilância do mundo todo foram expostas. Para ajudar...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/25/inteligencia-epidemiologica-como-a-tecnologia-pode-ajudar-o-brasil-a-prever-surtos-de-doencas.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T07:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 95.0,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "c03d96a783b9",
+      "titulo": "Suspeito de ataque a tiros que deixou criança na UTI em MG é identificado",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYXkxU1RDUEJOYnJZTWgzWl9lWm12djMydG1CQVo5MWRycEJKbWQxY3ZUaVZNZXlXSEU3QkJHZGIzVEpQVEYtaEhVRUpid2V0TEJRaEMwQ0JTeV94WFE1bFlvelZPN19MWTRucVdJNm1TWFRlZ3dseGczalNXODhlaEc1VXlaRmNHZTZiRGRPS3JTRk5zZUZfSDkzeXMyRGFiZWthY0RYSHJKam1iNlVsb1dmM0dFZV9WOHdCV240a0jSAcYBQVVfeXFMTVlieDhTMldvdThuRFhCRjZRbG1tUnZ2Mkk3eGR6ay1ua0JxUmNtNXF4dnBKdl9NdVhnSThoWU5fQzl2cXJMUUMxRlBtYTNmZ2hSRmc1dldLMjBwZmQwdDgtZVpyWDJ1MGpUaDhiMV9JdldjZzdqQ2MtMmdmUklMYTkzcDYtZ3lIbWdNXzBOZ2Yzdll1djNiOF9QeENBUGtSUjFveGY5eTV3T3cxelNSUUc5dXdrTEZTWEgtekUyUU1hdmFjN21B?oc=5",
+      "fonte": "Estado de Minas",
+      "fontes": [
+        "Estado de Minas"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T12:27:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.3,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "4d6de05f8ff8",
+      "titulo": "Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano",
+      "resumo": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser bem diferente. Leia mais (12/24/2026 - 16h00)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/natal-sem-apetite-como-canetas-emagrecedoras-mudaram-as-ceias-de-fim-de-ano.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde",
+        "G1",
+        "BBC News Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T19:00:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.3,
+      "coletada": "2026-12-24T20:31:40.8509571+00:00"
+    },
+    {
+      "id": "51ad5f02a96a",
+      "titulo": "José Sarney tem melhora e pode sair da UTI na semana que vem",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdllNS1BMNVdyYWRuMWRVWkVTNlZIVVJGeXdIZGIxYVUyUjV2S29fNmczWEEwV0dERzdhN1hQOHNnQkYzMi1jcG4wMTlBamlhTUhmdVdUVmc0bGJjWVdwWWNlMExqS2N1UTVzdTZYSzFublJERDdXSlVmSWhHcHVEV1dFVXJfdktkaHItdzlMUlV3U09lcWQ0M2VkLUlzc2F3QmRYeQ?oc=5",
+      "fonte": "Poder360",
+      "fontes": [
+        "Poder360"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T13:36:45.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.9,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "6359fe6fd3f0",
+      "titulo": "Mulher queimada pelo ex no Acre é extubada, mas segue na UTI; suspeito ainda está foragido",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQemJ5MUNPdERoRmEwSDJBV3p0NGdBeGRMWkUxY3N6LW83cUxqTThEY21HVHVoTFY5ZGZXTDNPX2VzNG5mWmNUM2lXSzNNRUlON1ZJaXlKUjhnQzBLdWpfZm5hTUtVT0xFVlB0M20wTkYzN0NhQXN4RkkwcVFXc1dZZENHNmhIRHU1Y2c4cGlMSllFNnM0OTN0QWtDdHlqM29iVGR1alBmbTVKMUdvQS1YdDNYUmFVZGc4eHlZMzZHVE5HQ3F4dUozdWxKWlJZTXU5SkJQY0RaS0Vjd9IB6AFBVV95cUxQcElXejN3OFBPOGxydUUtRlJwNmQtWnV3bS1EN2tLTFFDYUVaaWstNFdiSWo5bkkwMjlIVlZjYUZwNjdjMF9zMXdZRm54cm1HNVBsTGpkZlRQbFR2TmUxUUlrTXZvTlFyWXVEU203S3plUFZqSEZnZGJjWHR4QWZiMnB3MEV2cHJNNjVLaXB1bG5nVDhzZnNEblU2VzBTV1E4N2ZWaWRoaENBMmQ4RVo3Y2hnbDczN2VGSFdIQjA2RUxabUhEQlp1eW9jcGFRNTNWT3lJOGlfU1A0YTFiZkt1SzhFN2dTZ3Vu?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T18:55:55.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.3,
+      "coletada": "2026-12-24T20:31:40.8509571+00:00"
+    },
+    {
+      "id": "40913fc5f371",
+      "titulo": "Bebê que se engasgou com milho de pipoca no AC recebe alta após 18 dias internado",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY0lCMGtjd3hqNXlRT0dVNWEyYmdtQXZkdEczWVJfWlVrRk51Um9ydzdGT0FFUDZCaXR3bU1UUFRCYklrN3I4UWJqWGlfVjZSZWd4VW9LbWxVTjNpS1NOLU9xSzNMRkMwcXNSUzRDcFFUa2poNzcyQkE5cExDZk5JOU95RXV6aExIZjJ0NXpLZnBVSUgtZjZzVklRT3haNThFcUp4OGVyZWU3NW52QmxHa2ctYV94cGt0eFJ5TXpDeFFRdGZxbnZBVEgyNmY3M0lN0gHfAUFVX3lxTE8xcC1CNjhvTVJZRHhvVGdmRVdubUZoQkZnSWZ2NjFKYmVDWGViODhMUzdUMkUwZHVFVGIwUnVxVzQtYVQ0X0E4S0tERnd4cjFlVDMwMWgtSnNiTFByYlV0dUtaWHJzcVdERE92RlcxU29yZ01rU3JFblh0am8wbUp6Z3M4T0pCSC1rWnVnWXZrSzZQUDh2VXhfWUZtOUw1U1FIVzlGZ1lkSkRrMnRpVmhYbi02NmhWd194dHhLME9CRGxjVEpyM3ltSkdGSzlfc2xSUHQ2cC1CRDk0eU5pQjg?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-24T14:33:27.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.1,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    }
+  ]
+}
