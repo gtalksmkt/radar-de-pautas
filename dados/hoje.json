@@ -1,12 +1,12 @@
 {
   "data": "2026-12-25",
-  "atualizado": "2026-12-25T15:55:54.3411703+00:00",
+  "atualizado": "2026-12-25T20:28:38.8491564+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "f396cd3ec82c",
-      "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+      "id": "346138f8d762",
+      "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
@@ -19,22 +19,22 @@
       "gancho": ""
     },
     {
-      "id": "46bf903013a4",
-      "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+      "id": "53a0557aa93f",
+      "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "c6bf67e55a84",
-      "chamada": "Todo mês de dezembro há um momento que sempre me faz chorar. Acontece quando menos espero. Para mim, o gatilho é \"When a Child Is Born\", de Johnny Mathis, a música de Natal favo...",
+      "id": "b2585c52e75c",
+      "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
       "por_que_importa": "",
-      "formato": "Notícia rápida",
+      "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "4d6de05f8ff8",
-      "chamada": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser be...",
+      "id": "20f6491dfd00",
+      "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
@@ -43,15 +43,8 @@
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "f396cd3ec82c",
-        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "46bf903013a4",
-        "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+        "id": "346138f8d762",
+        "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -71,17 +64,24 @@
         "gancho": ""
       },
       {
-        "id": "7600705a69e4",
-        "chamada": "A ‘inteligência epidemiológica’ avançou muito com a incorporação de novas tecnologias. Porém, especialistas discutem os desafios para que se torne acessível à realidade brasilei...",
+        "id": "f5a11153e7ac",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "8fd6e4ded296",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "pediatria": [
       {
-        "id": "f396cd3ec82c",
-        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+        "id": "346138f8d762",
+        "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -94,8 +94,8 @@
         "gancho": ""
       },
       {
-        "id": "46bf903013a4",
-        "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+        "id": "53a0557aa93f",
+        "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -117,8 +117,8 @@
     ],
     "clinica": [
       {
-        "id": "f396cd3ec82c",
-        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+        "id": "346138f8d762",
+        "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -131,8 +131,8 @@
         "gancho": ""
       },
       {
-        "id": "46bf903013a4",
-        "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+        "id": "53a0557aa93f",
+        "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -154,35 +154,35 @@
     ],
     "intensiva": [
       {
-        "id": "f396cd3ec82c",
-        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+        "id": "20f6491dfd00",
+        "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "8fd6e4ded296",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "61fb5ff45fa5",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "756df03e1977",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
         "id": "c03d96a783b9",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "51ad5f02a96a",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "6359fe6fd3f0",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "40913fc5f371",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f396cd3ec82c",
-        "46bf903013a4",
+        "346138f8d762",
         "b2585c52e75c",
-        "05fad5b7643e"
+        "67581c0aee26",
+        "f5a11153e7ac"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "O planeta escaldante"
+          "ideia": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger"
         },
         {
-          "formato": "Reels",
-          "ideia": "Onda de calor: saiba reconhecer os sinais de insolação e o que fazer"
+          "formato": "Carrossel",
+          "ideia": "Tomar cerveja acaba com a ressaca? Veja o que dizem os estudos sobre os efeitos do álcool no organismo"
         }
       ],
       "especialidade": "emergencia"
@@ -216,15 +216,15 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f396cd3ec82c",
+        "346138f8d762",
         "58baab873bec",
-        "46bf903013a4",
+        "53a0557aa93f",
         "b2585c52e75c"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "O planeta escaldante"
+          "ideia": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger"
         },
         {
           "formato": "Notícia rápida",
@@ -237,15 +237,15 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f396cd3ec82c",
+        "346138f8d762",
         "58baab873bec",
-        "46bf903013a4",
+        "53a0557aa93f",
         "b2585c52e75c"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "O planeta escaldante"
+          "ideia": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger"
         },
         {
           "formato": "Notícia rápida",
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f396cd3ec82c",
-        "c03d96a783b9",
-        "51ad5f02a96a",
-        "6359fe6fd3f0"
+        "20f6491dfd00",
+        "8fd6e4ded296",
+        "61fb5ff45fa5",
+        "756df03e1977"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "O planeta escaldante"
+          "formato": "Notícia rápida",
+          "ideia": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Suspeito de ataque a tiros que deixou criança na UTI em MG é identificado"
+          "ideia": "Curto-circuito deixa Pronto-Socorro da Santa Casa de Rio Grande sem atendimento e provoca transferência de pacientes da UTI"
         }
       ],
       "especialidade": "intensiva"

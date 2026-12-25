@@ -1,13 +1,13 @@
 {
   "pauta": {
     "data": "2026-12-25",
-    "atualizado": "2026-12-25T15:55:54.3411703+00:00",
+    "atualizado": "2026-12-25T20:28:38.8491564+00:00",
     "curadoria": "regras",
     "curadoria_especialidades": "regras",
     "destaques": [
       {
-        "id": "f396cd3ec82c",
-        "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+        "id": "346138f8d762",
+        "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -20,22 +20,22 @@
         "gancho": ""
       },
       {
-        "id": "46bf903013a4",
-        "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+        "id": "53a0557aa93f",
+        "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "c6bf67e55a84",
-        "chamada": "Todo mês de dezembro há um momento que sempre me faz chorar. Acontece quando menos espero. Para mim, o gatilho é \"When a Child Is Born\", de Johnny Mathis, a música de Natal favo...",
+        "id": "b2585c52e75c",
+        "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "4d6de05f8ff8",
-        "chamada": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser be...",
+        "id": "20f6491dfd00",
+        "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -44,15 +44,8 @@
     "por_especialidade": {
       "emergencia": [
         {
-          "id": "f396cd3ec82c",
-          "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "46bf903013a4",
-          "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+          "id": "346138f8d762",
+          "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -72,17 +65,24 @@
           "gancho": ""
         },
         {
-          "id": "7600705a69e4",
-          "chamada": "A ‘inteligência epidemiológica’ avançou muito com a incorporação de novas tecnologias. Porém, especialistas discutem os desafios para que se torne acessível à realidade brasilei...",
+          "id": "f5a11153e7ac",
+          "chamada": "",
           "por_que_importa": "",
-          "formato": "Reels",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "8fd6e4ded296",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
           "gancho": ""
         }
       ],
       "pediatria": [
         {
-          "id": "f396cd3ec82c",
-          "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+          "id": "346138f8d762",
+          "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -95,8 +95,8 @@
           "gancho": ""
         },
         {
-          "id": "46bf903013a4",
-          "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+          "id": "53a0557aa93f",
+          "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -118,8 +118,8 @@
       ],
       "clinica": [
         {
-          "id": "f396cd3ec82c",
-          "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+          "id": "346138f8d762",
+          "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -132,8 +132,8 @@
           "gancho": ""
         },
         {
-          "id": "46bf903013a4",
-          "chamada": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época d...",
+          "id": "53a0557aa93f",
+          "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -155,35 +155,35 @@
       ],
       "intensiva": [
         {
-          "id": "f396cd3ec82c",
-          "chamada": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode...",
+          "id": "20f6491dfd00",
+          "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
           "por_que_importa": "",
-          "formato": "Reels",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "8fd6e4ded296",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "61fb5ff45fa5",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "756df03e1977",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
           "gancho": ""
         },
         {
           "id": "c03d96a783b9",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "51ad5f02a96a",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "6359fe6fd3f0",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "40913fc5f371",
           "chamada": "",
           "por_que_importa": "",
           "formato": "Notícia rápida",
@@ -196,19 +196,19 @@
         "tema": "Medicina de emergência",
         "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "f396cd3ec82c",
-          "46bf903013a4",
+          "346138f8d762",
           "b2585c52e75c",
-          "05fad5b7643e"
+          "67581c0aee26",
+          "f5a11153e7ac"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "O planeta escaldante"
+            "ideia": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger"
           },
           {
-            "formato": "Reels",
-            "ideia": "Onda de calor: saiba reconhecer os sinais de insolação e o que fazer"
+            "formato": "Carrossel",
+            "ideia": "Tomar cerveja acaba com a ressaca? Veja o que dizem os estudos sobre os efeitos do álcool no organismo"
           }
         ],
         "especialidade": "emergencia"
@@ -217,15 +217,15 @@
         "tema": "Pediatria",
         "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "f396cd3ec82c",
+          "346138f8d762",
           "58baab873bec",
-          "46bf903013a4",
+          "53a0557aa93f",
           "b2585c52e75c"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "O planeta escaldante"
+            "ideia": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger"
           },
           {
             "formato": "Notícia rápida",
@@ -238,15 +238,15 @@
         "tema": "Clínica médica",
         "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "f396cd3ec82c",
+          "346138f8d762",
           "58baab873bec",
-          "46bf903013a4",
+          "53a0557aa93f",
           "b2585c52e75c"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "O planeta escaldante"
+            "ideia": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger"
           },
           {
             "formato": "Notícia rápida",
@@ -259,19 +259,19 @@
         "tema": "Medicina intensiva",
         "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "f396cd3ec82c",
-          "c03d96a783b9",
-          "51ad5f02a96a",
-          "6359fe6fd3f0"
+          "20f6491dfd00",
+          "8fd6e4ded296",
+          "61fb5ff45fa5",
+          "756df03e1977"
         ],
         "ideias": [
           {
-            "formato": "Reels",
-            "ideia": "O planeta escaldante"
+            "formato": "Notícia rápida",
+            "ideia": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI"
           },
           {
             "formato": "Notícia rápida",
-            "ideia": "Suspeito de ataque a tiros que deixou criança na UTI em MG é identificado"
+            "ideia": "Curto-circuito deixa Pronto-Socorro da Santa Casa de Rio Grande sem atendimento e provoca transferência de pacientes da UTI"
           }
         ],
         "especialidade": "intensiva"
@@ -280,27 +280,26 @@
   },
   "noticias": [
     {
-      "id": "f396cd3ec82c",
-      "titulo": "O planeta escaldante",
-      "resumo": "O Brasil está atravessando um Natal de calor intenso. Segundo o Instituto Nacional de Meteorologia (INMET), entre as capitais, no período que termina hoje, o Rio de Janeiro pode alcançar 40°C, Cuiabá e Teresina, 39°C, e São Paulo e Porto Alegre, 38°C. Boa Vista e Florianópolis podem chegar a 37°C. Em algumas áreas do país, a temperatura poderá ficar mais de cinco graus acima da média para esta época do ano. É um a...",
-      "link": "https://oglobo.globo.com/saude/ludhmila-hajjar/noticia/2026/12/25/o-planeta-escaldante.ghtml",
+      "id": "346138f8d762",
+      "titulo": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger",
+      "resumo": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte do Brasil. O Instituto Nacional de Meteorologia (Inmet) emitiu, nesta sexta-feira (25), um alerta para grande perigo de calor extremo que abrange 2.257 municípios de 16 estados e do Distrito Federal. Veja regiões: Inmet emite alerta de calor...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/25/videografico-mostra-como-o-corpo-humano-reage-ao-forte-calor-e-como-se-proteger.ghtml",
       "fonte": "O Globo",
       "fontes": [
         "O Globo"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-25T07:30:00.0000000+00:00",
+      "data": "2026-12-25T17:58:41.0000000+00:00",
       "tags": [
         "emergencia",
         "pediatria",
         "clinica",
-        "intensiva",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 109.6,
-      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+      "pontos": 104.9,
+      "coletada": "2026-12-25T20:28:38.8491564+00:00"
     },
     {
       "id": "58baab873bec",
@@ -323,30 +322,29 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 106.6,
+      "pontos": 104.3,
       "coletada": "2026-12-24T15:52:04.6948182+00:00"
     },
     {
-      "id": "46bf903013a4",
-      "titulo": "Onda de calor: saiba reconhecer os sinais de insolação e o que fazer",
-      "resumo": "Saiba como reconhecer sinais de insolação Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época do ano. O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de grande perigo para áreas das regiões Centro-Oeste, Sudeste, Sul e do interior do Nordeste, válido até segunda-feira (28/12). A previsão também indica pouca chuva em gra...",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/25/insolacao-calor.ghtml",
-      "fonte": "G1",
+      "id": "53a0557aa93f",
+      "titulo": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+      "resumo": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados apresentam incidência de SRAG em nível alerta, risco ou alto risco, com tendência de crescimento no longo prazo. São eles: Pará, Maranhão, Mato Grosso do Sul, Minas Gerais, Rio...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+      "fonte": "Agência Brasil · Saúde",
       "fontes": [
-        "G1"
+        "Agência Brasil · Saúde"
       ],
-      "nivel": 2,
+      "nivel": 1,
       "pais": "BR",
-      "data": "2026-12-25T10:16:09.0000000+00:00",
+      "data": "2026-12-25T17:44:00.0000000+00:00",
       "tags": [
-        "emergencia",
         "pediatria",
         "clinica",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 102.7,
-      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+      "pontos": 101.3,
+      "coletada": "2026-12-25T20:28:38.8491564+00:00"
     },
     {
       "id": "b2585c52e75c",
@@ -367,28 +365,29 @@
         "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 101.0,
+      "pontos": 98.8,
       "coletada": "2026-12-25T15:55:54.3411703+00:00"
     },
     {
-      "id": "05fad5b7643e",
-      "titulo": "Surto de salmonela mata uma pessoa e deixa 43 doentes; manga pré-cortada é apontada como motivo de infecções",
-      "resumo": "Autoridades do Reino Unido apontam que um surto de salmonela que matou uma pessoa e deixou 43 pessoas doentes foi \"muito provavelmente\" causado por pedaços de manga vendidos no supermercado. Dos 43 casos, 36 foram registrados na Inglaterra, enquanto houve dois em Gales, dois na ilha de Jersey, dois na Irlanda do Norte e um na Escócia. Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de...",
-      "link": "https://oglobo.globo.com/saude/noticia/2026/12/25/surto-de-salmonela-mata-uma-pessoa-e-deixa-43-doentes-manga-pre-cortada-e-apontada-como-motivo-de-infeccoes.ghtml",
-      "fonte": "O Globo",
+      "id": "20f6491dfd00",
+      "titulo": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI",
+      "resumo": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+      "link": "https://www.cnnbrasil.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
+      "fonte": "CNN Brasil",
       "fontes": [
-        "O Globo"
+        "CNN Brasil",
+        "Estadão",
+        "Terra"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-25T15:02:43.0000000+00:00",
+      "data": "2026-12-25T01:12:03.0000000+00:00",
       "tags": [
-        "emergencia",
-        "clinica",
+        "intensiva",
         "geral"
       ],
-      "formato": "Reels",
-      "pontos": 99.4,
+      "formato": "Notícia rápida",
+      "pontos": 94.4,
       "coletada": "2026-12-25T15:55:54.3411703+00:00"
     },
     {
@@ -409,29 +408,50 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 96.6,
+      "pontos": 94.3,
       "coletada": "2026-12-25T15:55:54.3411703+00:00"
     },
     {
-      "id": "c6bf67e55a84",
-      "titulo": "5 maneiras de lidar com o luto no Natal, época do ano que mais desperta memórias",
-      "resumo": "Todo mês de dezembro há um momento que sempre me faz chorar. Acontece quando menos espero. Para mim, o gatilho é \"When a Child Is Born\", de Johnny Mathis, a música de Natal favorita do meu padrasto. Em segundos, ao ouvi-lo, volto a ser criança, contagiado pelo seu amor pela época festiva. Já se passaram quase 20 anos desde a sua morte, mas nesses momentos sinto a sua presença com muita intensidade. Saiba mais: o a...",
-      "link": "https://oglobo.globo.com/saude/noticia/2026/12/25/5-maneiras-de-lidar-com-o-luto-no-natal-epoca-do-ano-que-mais-desperta-memorias.ghtml",
-      "fonte": "O Globo",
+      "id": "f5a11153e7ac",
+      "titulo": "Mãe dá à luz bebê no dia de Natal dentro de ambulância em Presidente Prudente",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeGpSdVFUdXBrd0t0X0lWZVEyS2J2bllkekVuT0pEWDQ3TUNnWmdNOVNoaHdkQmNudDlTeWhzU1l4VVF1QW01aGpNM1VUS0hFa1g4Um56d1ZLMzdORXVFV1N6NWV0emw1dE9OTWYwTzhxRU5jdkkzaDNjbEdxYU8xci1SSm5HekJCTU9yb0g4ejJCZGlmMFE1cVg4OERTMGNwbF9UYzNDdkdNQ3FhdlJrZXAwT181MzdRbXlhd0FJNWNlbkNUTERwUkxvc2ExQ05NOFUzOFpEQlNEb1NTdnhRM1pZQ0ZHRE9QRWxB0gH6AUFVX3lxTE5XN1JQYXAzdUMwd0QtSzJTdFRKdzFrVnRJVTNOeUZpY0tvelVzNmhMMGNIdjluSTQtS1ROWFNNa1ZFN0o1NDNHQks2akpJeURLNWdCSU0ybncyZU9KTVZrYnhEaUM0ZC1wLXNFVFU0V2YtbGZLRE1HdUFqMHhTSFlrc3kwa0tRVzdUak1GOGFrQXRpb3UtZ2J2dUZrYkc0Q2E5enJ0NUtXVHBXMkdUNDdaVERBMk9na0J0SWswUG0yRGo4bFp6T3g3TXhGQjBHektJZEF5Ym45dklMdGFqZ04waWFBRUxCRXJjZFpfdXF2SThrOFRyaHdjQlE?oc=5",
+      "fonte": "G1",
       "fontes": [
-        "O Globo"
+        "G1"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-25T14:48:08.0000000+00:00",
+      "data": "2026-12-25T20:08:32.0000000+00:00",
       "tags": [
+        "emergencia",
         "pediatria",
-        "clinica",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 95.4,
-      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+      "pontos": 94.0,
+      "coletada": "2026-12-25T20:28:38.8491564+00:00"
+    },
+    {
+      "id": "8fd6e4ded296",
+      "titulo": "Curto-circuito deixa Pronto-Socorro da Santa Casa de Rio Grande sem atendimento e provoca transferência de pacientes da UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQSDNvaHpUVW5xMUY0SC1kTEFVcllWbWJ6X0FwR29TVTB0TWZNOXlLM0ZKNk1BckdlMkJiX1czVkgwX2MwTDNBR0UwOWF6Zy1hSkszQS1iRWc1UHZPLWlxbU1tSWxlaWhsRmpndFdBLTZ1NUh3b0YyYlhYdnlkUzlyVXc4MDVSOVRQWldacHcyTkEwZ05zdTdiZy14Zi1manRIaXRsY1RCeUNPWlRhS2NhMy00cXM3R0QwVll3enFUNHNiamtuUjNRanM1Zlo1SmpYNjVtc25CLWJNWDlfRGhIOFFzNHRaVUg2QWk4TU1LcE1BVl84VlUzMk83cVRMUjR2dDh2c2k5aVo0RkVfakVCY2MzdG13aFY4T1lPekh4Vm5fQmVfZWVia3JuV3pTeEljZHJLamVpeXp0VHZXcFE?oc=5",
+      "fonte": "GZH",
+      "fontes": [
+        "GZH"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T16:25:27.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 93.8,
+      "coletada": "2026-12-25T20:28:38.8491564+00:00"
     },
     {
       "id": "7600705a69e4",
@@ -451,8 +471,50 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 95.0,
+      "pontos": 92.8,
       "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "61fb5ff45fa5",
+      "titulo": "Churrasco em frente à maternidade marca Natal de família com bebê na UTI, em Resende",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTWI3NFFTTG40WWNVSWpsRldCOEMtNDJMZHd3YTNFbWNDaDRkSDQwNFF0bUg3TGFKa0Q2RDJQVERVR05KSVJKY2VYLVZhSUhGem1LbkRzWnJQd211MkFsTXdUY29LLTZYTUI0cHM1ZVYtZHduY3FzbEQ1VDFwTUQtLTNqY0FBZTVPcnZZQkVkNHlLWi1GeHU1Wlp5OUhDN1pUR0ZwLWxkNmJwbVVWMFMyWDBnYTZPZGxGajU3MEpyMFNqc1VoeGJaS0xNcXc0dm4ybWRvdmRBQ01KRVVReXctdXd6LW1KTFlBblJIcEZLMmRiWTd4YzFiNkVlbXMzRjNKd1NR0gGSAkFVX3lxTFBvRnE2Q2d6V1dtTUdJR0VlcnJ1Y05PYWwyRTI4bGFQRVktcXZaUWhoMy1xYkNzMktvdU1HX1JXcmFNbS12dW9jdHZXZnoxbHZZd090RXdYellpOGZac2Q3Sm8zdTY5UTR3U1NRcDVBSmNWTEdpbjV5dDRuNkRLMlUtbjVCUDF2RzM2b0tXWVUtZGNoaEJMWE5kU2VXeTBWR1RlTlE0ZXlzT0hqX2RMYUxtTURWWlNaalVFNGJJdTNUalpaWTh6SmFpcng0YTB0QndQUjQ5Y1dkYlhUcTE2emUzaW9wN1lhNk1qVW1ZT29fN3Jhb04wUk83OUNkbWR0OFlBQjA1cS1lZGRad2FmZzZ5NUE?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T18:26:11.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.9,
+      "coletada": "2026-12-25T20:28:38.8491564+00:00"
+    },
+    {
+      "id": "756df03e1977",
+      "titulo": "Bebês da UTI neonatal ganham gorros e meias de Natal em Presidente Prudente",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT3pfTDFRMWgxTnlJUTJDM19CTmdGRFNzRjFsbHBtSmdLSG4yTW1lVGwyMXpRSXEzekNSRFZrSGYyTTd5ZjhDRmNEUjlqa2V0OUEtWXV2WkZYSWdhSDAwV25CRjc3a05MTFQ1Rk02NkhnODNPQktwcUd0ZFdSMkJybUVyWWRYdEVYTkhZekZRODFpZVNoWGJiUkNJaGd3SFEzSHFLWXFfaFEwTk9TUTN3ZUxUMks2dVdaWVYzV09JWkFrT0hCaUdVZXFlY0x5a2ZUTWN5VkJVcXEtVVpSekNtZWlpU2hDaUlkTXI1UkRxVWtWUlZZUFHSAYQCQVVfeXFMTzVyMUNoZWN0Y09ncHdGaERTNmNHLUVQenFDa2xybW9vb1RMTlVOMGNhQVh6RVZIS2R4aV9mQ2dwWUxKMk4yOGZMZC1kb1NfMTE3ZFI2WFl0WVdiSno5dkN1aEVvbnF5V1VJTEswdTZIdmxMRW03ZFhfMWtBRy1SZERTY3pla1ZvZGhOSTFuSkUxaFFuNVphNUtrNk5FaWJwR3RNcWZ3dTk1WGpVNWliZzk3ZnBsalFMRGN4ZmtXTHRLWFRHNUNWLTNYZjdJTkFkNjg0R1dWV0c1b1BOd2xNYmRjblA1T0tlWTdVQUpwdDJ2cDJ6cWFjaExNUVkzUGI1eDhyek8?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T16:38:43.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 89.8,
+      "coletada": "2026-12-25T20:28:38.8491564+00:00"
     },
     {
       "id": "c03d96a783b9",
@@ -472,92 +534,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 90.3,
-      "coletada": "2026-12-25T15:55:54.3411703+00:00"
-    },
-    {
-      "id": "4d6de05f8ff8",
-      "titulo": "Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano",
-      "resumo": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser bem diferente. Leia mais (12/24/2026 - 16h00)",
-      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/natal-sem-apetite-como-canetas-emagrecedoras-mudaram-as-ceias-de-fim-de-ano.shtml",
-      "fonte": "Folha · Equilíbrio e Saúde",
-      "fontes": [
-        "Folha · Equilíbrio e Saúde",
-        "G1",
-        "BBC News Brasil"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-24T19:00:00.0000000+00:00",
-      "tags": [
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 90.3,
-      "coletada": "2026-12-24T20:31:40.8509571+00:00"
-    },
-    {
-      "id": "51ad5f02a96a",
-      "titulo": "José Sarney tem melhora e pode sair da UTI na semana que vem",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdllNS1BMNVdyYWRuMWRVWkVTNlZIVVJGeXdIZGIxYVUyUjV2S29fNmczWEEwV0dERzdhN1hQOHNnQkYzMi1jcG4wMTlBamlhTUhmdVdUVmc0bGJjWVdwWWNlMExqS2N1UTVzdTZYSzFublJERDdXSlVmSWhHcHVEV1dFVXJfdktkaHItdzlMUlV3U09lcWQ0M2VkLUlzc2F3QmRYeQ?oc=5",
-      "fonte": "Poder360",
-      "fontes": [
-        "Poder360"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-25T13:36:45.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 84.9,
-      "coletada": "2026-12-25T15:55:54.3411703+00:00"
-    },
-    {
-      "id": "6359fe6fd3f0",
-      "titulo": "Mulher queimada pelo ex no Acre é extubada, mas segue na UTI; suspeito ainda está foragido",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQemJ5MUNPdERoRmEwSDJBV3p0NGdBeGRMWkUxY3N6LW83cUxqTThEY21HVHVoTFY5ZGZXTDNPX2VzNG5mWmNUM2lXSzNNRUlON1ZJaXlKUjhnQzBLdWpfZm5hTUtVT0xFVlB0M20wTkYzN0NhQXN4RkkwcVFXc1dZZENHNmhIRHU1Y2c4cGlMSllFNnM0OTN0QWtDdHlqM29iVGR1alBmbTVKMUdvQS1YdDNYUmFVZGc4eHlZMzZHVE5HQ3F4dUozdWxKWlJZTXU5SkJQY0RaS0Vjd9IB6AFBVV95cUxQcElXejN3OFBPOGxydUUtRlJwNmQtWnV3bS1EN2tLTFFDYUVaaWstNFdiSWo5bkkwMjlIVlZjYUZwNjdjMF9zMXdZRm54cm1HNVBsTGpkZlRQbFR2TmUxUUlrTXZvTlFyWXVEU203S3plUFZqSEZnZGJjWHR4QWZiMnB3MEV2cHJNNjVLaXB1bG5nVDhzZnNEblU2VzBTV1E4N2ZWaWRoaENBMmQ4RVo3Y2hnbDczN2VGSFdIQjA2RUxabUhEQlp1eW9jcGFRNTNWT3lJOGlfU1A0YTFiZkt1SzhFN2dTZ3Vu?oc=5",
-      "fonte": "G1",
-      "fontes": [
-        "G1"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-24T18:55:55.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "emergencia",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 84.3,
-      "coletada": "2026-12-24T20:31:40.8509571+00:00"
-    },
-    {
-      "id": "40913fc5f371",
-      "titulo": "Bebê que se engasgou com milho de pipoca no AC recebe alta após 18 dias internado",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY0lCMGtjd3hqNXlRT0dVNWEyYmdtQXZkdEczWVJfWlVrRk51Um9ydzdGT0FFUDZCaXR3bU1UUFRCYklrN3I4UWJqWGlfVjZSZWd4VW9LbWxVTjNpS1NOLU9xSzNMRkMwcXNSUzRDcFFUa2poNzcyQkE5cExDZk5JOU95RXV6aExIZjJ0NXpLZnBVSUgtZjZzVklRT3haNThFcUp4OGVyZWU3NW52QmxHa2ctYV94cGt0eFJ5TXpDeFFRdGZxbnZBVEgyNmY3M0lN0gHfAUFVX3lxTE8xcC1CNjhvTVJZRHhvVGdmRVdubUZoQkZnSWZ2NjFKYmVDWGViODhMUzdUMkUwZHVFVGIwUnVxVzQtYVQ0X0E4S0tERnd4cjFlVDMwMWgtSnNiTFByYlV0dUtaWHJzcVdERE92RlcxU29yZ01rU3JFblh0am8wbUp6Z3M4T0pCSC1rWnVnWXZrSzZQUDh2VXhfWUZtOUw1U1FIVzlGZ1lkSkRrMnRpVmhYbi02NmhWd194dHhLME9CRGxjVEpyM3ltSkdGSzlfc2xSUHQ2cC1CRDk0eU5pQjg?oc=5",
-      "fonte": "G1",
-      "fontes": [
-        "G1",
-        "Terra"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-24T14:33:27.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "pediatria",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 84.1,
+      "pontos": 87.6,
       "coletada": "2026-12-25T15:55:54.3411703+00:00"
     }
   ]
