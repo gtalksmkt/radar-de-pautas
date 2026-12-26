@@ -1,0 +1,565 @@
+{
+  "pauta": {
+    "data": "2026-12-26",
+    "atualizado": "2026-12-26T15:10:13.0287282+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "534f48085396",
+        "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "b25b62da8cc0",
+        "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "20f6491dfd00",
+        "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "53a0557aa93f",
+        "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "aa4db8a2f20b",
+        "chamada": "O Ebola está avançando profundamente em uma das maiores florestas tropicais do mundo, levando a resposta à epidemia ao limite. Repórteres do The New York Times testemunharam os...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "534f48085396",
+          "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "b25b62da8cc0",
+          "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "659a6f65a7ff",
+          "chamada": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanec...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4ad9f636939f",
+          "chamada": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativ...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4e65592d2d62",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "534f48085396",
+          "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "b25b62da8cc0",
+          "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "659a6f65a7ff",
+          "chamada": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanec...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4ad9f636939f",
+          "chamada": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativ...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4e65592d2d62",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "534f48085396",
+          "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "b25b62da8cc0",
+          "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "659a6f65a7ff",
+          "chamada": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanec...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4ad9f636939f",
+          "chamada": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativ...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "20f6491dfd00",
+          "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "8a41207a967b",
+          "chamada": "Uma nova onda de calor assola o Brasil no início deste verão. No Rio, com sensação térmica de 44ºC por três dias seguidos, os atendimentos relacionados ao calor na rede municipa...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "20f6491dfd00",
+          "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "8fd6e4ded296",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "6a3533794f84",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "756df03e1977",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "534f48085396",
+          "b25b62da8cc0",
+          "a7ef345b53de",
+          "659a6f65a7ff"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Como ondas de calor podem afetar o sono e a saúde"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "534f48085396",
+          "b25b62da8cc0",
+          "a7ef345b53de",
+          "659a6f65a7ff"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Como ondas de calor podem afetar o sono e a saúde"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "534f48085396",
+          "b25b62da8cc0",
+          "a7ef345b53de",
+          "659a6f65a7ff"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Como ondas de calor podem afetar o sono e a saúde"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "8a41207a967b",
+          "20f6491dfd00",
+          "8fd6e4ded296",
+          "6a3533794f84"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Alerta de calor extremo: saiba quais são os problemas e riscos para saúde"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "534f48085396",
+      "titulo": "Como ondas de calor podem afetar o sono e a saúde",
+      "resumo": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde física e mental. Durante a onda de calor do verão passado no Hemisfério Norte, que provocou temperaturas recordes na Europa Ocidental, cerca de 65% dos adultos no Reino Unido relataram dificuldades para dormir, segundo uma pesquisa recente....",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/26/como-ondas-de-calor-podem-afetar-o-sono-e-a-saude.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T13:06:43.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 104.9,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "b25b62da8cc0",
+      "titulo": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos",
+      "resumo": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+      "link": "https://www.cnnbrasil.com.br/saude/acidentes-com-bicicletas-e-patinetes-eletricos-aumentam-entre-criancas-medica-alerta-para-riscos/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T12:12:02.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 104.3,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "a7ef345b53de",
+      "titulo": "Quais os riscos das altas temperaturas para o corpo? Saiba quando ficar em alerta e como se proteger",
+      "resumo": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Em meio à primeira onda de calor do verão, com os termômetros ficando até 7°C acima da média para o período, aumenta a preocupação para os efeitos das altas temperaturas no corpo. ➡️De forma geral, dois quadros são preocupantes e podem levar até a morte por alta exposição ao calor: Exaustão térmica (ou exaustão pelo calor), quando há u...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/26/quais-os-riscos-das-altas-temperaturas-para-o-corpo-saiba-quando-ficar-em-alerta-e-como-se-proteger.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T10:52:52.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 103.8,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "659a6f65a7ff",
+      "titulo": "Recorde de calor: é perigoso entrar no mar gelado em dias muito quentes? Entenda como evitar o choque térmico",
+      "resumo": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanece vigente até as 18h da próxima segunda-feira. Na quinta-feira, 291 cidades, 16 delas capitais, tiveram a véspera de Natal mais quente desde o início das medições oficiais. A cidade do Rio de Janeiro continuava ontem no nível 5 de calor, o...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/26/recorde-de-calor-e-perigoso-entrar-no-mar-gelado-em-dias-muito-quentes-entenda-como-evitar-o-choque-termico.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T10:35:21.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 103.2,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "4ad9f636939f",
+      "titulo": "Alimentação, roupa, treino: 13 dicas para reduzir o impacto (e o incômodo) do calor extremo",
+      "resumo": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativamente nossa saúde. A chave está em saber como se preparar para a ameaça representada pelo calor excessivo. Francisco Abelenda, médico do Departamento de Medicina Interna do Hospital Alemão, afirma que temperaturas extremas afetam o corpo e...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/26/alimentacao-roupa-treino-13-dicas-para-reduzir-o-impacto-e-o-incomodo-do-calor-extremo.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.6,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "8a41207a967b",
+      "titulo": "Alerta de calor extremo: saiba quais são os problemas e riscos para saúde",
+      "resumo": "Uma nova onda de calor assola o Brasil no início deste verão. No Rio, com sensação térmica de 44ºC por três dias seguidos, os atendimentos relacionados ao calor na rede municipal de urgência e emergência registraram aumento de 31,1%. Os prejuízos ao organismo causados pelas altas temperaturas vão muito além do desconforto. Veja regiões: Inmet emite alerta de calor extremo, com temperaturas 5°C acima da média, para...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/26/alerta-de-calor-extremo-saiba-quais-sao-os-problemas-e-riscos-para-saude.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T03:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.3,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "4e65592d2d62",
+      "titulo": "Bebê nasce em ambulância do Samu na manhã de Natal no litoral de SP",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR1JRQUpoYU52MFMwb0w4WFp3UEFmWjNUY04wU3h4WDFWZVZ6eHo2VGJHR18td3FodC1qWlJ2SlZVVlBKbjhXYkdSczZhc25WZk1rUFZGQy01Y3RsNnZKZVhNZVFyaDI0alp1TURuQkNDOXZodW1PUDBvUGI3MHhkdllhTWFRTW9qTEJQemp0N1RCV0ltTTdhelp1ZUFzcUEwWnZ4V1NsUWcwX3Ezd1p3eG5PQlp3ZkNsRG1Ha2NSeU41XzdqODIwYVJn0gHYAUFVX3lxTE81Q2U1ZnBXeFVwQ0NvYWlfQ1JaRHZXSmJhbllvVG8wVWltbDFkSFVKdFFSZkdMYXpfbnRqbUpBd25WeW5laWR0OGFYMG53NF9Xekd2OGNGQldVdVpqd0M3RVFLUmlyQ19zV1kxYVJFSmZOUV9Sd0hxSVpGYld1Nk1fVlZrLVFSaDlnNTlmWWlfMldfa1JvNUVtUnZsM2tfb2hiM05FbFBhbDM5ZWpNOGRnOG1QMzNNSl9Xa1hBM2RZWk1KS3d1QTZNdUhVdUJvMlNBYUVYMVdjeg?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "Band"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T09:22:51.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 96.7,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "20f6491dfd00",
+      "titulo": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI",
+      "resumo": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+      "link": "https://www.cnnbrasil.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil",
+        "Estadão",
+        "Terra",
+        "O POVO"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T01:12:03.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 94.9,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "53a0557aa93f",
+      "titulo": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+      "resumo": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados apresentam incidência de SRAG em nível alerta, risco ou alto risco, com tendência de crescimento no longo prazo. São eles: Pará, Maranhão, Mato Grosso do Sul, Minas Gerais, Rio...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-25T17:44:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 91.3,
+      "coletada": "2026-12-25T20:28:38.8491564+00:00"
+    },
+    {
+      "id": "aa4db8a2f20b",
+      "titulo": "Por que tem sido tão difícil conter o Ebola no Congo?",
+      "resumo": "O Ebola está avançando profundamente em uma das maiores florestas tropicais do mundo, levando a resposta à epidemia ao limite. Repórteres do The New York Times testemunharam os desafios enfrentados pelos profissionais de ajuda humanitária: poucas estradas pavimentadas e grandes rodovias que, com a chuva, se transformam em verdadeiros rios de lama. A lama, porém, não é o único perigo. Os jornalistas também viajaram...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/26/por-que-tem-sido-tao-dificil-conter-o-ebola-no-congo.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T12:45:13.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 88.9,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "8fd6e4ded296",
+      "titulo": "Curto-circuito deixa Pronto-Socorro da Santa Casa de Rio Grande sem atendimento e provoca transferência de pacientes da UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQSDNvaHpUVW5xMUY0SC1kTEFVcllWbWJ6X0FwR29TVTB0TWZNOXlLM0ZKNk1BckdlMkJiX1czVkgwX2MwTDNBR0UwOWF6Zy1hSkszQS1iRWc1UHZPLWlxbU1tSWxlaWhsRmpndFdBLTZ1NUh3b0YyYlhYdnlkUzlyVXc4MDVSOVRQWldacHcyTkEwZ05zdTdiZy14Zi1manRIaXRsY1RCeUNPWlRhS2NhMy00cXM3R0QwVll3enFUNHNiamtuUjNRanM1Zlo1SmpYNjVtc25CLWJNWDlfRGhIOFFzNHRaVUg2QWk4TU1LcE1BVl84VlUzMk83cVRMUjR2dDh2c2k5aVo0RkVfakVCY2MzdG13aFY4T1lPekh4Vm5fQmVfZWVia3JuV3pTeEljZHJLamVpeXp0VHZXcFE?oc=5",
+      "fonte": "GZH",
+      "fontes": [
+        "GZH"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T16:25:27.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 83.2,
+      "coletada": "2026-12-25T20:28:38.8491564+00:00"
+    },
+    {
+      "id": "6a3533794f84",
+      "titulo": "Família celebra o Natal pertinho do filho internado na UTI neonatal em Resende",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMmp2QXloMXREaW9wVC1MbU1WWFJ4VVNnNzVUUmFRVEtQOGoyNFFibEdSYW5oMmI1TWpLay1VVnRPQ0ZZbzhXMVgtOHFoVnc1NWx2amtPQjRIYXViQnNYaG56d2h1TnlZb2VSYm4xVW1ySmlib05jLXRmWUdmZS13aGlMRTVpYWdDOVhHMnRHUzZpcG93NzVJQnltSWRpZHZFWGlGdXpXOEs2d3JYWV9UdVRvUC1JQjJnNFBNNjNWZjdERnQwbnd3R3JXX0ZULVlSNEw1cnZaSVd1TWFScS1jalR4ZUJuMkxQMlpKMkVldmtqWGE3S1dCMEFBVlTSAYsCQVVfeXFMT18zWHI1b1FRQ05KQ183TWFOMGltam1kWEJ2QWstaTluNFpMM3l1QndmWlBMSHprM2lmTGFLbXZDVWNlUmFnUmhTdTdYRk1BZVhMMlVfRXM2X0hEYUtNOEdLSkpCajc2NUhvcXZ5LUpNNlIzTHgtajdBTW1EVXdJbDZucW9xcmZvd0VsMGJHb3JiQkJkYTU3d2FabjRsVHJOandvUkRpbFdfMlVUVm43dEs1WkZtZF9EdklBTU5DMkhTOFc3bkhFck9odVZEVGJXOG9zdVFRLXhqZnk1aU5lOFYtc01kMm5SX1U1Yk5BWXZPaE9LT3FSaV9SMENBTEN5X001bll0eVZVSXNF?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T22:51:14.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 83.1,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "756df03e1977",
+      "titulo": "Bebês da UTI neonatal ganham gorros e meias de Natal em Presidente Prudente",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT3pfTDFRMWgxTnlJUTJDM19CTmdGRFNzRjFsbHBtSmdLSG4yTW1lVGwyMXpRSXEzekNSRFZrSGYyTTd5ZjhDRmNEUjlqa2V0OUEtWXV2WkZYSWdhSDAwV25CRjc3a05MTFQ1Rk02NkhnODNPQktwcUd0ZFdSMkJybUVyWWRYdEVYTkhZekZRODFpZVNoWGJiUkNJaGd3SFEzSHFLWXFfaFEwTk9TUTN3ZUxUMks2dVdaWVYzV09JWkFrT0hCaUdVZXFlY0x5a2ZUTWN5VkJVcXEtVVpSekNtZWlpU2hDaUlkTXI1UkRxVWtWUlZZUFHSAYQCQVVfeXFMTzVyMUNoZWN0Y09ncHdGaERTNmNHLUVQenFDa2xybW9vb1RMTlVOMGNhQVh6RVZIS2R4aV9mQ2dwWUxKMk4yOGZMZC1kb1NfMTE3ZFI2WFl0WVdiSno5dkN1aEVvbnF5V1VJTEswdTZIdmxMRW03ZFhfMWtBRy1SZERTY3pla1ZvZGhOSTFuSkUxaFFuNVphNUtrNk5FaWJwR3RNcWZ3dTk1WGpVNWliZzk3ZnBsalFMRGN4ZmtXTHRLWFRHNUNWLTNYZjdJTkFkNjg0R1dWV0c1b1BOd2xNYmRjblA1T0tlWTdVQUpwdDJ2cDJ6cWFjaExNUVkzUGI1eDhyek8?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T16:38:43.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 79.2,
+      "coletada": "2026-12-25T20:28:38.8491564+00:00"
+    }
+  ]
+}

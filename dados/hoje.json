@@ -1,19 +1,26 @@
 {
-  "data": "2026-12-25",
-  "atualizado": "2026-12-25T20:28:38.8491564+00:00",
+  "data": "2026-12-26",
+  "atualizado": "2026-12-26T15:10:13.0287282+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "346138f8d762",
-      "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
+      "id": "534f48085396",
+      "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
       "por_que_importa": "",
-      "formato": "Reels",
+      "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "58baab873bec",
-      "chamada": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com meno...",
+      "id": "b25b62da8cc0",
+      "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "20f6491dfd00",
+      "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
@@ -26,52 +33,45 @@
       "gancho": ""
     },
     {
-      "id": "b2585c52e75c",
-      "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
+      "id": "aa4db8a2f20b",
+      "chamada": "O Ebola está avançando profundamente em uma das maiores florestas tropicais do mundo, levando a resposta à epidemia ao limite. Repórteres do The New York Times testemunharam os...",
       "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "20f6491dfd00",
-      "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
+      "formato": "Reels",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "346138f8d762",
-        "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "b2585c52e75c",
-        "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
+        "id": "534f48085396",
+        "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "67581c0aee26",
-        "chamada": "Técnica combina cinco golpes nas costas e cinco compressões no tórax enquanto se aguarda o socorro médico; prevenção exige atenção durante alimentação e brincadeiras",
+        "id": "b25b62da8cc0",
+        "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "f5a11153e7ac",
-        "chamada": "",
+        "id": "659a6f65a7ff",
+        "chamada": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanec...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "8fd6e4ded296",
+        "id": "4ad9f636939f",
+        "chamada": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativ...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "4e65592d2d62",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -80,36 +80,36 @@
     ],
     "pediatria": [
       {
-        "id": "346138f8d762",
-        "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "58baab873bec",
-        "chamada": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com meno...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "53a0557aa93f",
-        "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "b2585c52e75c",
-        "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
+        "id": "534f48085396",
+        "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "67581c0aee26",
-        "chamada": "Técnica combina cinco golpes nas costas e cinco compressões no tórax enquanto se aguarda o socorro médico; prevenção exige atenção durante alimentação e brincadeiras",
+        "id": "b25b62da8cc0",
+        "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "659a6f65a7ff",
+        "chamada": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanec...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "4ad9f636939f",
+        "chamada": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativ...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "4e65592d2d62",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -117,42 +117,49 @@
     ],
     "clinica": [
       {
-        "id": "346138f8d762",
-        "chamada": "O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte d...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "58baab873bec",
-        "chamada": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com meno...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "53a0557aa93f",
-        "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "b2585c52e75c",
-        "chamada": "Beber uma cerveja para \"curar\" a ressaca não elimina o problema, mas adia seus efeitos ao introduzir novamente álcool no organismo. A ressaca está relacionada, entre outros fato...",
+        "id": "534f48085396",
+        "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "7600705a69e4",
-        "chamada": "A ‘inteligência epidemiológica’ avançou muito com a incorporação de novas tecnologias. Porém, especialistas discutem os desafios para que se torne acessível à realidade brasilei...",
+        "id": "b25b62da8cc0",
+        "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "659a6f65a7ff",
+        "chamada": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanec...",
         "por_que_importa": "",
         "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "4ad9f636939f",
+        "chamada": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativ...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "20f6491dfd00",
+        "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "intensiva": [
+      {
+        "id": "8a41207a967b",
+        "chamada": "Uma nova onda de calor assola o Brasil no início deste verão. No Rio, com sensação térmica de 44ºC por três dias seguidos, os atendimentos relacionados ao calor na rede municipa...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
       {
         "id": "20f6491dfd00",
         "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
@@ -168,7 +175,7 @@
         "gancho": ""
       },
       {
-        "id": "61fb5ff45fa5",
+        "id": "6a3533794f84",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -176,13 +183,6 @@
       },
       {
         "id": "756df03e1977",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "c03d96a783b9",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "346138f8d762",
-        "b2585c52e75c",
-        "67581c0aee26",
-        "f5a11153e7ac"
+        "534f48085396",
+        "b25b62da8cc0",
+        "a7ef345b53de",
+        "659a6f65a7ff"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger"
+          "formato": "Carrossel",
+          "ideia": "Como ondas de calor podem afetar o sono e a saúde"
         },
         {
           "formato": "Carrossel",
-          "ideia": "Tomar cerveja acaba com a ressaca? Veja o que dizem os estudos sobre os efeitos do álcool no organismo"
+          "ideia": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "346138f8d762",
-        "58baab873bec",
-        "53a0557aa93f",
-        "b2585c52e75c"
+        "534f48085396",
+        "b25b62da8cc0",
+        "a7ef345b53de",
+        "659a6f65a7ff"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger"
+          "formato": "Carrossel",
+          "ideia": "Como ondas de calor podem afetar o sono e a saúde"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia"
+          "formato": "Carrossel",
+          "ideia": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "346138f8d762",
-        "58baab873bec",
-        "53a0557aa93f",
-        "b2585c52e75c"
+        "534f48085396",
+        "b25b62da8cc0",
+        "a7ef345b53de",
+        "659a6f65a7ff"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger"
+          "formato": "Carrossel",
+          "ideia": "Como ondas de calor podem afetar o sono e a saúde"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia"
+          "formato": "Carrossel",
+          "ideia": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "8a41207a967b",
         "20f6491dfd00",
         "8fd6e4ded296",
-        "61fb5ff45fa5",
-        "756df03e1977"
+        "6a3533794f84"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI"
+          "formato": "Reels",
+          "ideia": "Alerta de calor extremo: saiba quais são os problemas e riscos para saúde"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Curto-circuito deixa Pronto-Socorro da Santa Casa de Rio Grande sem atendimento e provoca transferência de pacientes da UTI"
+          "ideia": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI"
         }
       ],
       "especialidade": "intensiva"
