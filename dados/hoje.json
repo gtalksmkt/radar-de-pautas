@@ -1,52 +1,73 @@
 {
-  "data": "2026-12-26",
-  "atualizado": "2026-12-26T15:10:13.0287282+00:00",
+  "data": "2026-12-27",
+  "atualizado": "2026-12-27T15:34:56.0399468+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "534f48085396",
-      "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "b25b62da8cc0",
-      "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
-    },
-    {
-      "id": "20f6491dfd00",
-      "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+      "id": "f711e2a92110",
+      "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
     },
     {
-      "id": "53a0557aa93f",
-      "chamada": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta...",
+      "id": "04f25cbc2e38",
+      "chamada": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morre...",
       "por_que_importa": "",
-      "formato": "Reels",
+      "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "aa4db8a2f20b",
-      "chamada": "O Ebola está avançando profundamente em uma das maiores florestas tropicais do mundo, levando a resposta à epidemia ao limite. Repórteres do The New York Times testemunharam os...",
+      "id": "64012668661a",
+      "chamada": "Mães e pais de adolescentes com obesidade agora têm um novo assunto a tratar com endocrinologistas e nutrólogos nos consultórios e clínicas brasileiros. Ao longo das consultas,...",
       "por_que_importa": "",
-      "formato": "Reels",
+      "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "1ee0a64517aa",
+      "chamada": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse...",
+      "por_que_importa": "",
+      "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "a4c78c01c10b",
+      "chamada": "Estatuto do Paciente, imunoterapia no SUS e exame para novos médicos estão entre as normas; parte delas só começa a valer em 2027",
+      "por_que_importa": "",
+      "formato": "Notícia rápida",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "534f48085396",
-        "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
+        "id": "f711e2a92110",
+        "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "04f25cbc2e38",
+        "chamada": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morre...",
         "por_que_importa": "",
         "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "0740e5d6106a",
+        "chamada": "Em meio ao crescente debate sobre saúde mental, o cardiologista Mario Boskis alertou para as consequências do estresse crônico e seu impacto direto no organismo. A ceia de Natal...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "ec3cccda623d",
+        "chamada": "Vítimas fatais são idosos que residiam no estabelecimento, e sobreviventes foram encaminhados à rede hospitalar da região; bombeiros fizeram transferência aérea de homem que sof...",
+        "por_que_importa": "",
+        "formato": "Reels",
         "gancho": ""
       },
       {
@@ -54,36 +75,29 @@
         "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
         "por_que_importa": "",
         "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "659a6f65a7ff",
-        "chamada": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanec...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "4ad9f636939f",
-        "chamada": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativ...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "4e65592d2d62",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "pediatria": [
       {
-        "id": "534f48085396",
-        "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
+        "id": "f711e2a92110",
+        "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "64012668661a",
+        "chamada": "Mães e pais de adolescentes com obesidade agora têm um novo assunto a tratar com endocrinologistas e nutrólogos nos consultórios e clínicas brasileiros. Ao longo das consultas,...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "1ee0a64517aa",
+        "chamada": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -94,22 +108,8 @@
         "gancho": ""
       },
       {
-        "id": "659a6f65a7ff",
-        "chamada": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanec...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "4ad9f636939f",
-        "chamada": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativ...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "4e65592d2d62",
-        "chamada": "",
+        "id": "cb3468e6eaa5",
+        "chamada": "A noite de 31 de dezembro costuma concentrar os momentos mais memoráveis ​​à mesa, mas as horas que antecedem a meia-noite representam o desafio habitual para qualquer anfitrião...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -117,10 +117,31 @@
     ],
     "clinica": [
       {
-        "id": "534f48085396",
-        "chamada": "Calor no Rio Reprodução/TV Globo À medida que o planeta aquece, especialistas alertam que a privação de sono provocada pelas altas temperaturas pode agravar problemas de saúde f...",
+        "id": "f711e2a92110",
+        "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "04f25cbc2e38",
+        "chamada": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morre...",
         "por_que_importa": "",
         "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "0740e5d6106a",
+        "chamada": "Em meio ao crescente debate sobre saúde mental, o cardiologista Mario Boskis alertou para as consequências do estresse crônico e seu impacto direto no organismo. A ceia de Natal...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "1ee0a64517aa",
+        "chamada": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -129,60 +150,39 @@
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
-      },
-      {
-        "id": "659a6f65a7ff",
-        "chamada": "O Brasil vive uma intensa onda de calor em meio a um alerta vermelho de \"grande perigo\" do Instituto Nacional de Meteorologia (Inmet) que atravessa mais de 10 estados e permanec...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "4ad9f636939f",
-        "chamada": "Com a chegada do verão, milhões de pessoas enfrentam o calor extremo. Especialistas alertaram para os perigos desse forno atmosférico para o corpo humano: ele afeta significativ...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "20f6491dfd00",
-        "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
       }
     ],
     "intensiva": [
       {
-        "id": "8a41207a967b",
-        "chamada": "Uma nova onda de calor assola o Brasil no início deste verão. No Rio, com sensação térmica de 44ºC por três dias seguidos, os atendimentos relacionados ao calor na rede municipa...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "20f6491dfd00",
-        "chamada": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+        "id": "f711e2a92110",
+        "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "8fd6e4ded296",
+        "id": "54de7950dd85",
+        "chamada": "Ex-presidente, de 96 anos, está com infecções sob controle, mas permanece na UTI do Hospital Sírio-Libanês, em São Paulo, sem previsão de alta",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "cfb62e1dbcd8",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "6a3533794f84",
+        "id": "f66f1b4941d2",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "756df03e1977",
+        "id": "e41472c6f125",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "534f48085396",
-        "b25b62da8cc0",
-        "a7ef345b53de",
-        "659a6f65a7ff"
+        "f711e2a92110",
+        "04f25cbc2e38",
+        "0740e5d6106a",
+        "ec3cccda623d"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Como ondas de calor podem afetar o sono e a saúde"
+          "formato": "Notícia rápida",
+          "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
         },
         {
           "formato": "Carrossel",
-          "ideia": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos"
+          "ideia": "Calor intenso faz mal aos pets: veja 10 dicas de como refrescar cães e gatos"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "534f48085396",
-        "b25b62da8cc0",
-        "a7ef345b53de",
-        "659a6f65a7ff"
+        "f711e2a92110",
+        "64012668661a",
+        "1ee0a64517aa",
+        "b25b62da8cc0"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Como ondas de calor podem afetar o sono e a saúde"
+          "formato": "Notícia rápida",
+          "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos"
+          "formato": "Notícia rápida",
+          "ideia": "'Não aguento mais ver minha filha chorar porque fica feia de biquini': como os pais lidam com o uso de canetas emagrecedoras por adolescentes"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "534f48085396",
-        "b25b62da8cc0",
-        "a7ef345b53de",
-        "659a6f65a7ff"
+        "f711e2a92110",
+        "04f25cbc2e38",
+        "0740e5d6106a",
+        "64012668661a"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Como ondas de calor podem afetar o sono e a saúde"
+          "formato": "Notícia rápida",
+          "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
         },
         {
           "formato": "Carrossel",
-          "ideia": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos"
+          "ideia": "Calor intenso faz mal aos pets: veja 10 dicas de como refrescar cães e gatos"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "8a41207a967b",
+        "f711e2a92110",
+        "54de7950dd85",
         "20f6491dfd00",
-        "8fd6e4ded296",
-        "6a3533794f84"
+        "949d2eba303b"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Alerta de calor extremo: saiba quais são os problemas e riscos para saúde"
+          "formato": "Notícia rápida",
+          "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI"
+          "ideia": "Sarney apresenta melhora, volta a caminhar e conversa normalmente, diz médico à CNN"
         }
       ],
       "especialidade": "intensiva"

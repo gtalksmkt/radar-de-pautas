@@ -1,0 +1,596 @@
+{
+  "pauta": {
+    "data": "2026-12-27",
+    "atualizado": "2026-12-27T15:34:56.0399468+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "f711e2a92110",
+        "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "04f25cbc2e38",
+        "chamada": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morre...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "64012668661a",
+        "chamada": "Mães e pais de adolescentes com obesidade agora têm um novo assunto a tratar com endocrinologistas e nutrólogos nos consultórios e clínicas brasileiros. Ao longo das consultas,...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "1ee0a64517aa",
+        "chamada": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "a4c78c01c10b",
+        "chamada": "Estatuto do Paciente, imunoterapia no SUS e exame para novos médicos estão entre as normas; parte delas só começa a valer em 2027",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "f711e2a92110",
+          "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "04f25cbc2e38",
+          "chamada": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morre...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "0740e5d6106a",
+          "chamada": "Em meio ao crescente debate sobre saúde mental, o cardiologista Mario Boskis alertou para as consequências do estresse crônico e seu impacto direto no organismo. A ceia de Natal...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "ec3cccda623d",
+          "chamada": "Vítimas fatais são idosos que residiam no estabelecimento, e sobreviventes foram encaminhados à rede hospitalar da região; bombeiros fizeram transferência aérea de homem que sof...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "b25b62da8cc0",
+          "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "f711e2a92110",
+          "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "64012668661a",
+          "chamada": "Mães e pais de adolescentes com obesidade agora têm um novo assunto a tratar com endocrinologistas e nutrólogos nos consultórios e clínicas brasileiros. Ao longo das consultas,...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "1ee0a64517aa",
+          "chamada": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "b25b62da8cc0",
+          "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "cb3468e6eaa5",
+          "chamada": "A noite de 31 de dezembro costuma concentrar os momentos mais memoráveis ​​à mesa, mas as horas que antecedem a meia-noite representam o desafio habitual para qualquer anfitrião...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "f711e2a92110",
+          "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "04f25cbc2e38",
+          "chamada": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morre...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "0740e5d6106a",
+          "chamada": "Em meio ao crescente debate sobre saúde mental, o cardiologista Mario Boskis alertou para as consequências do estresse crônico e seu impacto direto no organismo. A ceia de Natal...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "1ee0a64517aa",
+          "chamada": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "b25b62da8cc0",
+          "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "f711e2a92110",
+          "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "54de7950dd85",
+          "chamada": "Ex-presidente, de 96 anos, está com infecções sob controle, mas permanece na UTI do Hospital Sírio-Libanês, em São Paulo, sem previsão de alta",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "cfb62e1dbcd8",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "f66f1b4941d2",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "e41472c6f125",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f711e2a92110",
+          "04f25cbc2e38",
+          "0740e5d6106a",
+          "ec3cccda623d"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Calor intenso faz mal aos pets: veja 10 dicas de como refrescar cães e gatos"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f711e2a92110",
+          "64012668661a",
+          "1ee0a64517aa",
+          "b25b62da8cc0"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "'Não aguento mais ver minha filha chorar porque fica feia de biquini': como os pais lidam com o uso de canetas emagrecedoras por adolescentes"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f711e2a92110",
+          "04f25cbc2e38",
+          "0740e5d6106a",
+          "64012668661a"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Calor intenso faz mal aos pets: veja 10 dicas de como refrescar cães e gatos"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f711e2a92110",
+          "54de7950dd85",
+          "20f6491dfd00",
+          "949d2eba303b"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Sarney apresenta melhora, volta a caminhar e conversa normalmente, diz médico à CNN"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "f711e2a92110",
+      "titulo": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?",
+      "resumo": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida que envelhecemos, a proporção de água no organismo diminui, chegando a cerca de 60% na idade adulta. As células gordurosas têm um teor de água mais baixo do que as demais. Assim, pessoas com sobrepeso tendem a apresentar uma proporção menor...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/27/agua-organismo.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T14:26:18.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 113.4,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "04f25cbc2e38",
+      "titulo": "Calor intenso faz mal aos pets: veja 10 dicas de como refrescar cães e gatos",
+      "resumo": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morrer de calor não é figura de linguagem: é um risco real, alertam cientistas. E não o risco não é só para humanos. Muitos minimizam os danos que o sol forte e abafado pode causar nos pets. Sem os cuidados certos, cães e gatos podem sofrer com...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/27/calor-intenso-faz-mal-aos-pets-veja-10-dicas-de-como-refrescar-caes-e-gatos.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T11:24:06.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 97.8,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "0740e5d6106a",
+      "titulo": "Palpitações, insônia e dor de cabeça: veja sinais de que o estresse pode estar afetando o coração",
+      "resumo": "Em meio ao crescente debate sobre saúde mental, o cardiologista Mario Boskis alertou para as consequências do estresse crônico e seu impacto direto no organismo. A ceia de Natal aumentou seu colesterol? Veja o que fazer agora Recorde de calor: é perigoso entrar no mar gelado em dias muito quentes? Entenda como evitar o choque térmico — Tudo o que começa na mente chega ao corpo — afirmou, ao explicar como os proces...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/27/palpitacoes-insonia-e-dor-de-cabeca-veja-sinais-de-que-o-estresse-pode-estar-afetando-o-coracao.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T06:00:01.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 94.4,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "ec3cccda623d",
+      "titulo": "Prefeitura decreta emergência em área de incêndio com 14 mortos em casa de repouso em SC",
+      "resumo": "Vítimas fatais são idosos que residiam no estabelecimento, e sobreviventes foram encaminhados à rede hospitalar da região; bombeiros fizeram transferência aérea de homem que sofreu queimaduras ao ajudar no resgate",
+      "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/prefeitura-decreta-emergencia-em-area-de-incendio-com-14-mortos-em-casa-de-repouso-em-sc/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T12:56:26.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 93.3,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "64012668661a",
+      "titulo": "'Não aguento mais ver minha filha chorar porque fica feia de biquini': como os pais lidam com o uso de canetas emagrecedoras por adolescentes",
+      "resumo": "Mães e pais de adolescentes com obesidade agora têm um novo assunto a tratar com endocrinologistas e nutrólogos nos consultórios e clínicas brasileiros. Ao longo das consultas, os especialistas têm relatado que há dúvidas acerca dos medicamentos análogos do GLP-1, as canetas emagrecedoras. Alguns querem saber, por exemplo, se esse tipo de droga pode ter um resultado positivo a pacientes tão jovens, outros pedem qu...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/27/nao-aguento-mais-ver-minha-filha-chorar-porque-fica-feia-de-biquini-como-os-pais-lidam-com-o-uso-de-canetas-emagrecedoras-por-adolescentes.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T07:30:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.6,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "1ee0a64517aa",
+      "titulo": "Pobreza na infância pode deixar marcas hormonais e inflamatórias no corpo",
+      "resumo": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse impacta no sistema imunológico e aumenta risco de doenças crônicas",
+      "link": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7551696-pobreza-na-infancia-pode-deixar-marcas-hormonais-e-inflamatorias-no-corpo.html",
+      "fonte": "Correio Braziliense",
+      "fontes": [
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T08:00:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.6,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "b25b62da8cc0",
+      "titulo": "Acidentes com bicicletas e patinetes elétricos aumentam entre crianças; médica alerta para riscos",
+      "resumo": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+      "link": "https://www.cnnbrasil.com.br/saude/acidentes-com-bicicletas-e-patinetes-eletricos-aumentam-entre-criancas-medica-alerta-para-riscos/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T12:12:02.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 91.0,
+      "coletada": "2026-12-26T15:10:13.0287282+00:00"
+    },
+    {
+      "id": "cb3468e6eaa5",
+      "titulo": "12 atividades para a sua festa de Ano Novo: ideias originais e jogos simples para desfrutar",
+      "resumo": "A noite de 31 de dezembro costuma concentrar os momentos mais memoráveis ​​à mesa, mas as horas que antecedem a meia-noite representam o desafio habitual para qualquer anfitrião: como manter o ambiente animado sem recorrer sempre à mesma rotina? 'Não aguento mais ver minha filha chorar porque fica feia de biquini': como os pais lidam com o uso de canetas emagrecedoras por adolescentes História de amor: o sexo tinh...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/27/12-atividades-para-a-sua-festa-de-ano-novo-ideias-originais-jogos-simples-e-atividades-para-desfrutar.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T12:44:43.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 89.3,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "a4c78c01c10b",
+      "titulo": "O que mudou na saúde em 2026: relembre as leis sancionadas no ano",
+      "resumo": "Estatuto do Paciente, imunoterapia no SUS e exame para novos médicos estão entre as normas; parte delas só começa a valer em 2027",
+      "link": "https://www.cnnbrasil.com.br/saude/o-que-mudou-na-saude-em-2026-relembre-as-leis-sancionadas-no-ano/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T08:00:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 85.6,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "54de7950dd85",
+      "titulo": "Sarney apresenta melhora, volta a caminhar e conversa normalmente, diz médico à CNN",
+      "resumo": "Ex-presidente, de 96 anos, está com infecções sob controle, mas permanece na UTI do Hospital Sírio-Libanês, em São Paulo, sem previsão de alta",
+      "link": "https://www.cnnbrasil.com.br/politica/sarney-apresenta-melhora-volta-a-caminhar-e-conversa-normalmente-diz-medico-a-cnn/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T21:37:57.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 83.0,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "20f6491dfd00",
+      "titulo": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI",
+      "resumo": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+      "link": "https://www.cnnbrasil.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil",
+        "Estadão",
+        "Terra",
+        "O POVO"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-25T01:12:03.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 81.6,
+      "coletada": "2026-12-25T15:55:54.3411703+00:00"
+    },
+    {
+      "id": "949d2eba303b",
+      "titulo": "Aos 96 anos, José Sarney apresenta melhora e volta a caminhar",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkw1Nm1CWlJsT0lyTFRrdHdOazJVTFBEYm9fcmRub1RyYmJfa19MMkVPbGg1MGdzWFNrU0U2YzExallqWVQ1YWVPZFo1MU1RLXJkWUdrTnBvWmRhZ0NZSmZBVWJNLUdRdHZ3Z1d4cDVrTXNOcWlacGcxSFZpLV9qMjZMTE9sWVdyQW5qMi00M3lRY3dEdTRiQmJoRUN1NDFQblRlVk1sVGFRY1NiUmR6VWdHVkFDM1ZOUkdBTFgwUkI4YTVTQkVR0gHMAUFVX3lxTE5tdTEzRXhxVmhLOFd2bXUwRk1vdzBvR3JnVDY3UFZEdlYtVk44dGhtVlU5LVNKYUNVY1JlVGZhQXE2R042YkVkV3J0dVpLMXBkaVdTbDJnYVFfeWMwOXJ0OEJiX0Q0VWxqaGdJa2pGQVN3WlduYkhtMDhnaGdWMERuZDlvOUdINE5kQ2xPTndjMkV6QWY5ZkpmWHZhR2lma0FhbmgxRWlpN2xWTXhyN0Y4WDAzT3ByUGRDMDJQbDkyT0JlbTh1VUJFTGpodQ?oc=5",
+      "fonte": "Correio Braziliense",
+      "fontes": [
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T23:25:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 77.1,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "cfb62e1dbcd8",
+      "titulo": "'Achamos que ele não iria sobreviver', diz esposa de trabalhador que ficou soterrado no interior de SP",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORjl1UkFsS0RvM1R1MUpWZ1QyRUlxLWdLNHdvay0xXzdDRWNuN0dkVno3SzBhcTdBcXlZU3c5TVFHU19ncXFfSS1kd0tfVFVGbnpfU0VUWjNuQlRlNUVIV0l5c2JiV09yc3N6TW9JeG5mYVBjRmFJUjIzWW8ybDNfYTliN0ctYzhLNG5iRUNZZVRFVk9GMWlhXzU2Uk1RZXlrbnRuWW1XZ2wxd3dEd3N6Y3doU2d4RTEwM2RwRlgtTktkZHNwaDRXX2pxRzRJMmY1UUx5X1dlOUhNU2c5VFZkN1UyYWZSdVR4MHhySTBOVTlqU2NZ0gGDAkFVX3lxTE9STGpqcmZFb1NSY1djdDVUNEJqd2NROTItbTI2OF80endxSTlTQ0ZkSHRhalFPNk1ZTVNTLW9vOXY1ODZTMTREMktwSHFrMEJVSU02dzM2N1JZQWlRTDBxdjRuTDVXNWlVc1pVTlpWbHBXdGNQX2JMY3plelFmX2Q1aUt4NEJIdDdWT0VSMmt0WkpqM3JMWnd5Q3pXRWJDTVd2TmpoX0hzb0F3SENCWlZBb2JfMWUydlV6NUZhRDlIOWszNC13aW1wRDEwSW1ZRG13N0pwM01QSXVNUWxHb1dQa3ljQzlZbjBMOThHLUdGRFd4clQwc3VCdzZabkNlNWt5aVk?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T19:36:08.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 74.9,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "f66f1b4941d2",
+      "titulo": "Preso desde setembro, Milton Leite está na UTI de hospital particular em SP",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNclBBSXZQUWcxQXNLMTdkX0FxWWl6aTdFblV3VlIzMElXd0VxRlpmd3NqNF84bjZ1MEt6NHZlaml6aEpnOVRSaG96QmdCNklRSlR1LVktdUdBeWhtbHNDcUlmYXcwWlpnUDFad1A4SXlxVmhtZ0Z4dGhhdklqYmZGUDl5enpXZFlzWUd1UzBuaUt3TDVRM21RXy1ub2ktMzMzZlBUb1BTT2VuY0thRTdCMXVkOWYxNC1VZVdaZTVR?oc=5",
+      "fonte": "Metrópoles",
+      "fontes": [
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T19:57:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 74.9,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    },
+    {
+      "id": "e41472c6f125",
+      "titulo": "Nova UTI do Hospital Regional de Sobradinho passa a ter 10 leitos",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSndrN2YzbUcya3dhREtGRVVmMjVHY2RjcEJwTDJnanFhUDZieEozLVF5N0RDUFNqQ2daQTlJeHZvSFZMVHUxSUd1NDd4cVRqa3hTVHhJb0gxMXFLaFFSRVVIRXVRWHVtNThUN09ZZEV0VlRhaDlVNmlGTENyeEZacjVldVAzU1lveUpQclFaQTZibkV6bUktZFAtVVZ4S01ESzRVaFZPRERDOGtYUHRYUno0TDJlQXBUSWRTLTNlZDcwYW9rRjBtRmtMTzhhUdIB0wFBVV95cUxPaXVNYkxFdGhLQ2Nyb3I1Vnk4ejRZalBCOGVUSHh1aHdZWjdFS3JDNlg3d0lyRUpNWW9XSkJHWWs4bVpLT3c1b3ptNTdMZndCQl9nY0NZQ0cyWndKbm03RlY1M3F6Y2I4aTR4UGRuYzgtcDh3QWZkcGNLVjJmVGh6YWNRczZpc2hOUFJFbnd2RDdtc21rWWMzZnp5XzFOVUZEUkFIZk82VkRHblNHQzRNZVhZd3N6aTdRekxHVi10aF95NktEdU5oNllzektMa0FNZnlN?oc=5",
+      "fonte": "Correio Braziliense",
+      "fontes": [
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-26T15:23:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 72.7,
+      "coletada": "2026-12-27T15:34:56.0399468+00:00"
+    }
+  ]
+}
