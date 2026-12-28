@@ -1,0 +1,600 @@
+{
+  "pauta": {
+    "data": "2026-12-28",
+    "atualizado": "2026-12-28T19:21:48.4642565+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "0b1c0fc47fd3",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "f84a289fc53c",
+        "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "186c40007902",
+        "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "d0a49c0a42ea",
+        "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "12e572d315b2",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de lotes falsificados do produto Sculptra (ácido polilático), um bioestimulador de colágeno. A resoluç...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "f84a289fc53c",
+          "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "d0a49c0a42ea",
+          "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "8e36a30d9842",
+          "chamada": "A recente onda de calor que atinge o Brasil tem levado as temperaturas a baterem recordes em diversas cidades do país. Em meio ao calorão e nesse período de festas, praias e pis...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "993c14642f58",
+          "chamada": "Colisão frontal ocorreu em Água Doce; vítimas que morreram estavam no mesmo veículo, enquanto menina de 12 anos foi encaminhada a hospital em Joaçaba",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "479fc2a5cb0f",
+          "chamada": "Uma elevação repentina da pressão exige calma e atenção aos sintomas que podem indicar uma emergência. The post O que fazer para ajudar alguém com pressão alta? first appeared o...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "0b1c0fc47fd3",
+          "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "f84a289fc53c",
+          "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "186c40007902",
+          "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "d0a49c0a42ea",
+          "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "8e36a30d9842",
+          "chamada": "A recente onda de calor que atinge o Brasil tem levado as temperaturas a baterem recordes em diversas cidades do país. Em meio ao calorão e nesse período de festas, praias e pis...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "0b1c0fc47fd3",
+          "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "f84a289fc53c",
+          "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "186c40007902",
+          "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "d0a49c0a42ea",
+          "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "4f39078cb195",
+          "chamada": "A Organização Mundial da Saúde (OMS) classificou como moderado o risco global à saúde pública associado aos vírus da dengue, do chikungunya e da Zika. Em alerta divulgado este m...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "c43cf94361ad",
+          "chamada": "Até quando vai a onda de calor em Goiás? O clínico geral prescreve 50 miligramas de um betabloqueador, duas vezes ao dia, para uma pessoa de 70 anos com insuficiência cardíaca c...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "07b3f61052ea",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "cbb4e2471ce3",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "78d4c7e31506",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "779be5dcfb7c",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "f84a289fc53c",
+          "d0a49c0a42ea",
+          "8e36a30d9842",
+          "c43cf94361ad"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Adolescentes que usam IA no dever de casa têm pior desempenho cognitivo, aponta estudo"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "0b1c0fc47fd3",
+          "f84a289fc53c",
+          "186c40007902",
+          "bee2764b207d"
+        ],
+        "ideias": [
+          {
+            "formato": "Debate",
+            "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "0b1c0fc47fd3",
+          "f84a289fc53c",
+          "186c40007902",
+          "bee2764b207d"
+        ],
+        "ideias": [
+          {
+            "formato": "Debate",
+            "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "c43cf94361ad",
+          "07b3f61052ea",
+          "cbb4e2471ce3",
+          "78d4c7e31506"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Calor extremo pode mudar o efeito de remédios e aumentar riscos para idosos; entenda"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "MPF monitora ações contra falta de medicamentos em UTI de hospital"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "0b1c0fc47fd3",
+      "titulo": "Anvisa aprova registro de insulina de aplicação semanal",
+      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e indicada para o tratamento de adultos com diabetes tipo 2. A resolução foi publicada nesta segunda-feira (28) no Diário Oficial da União. Em nota, a Anvisa informou que a eliminação mais lenta desse tipo de insulina é resultado de três caracte...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-28T18:23:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 108.4,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "f84a289fc53c",
+      "titulo": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais",
+      "resumo": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de monitoramento da pasta, 483 municípios estão em alerta para excesso de calor nesta segunda, sendo 323 em nível severo e 160 em nível baixo. A projeção para o período de Ano Novo indica um agravamento expressivo no cenário: entre os dias 28...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/28/calor-extremo-no-pais-ministerio-da-saude-reforca-orientacoes-para-populacao-se-proteger-veja-quais.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T15:21:55.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 103.8,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "186c40007902",
+      "titulo": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação",
+      "resumo": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores apresentado ao presidente da República denunciou que as crianças internadas no pioneiro Hospital Nacional de Alienados, situado na Praia Vermelha, no Rio de Janeiro, viviam em situação precária: “…algumas em camisola, muitas vezes seminuas...",
+      "link": "https://agencia.fiocruz.br/historia-da-crianca-anormal-revela-persistencia-de-logicas-de-normalizacao-e-exclusao-na-educacao",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-28T15:44:28.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 100.8,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "bee2764b207d",
+      "titulo": "Nav. ed. pt Fio da Historia 'criança anormal'",
+      "resumo": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada Estudo analisa práticas adotadas no primeiro pavilhão psiquiátrico exclusivo para o público infantil do Brasil",
+      "link": "https://agencia.fiocruz.br/nav-ed-pt-fio-da-historia-crianca-anormal",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-28T15:50:32.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 100.8,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "d0a49c0a42ea",
+      "titulo": "Adolescentes que usam IA no dever de casa têm pior desempenho cognitivo, aponta estudo",
+      "resumo": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacidade cognitiva, em comparação com jovens que não recorriam a essas ferramentas. A associação foi identificada em um estudo publicado em 15 de dezembro na revista científica BMC Medicine, que analisou dados de 780 participantes de uma pesquisa...",
+      "link": "https://oglobo.globo.com/saude/epoca/noticia/2026/12/28/uso-de-ia-para-fazer-dever-de-casa-pode-estar-associada-a-pior-desempenho-cognitivo-entre-adolescentes-aponta-estudo.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T07:00:01.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 99.3,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "8e36a30d9842",
+      "titulo": "Vai à praia com crianças? Veja os cuidados necessários em meio à onda de calor",
+      "resumo": "A recente onda de calor que atinge o Brasil tem levado as temperaturas a baterem recordes em diversas cidades do país. Em meio ao calorão e nesse período de festas, praias e piscinas são as escolhas de muitos brasileiros para se refrescar. No entanto, há cuidados que devem ser tomados para evitar danos importantes à saúde, especialmente entre os mais novos, que são mais vulneráveis às altas temperaturas. Calor int...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/28/vai-a-praia-com-criancas-veja-os-cuidados-necessarios-em-meio-a-onda-de-calor.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T16:27:20.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 99.3,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "c43cf94361ad",
+      "titulo": "Calor extremo pode mudar o efeito de remédios e aumentar riscos para idosos; entenda",
+      "resumo": "Até quando vai a onda de calor em Goiás? O clínico geral prescreve 50 miligramas de um betabloqueador, duas vezes ao dia, para uma pessoa de 70 anos com insuficiência cardíaca crônica e arritmias. Normalmente, isso ajuda o paciente. Mas o que acontece quando lá fora faz quase 40 graus, como nas ondas de calor extremo do Brasil? Esta é uma pergunta com a qual especialistas têm se confrontado cada vez mais diante da...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/27/calor-idosos-remedios.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T16:17:37.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 99.0,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "993c14642f58",
+      "titulo": "Acidente entre carros deixa dois mortos e uma criança ferida na BR-153 em Santa Catarina",
+      "resumo": "Colisão frontal ocorreu em Água Doce; vítimas que morreram estavam no mesmo veículo, enquanto menina de 12 anos foi encaminhada a hospital em Joaçaba",
+      "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/acidente-entre-carros-deixa-dois-mortos-e-uma-crianca-ferida-na-br-153-em-santa-catarina/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T15:42:44.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 98.8,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "12e572d315b2",
+      "titulo": "Anvisa proíbe bioestimulador de colágeno falsificado",
+      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de lotes falsificados do produto Sculptra (ácido polilático), um bioestimulador de colágeno. A resolução foi publicada nesta segunda-feira (28) no Diário Oficial da União. A própria empresa detentora do registro do produto, Galderma Brasil Ltda, informou ter identificado no mercado unidades com características divergentes das constantes na...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Metrópoles"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-28T19:16:00.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 98.0,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "4f39078cb195",
+      "titulo": "Período de viagens e El Niño exigem cuidado extra no combate à dengue",
+      "resumo": "A Organização Mundial da Saúde (OMS) classificou como moderado o risco global à saúde pública associado aos vírus da dengue, do chikungunya e da Zika. Em alerta divulgado este mês, a OMS aponta que, além de fatores ambientais e sociais, o El Niño pode alterar padrões de chuva e elevar temperaturas em áreas já afetadas por essas doenças, favorecendo a reprodução e a sobrevivência dos mosquitos . Notícias relacionad...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-28T10:30:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 98.0,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "479fc2a5cb0f",
+      "titulo": "O que fazer para ajudar alguém com pressão alta?",
+      "resumo": "Uma elevação repentina da pressão exige calma e atenção aos sintomas que podem indicar uma emergência. The post O que fazer para ajudar alguém com pressão alta? first appeared on Portal Drauzio Varella .",
+      "link": "https://drauziovarella.uol.com.br/doencas-cronicas/hipertensao/o-que-fazer-para-ajudar-alguem-com-pressao-alta/",
+      "fonte": "Portal Drauzio Varella",
+      "fontes": [
+        "Portal Drauzio Varella"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T18:00:51.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 94.4,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "07b3f61052ea",
+      "titulo": "MPF monitora ações contra falta de medicamentos em UTI de hospital",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnNVY2Y4N0dld0lTb2g1MEdodTVpMGdYLTVZYVFBLWIyOGVaOFJabWhiWW1JUThtaVU0dHlzakxwUGM5dGRGT3FkZWEwSjkzR3FwWkptZ3ZBaWJnYWotclVZX2JvT1JjT0RpXzlGV3pDelVBUVFwNVBWT1JKcHJWOVc2VkRDUGRzNUl1SDVuTUh6MW5uaGdQaDVvWVBFMWJZVzZaeUhhWEpSSTg?oc=5",
+      "fonte": "FOLHAMAX",
+      "fontes": [
+        "FOLHAMAX"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T15:48:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 88.8,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "cbb4e2471ce3",
+      "titulo": "Morre Luiz Alves, fundador do Som Imaginário e baixista do Clube da Esquina",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUWhiRE9kcUM0NTEtaTdRZXFtWEhyU3BpclRaNGNvcW14MnF6Ni05ZHNLVDZGTHpwaHYtZTk4WnM1RzZJUmhwUnowaGtDbmhab3U0SmQ1UWQ0TlRMMnpOMEpOV08xVlpRSVlEdVhKdGpiUVlJaVBaMk9rcUYtR0lkZTlIZ08tcjJ4UnZvbjVVZ3VlQzl2MHUyVS1zekNWcXlIWURhUF9QQllzcllNQU5BeHZYWHpySlF6ZURNaEtLbFZvaDJZSS0yY3AxdWI2aUdmeTFUS3IxSWRZemtWcFJmU1U4d9IB6AFBVV95cUxOWm9Hdk9vSzk3Q2hmVVhNY05nQTg2cXV0M2xxajF2ZEwxTUtHc3JIWWZwWXpZVVhGMHFQZWNkWWJGQnBKVVBZb1RvUGJaLVlhdDZZdi1QTlFlVFNPVTBySE1sN1ozSEs1STJTOTBRN0s0RWFlNk1ET1RqMnVjbDJ3SkFOOUtQTzUweDZ1Um5VeW1OelZ2aVMxQVNGbFBidS1HR0gzNzhicWZQVW5XUERlMW5IY3doOGw2YmhRMDdFN256SlV6NVZ0Z19GenBHODFDdHdpWm1hby1yS1BaTG4wb3dHZW9HYkls?oc=5",
+      "fonte": "Correio Braziliense",
+      "fontes": [
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T17:41:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 84.9,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "78d4c7e31506",
+      "titulo": "José Sarney apresenta melhora clínica diária, mas segue internado na UTI do Sírio-Libanês em São Paulo",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWXk4eU1ZX1BWQzRQZndBZ25HQWtNdG8zTjMxNWZobU9CX29hb1R3WEZBWDAyZ3J2TXBlbVZzR0VobVJ0cjNNVlJnUjFEaFpqSkdkQThobGZhbzM4U2MxQXhQeUZZRXE5UTYxMkNLa2FPSHIyZ1VvOWVDVnhNWU9jQ0NkZlp1THpxZXhEQUNYSDQwSE1YSWlva25QanNaZUNIcXo2aml5MDNLajhkdXM4S0xLZnRydENmZXlPLS1BQVZVNzc2SjZkR2Y5bTVOeGJUcjl1N2hwQTR3ZWpFUFRhbTEwUVlXNmE3YUQzM0hPZTXSAf8BQVVfeXFMT2NRYzN5RVhYU1M4NTgzRF83UTQxOU9RMmZTOVgzbHM0a25nZ1ExOHRVblZBb3RlY2JpejB0c3UyNkdaLVBsTWU3WE1mc1U4dkJ1bzZNRlM3Sm92T21ZeV8yMDh2dWpnTkJhQ2tSeDhWOXVDRW81RVF1T1pfc3g0amF6QlpsOWZSeEhOaWJPc1FCU0pfdmNsb0FHVDh2czJQS2NpZTlYb1ppT2hUd0k0alJqODRDck5zcnBVTzdxRjY5dTRKNnlfYUpaa05OWlJ0SHJVX21BNTVSZ0NpeWhDSF83QjVMN1E4azhBR2NPZVBYenZYci1iWnZob2pjbGtz?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "Band"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T20:16:35.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 79.2,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "779be5dcfb7c",
+      "titulo": "Custo de infecção respiratória depende de UTI, diz estudo",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTFh5Uy1BMUNUdTludDN2Ym5mbUtRVzM2b1NhdUxraDJ3R0pCbFlFX1d2Z3BDUjM5U1htZEd3TjdhQmtPMDl6XzZGRkJ6RTJPOEFHXzAwdmc3c1RzbUQ2cGFoZWhleG0wRENiX1BzVDA1ekFfY3lFN0hVWlBLOFE5c0pDa2NlRmRCbGJEeXJfay1QeXFCMG84cmZlYzU4UQ?oc=5",
+      "fonte": "Poder360",
+      "fontes": [
+        "Poder360"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-27T20:03:04.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 78.2,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    }
+  ]
+}

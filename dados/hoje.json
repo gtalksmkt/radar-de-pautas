@@ -1,191 +1,191 @@
 {
-  "data": "2026-12-27",
-  "atualizado": "2026-12-27T15:34:56.0399468+00:00",
+  "data": "2026-12-28",
+  "atualizado": "2026-12-28T19:21:48.4642565+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "f711e2a92110",
-      "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
+      "id": "0b1c0fc47fd3",
+      "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
       "por_que_importa": "",
-      "formato": "Notícia rápida",
+      "formato": "Debate",
       "gancho": ""
     },
     {
-      "id": "04f25cbc2e38",
-      "chamada": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morre...",
+      "id": "f84a289fc53c",
+      "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+      "por_que_importa": "",
+      "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "186c40007902",
+      "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
       "por_que_importa": "",
       "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "64012668661a",
-      "chamada": "Mães e pais de adolescentes com obesidade agora têm um novo assunto a tratar com endocrinologistas e nutrólogos nos consultórios e clínicas brasileiros. Ao longo das consultas,...",
+      "id": "d0a49c0a42ea",
+      "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
       "por_que_importa": "",
-      "formato": "Notícia rápida",
+      "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "1ee0a64517aa",
-      "chamada": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse...",
+      "id": "12e572d315b2",
+      "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de lotes falsificados do produto Sculptra (ácido polilático), um bioestimulador de colágeno. A resoluç...",
       "por_que_importa": "",
-      "formato": "Notícia rápida",
-      "gancho": ""
-    },
-    {
-      "id": "a4c78c01c10b",
-      "chamada": "Estatuto do Paciente, imunoterapia no SUS e exame para novos médicos estão entre as normas; parte delas só começa a valer em 2027",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
+      "formato": "Debate",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "f711e2a92110",
-        "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "04f25cbc2e38",
-        "chamada": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morre...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "0740e5d6106a",
-        "chamada": "Em meio ao crescente debate sobre saúde mental, o cardiologista Mario Boskis alertou para as consequências do estresse crônico e seu impacto direto no organismo. A ceia de Natal...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "ec3cccda623d",
-        "chamada": "Vítimas fatais são idosos que residiam no estabelecimento, e sobreviventes foram encaminhados à rede hospitalar da região; bombeiros fizeram transferência aérea de homem que sof...",
+        "id": "f84a289fc53c",
+        "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "b25b62da8cc0",
-        "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+        "id": "d0a49c0a42ea",
+        "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
         "por_que_importa": "",
         "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "8e36a30d9842",
+        "chamada": "A recente onda de calor que atinge o Brasil tem levado as temperaturas a baterem recordes em diversas cidades do país. Em meio ao calorão e nesse período de festas, praias e pis...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "993c14642f58",
+        "chamada": "Colisão frontal ocorreu em Água Doce; vítimas que morreram estavam no mesmo veículo, enquanto menina de 12 anos foi encaminhada a hospital em Joaçaba",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "479fc2a5cb0f",
+        "chamada": "Uma elevação repentina da pressão exige calma e atenção aos sintomas que podem indicar uma emergência. The post O que fazer para ajudar alguém com pressão alta? first appeared o...",
+        "por_que_importa": "",
+        "formato": "Reels",
         "gancho": ""
       }
     ],
     "pediatria": [
       {
-        "id": "f711e2a92110",
-        "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "64012668661a",
-        "chamada": "Mães e pais de adolescentes com obesidade agora têm um novo assunto a tratar com endocrinologistas e nutrólogos nos consultórios e clínicas brasileiros. Ao longo das consultas,...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "1ee0a64517aa",
-        "chamada": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "b25b62da8cc0",
-        "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "cb3468e6eaa5",
-        "chamada": "A noite de 31 de dezembro costuma concentrar os momentos mais memoráveis ​​à mesa, mas as horas que antecedem a meia-noite representam o desafio habitual para qualquer anfitrião...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      }
-    ],
-    "clinica": [
-      {
-        "id": "f711e2a92110",
-        "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "04f25cbc2e38",
-        "chamada": "Nesta semana, diversas cidades do país enfrentam as altas temperaturas. Segundo a revista Lancet, o calor é um dos grandes problemas de saúde pública da década no planeta. Morre...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "0740e5d6106a",
-        "chamada": "Em meio ao crescente debate sobre saúde mental, o cardiologista Mario Boskis alertou para as consequências do estresse crônico e seu impacto direto no organismo. A ceia de Natal...",
+        "id": "0b1c0fc47fd3",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
         "por_que_importa": "",
         "formato": "Debate",
         "gancho": ""
       },
       {
-        "id": "1ee0a64517aa",
-        "chamada": "Combinação de insegurança, alimentação e moradia precárias deixa marcas biológicas, que podem acompanhar a criança até a idade adulta. Excesso de cortisol associado ao estresse...",
+        "id": "f84a289fc53c",
+        "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "b25b62da8cc0",
-        "chamada": "Pesquisa publicada na revista JAMA aponta crescimento acelerado de lesões envolvendo veículos elétricos, com casos mais graves do que os registrados com modelos convencionais",
+        "id": "186c40007902",
+        "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
         "por_que_importa": "",
         "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "d0a49c0a42ea",
+        "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "8e36a30d9842",
+        "chamada": "A recente onda de calor que atinge o Brasil tem levado as temperaturas a baterem recordes em diversas cidades do país. Em meio ao calorão e nesse período de festas, praias e pis...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      }
+    ],
+    "clinica": [
+      {
+        "id": "0b1c0fc47fd3",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "f84a289fc53c",
+        "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "186c40007902",
+        "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "d0a49c0a42ea",
+        "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "4f39078cb195",
+        "chamada": "A Organização Mundial da Saúde (OMS) classificou como moderado o risco global à saúde pública associado aos vírus da dengue, do chikungunya e da Zika. Em alerta divulgado este m...",
+        "por_que_importa": "",
+        "formato": "Reels",
         "gancho": ""
       }
     ],
     "intensiva": [
       {
-        "id": "f711e2a92110",
-        "chamada": "Uma mão verte água com limão de uma garrafa de vidro em um copo sobre uma mesa rústica de madeira. Pexels O corpo de um recém-nascido consiste em cerca de 80% de água. À medida...",
+        "id": "c43cf94361ad",
+        "chamada": "Até quando vai a onda de calor em Goiás? O clínico geral prescreve 50 miligramas de um betabloqueador, duas vezes ao dia, para uma pessoa de 70 anos com insuficiência cardíaca c...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "54de7950dd85",
-        "chamada": "Ex-presidente, de 96 anos, está com infecções sob controle, mas permanece na UTI do Hospital Sírio-Libanês, em São Paulo, sem previsão de alta",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "cfb62e1dbcd8",
+        "id": "07b3f61052ea",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "f66f1b4941d2",
+        "id": "cbb4e2471ce3",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "78d4c7e31506",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "e41472c6f125",
+        "id": "779be5dcfb7c",
         "chamada": "",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Carrossel",
         "gancho": ""
       }
     ]
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f711e2a92110",
-        "04f25cbc2e38",
-        "0740e5d6106a",
-        "ec3cccda623d"
+        "f84a289fc53c",
+        "d0a49c0a42ea",
+        "8e36a30d9842",
+        "c43cf94361ad"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
+          "formato": "Reels",
+          "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
         },
         {
           "formato": "Carrossel",
-          "ideia": "Calor intenso faz mal aos pets: veja 10 dicas de como refrescar cães e gatos"
+          "ideia": "Adolescentes que usam IA no dever de casa têm pior desempenho cognitivo, aponta estudo"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f711e2a92110",
-        "64012668661a",
-        "1ee0a64517aa",
-        "b25b62da8cc0"
+        "0b1c0fc47fd3",
+        "f84a289fc53c",
+        "186c40007902",
+        "bee2764b207d"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
+          "formato": "Debate",
+          "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "'Não aguento mais ver minha filha chorar porque fica feia de biquini': como os pais lidam com o uso de canetas emagrecedoras por adolescentes"
+          "formato": "Reels",
+          "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f711e2a92110",
-        "04f25cbc2e38",
-        "0740e5d6106a",
-        "64012668661a"
+        "0b1c0fc47fd3",
+        "f84a289fc53c",
+        "186c40007902",
+        "bee2764b207d"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
+          "formato": "Debate",
+          "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Calor intenso faz mal aos pets: veja 10 dicas de como refrescar cães e gatos"
+          "formato": "Reels",
+          "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f711e2a92110",
-        "54de7950dd85",
-        "20f6491dfd00",
-        "949d2eba303b"
+        "c43cf94361ad",
+        "07b3f61052ea",
+        "cbb4e2471ce3",
+        "78d4c7e31506"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "De quanta água o corpo precisa por dia e por que ela é tão importante para o funcionamento do organismo?"
+          "formato": "Reels",
+          "ideia": "Calor extremo pode mudar o efeito de remédios e aumentar riscos para idosos; entenda"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Sarney apresenta melhora, volta a caminhar e conversa normalmente, diz médico à CNN"
+          "ideia": "MPF monitora ações contra falta de medicamentos em UTI de hospital"
         }
       ],
       "especialidade": "intensiva"
