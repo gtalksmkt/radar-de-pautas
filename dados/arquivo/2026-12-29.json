@@ -1,0 +1,561 @@
+{
+  "pauta": {
+    "data": "2026-12-29",
+    "atualizado": "2026-12-29T16:43:35.4433276+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "0b1c0fc47fd3",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
+        "por_que_importa": "",
+        "formato": "Debate",
+        "gancho": ""
+      },
+      {
+        "id": "ff67fca61ff8",
+        "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "88e44ceca0f3",
+        "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "e639bf17266c",
+        "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "7fa84855dd6b",
+        "chamada": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico ricardo.valverde Ter, 29/12/2026 - 10:43",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "88e44ceca0f3",
+          "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "e639bf17266c",
+          "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "237c55b38539",
+          "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "176ade332896",
+          "chamada": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "e44a2949acca",
+          "chamada": "Representante permanente cubano nas Nações Unidas solicitiou a reunião de emergência horas após os bombardeios que atingiram Havana",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "0b1c0fc47fd3",
+          "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "e639bf17266c",
+          "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "237c55b38539",
+          "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "176ade332896",
+          "chamada": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "34bfbc047e9c",
+          "chamada": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28), em nota conjunta, o bombardeio dos Estad...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "0b1c0fc47fd3",
+          "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
+          "por_que_importa": "",
+          "formato": "Debate",
+          "gancho": ""
+        },
+        {
+          "id": "ff67fca61ff8",
+          "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "88e44ceca0f3",
+          "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "e639bf17266c",
+          "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "237c55b38539",
+          "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "ff67fca61ff8",
+          "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "309e236c6ae0",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "77b0d7fc9bb3",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "c7d7a477367b",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "19bc7fe4dfb6",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "88e44ceca0f3",
+          "e639bf17266c",
+          "237c55b38539",
+          "176ade332896"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Anvisa determina recolhimento de lote de água Indaiá"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Crianças podem se afogar em piscinas rasas? Veja 5 mitos sobre segurança na água"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "0b1c0fc47fd3",
+          "e639bf17266c",
+          "237c55b38539",
+          "176ade332896"
+        ],
+        "ideias": [
+          {
+            "formato": "Debate",
+            "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Crianças podem se afogar em piscinas rasas? Veja 5 mitos sobre segurança na água"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "0b1c0fc47fd3",
+          "ff67fca61ff8",
+          "88e44ceca0f3",
+          "e639bf17266c"
+        ],
+        "ideias": [
+          {
+            "formato": "Debate",
+            "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "ff67fca61ff8",
+          "309e236c6ae0",
+          "77b0d7fc9bb3",
+          "c7d7a477367b"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "UTI Pediátrica: novo secretário estadual da Saúde promete diálogo para construir solução definitiva"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "0b1c0fc47fd3",
+      "titulo": "Anvisa aprova registro de insulina de aplicação semanal",
+      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e indicada para o tratamento de adultos com diabetes tipo 2. A resolução foi publicada nesta segunda-feira (28) no Diário Oficial da União. Em nota, a Anvisa informou que a eliminação mais lenta desse tipo de insulina é resultado de três caracte...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil",
+        "Poder360",
+        "Portal Terra da Luz",
+        "Estado de Minas",
+        "Web Rádio Terra"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-28T18:23:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 114.8,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "ff67fca61ff8",
+      "titulo": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa",
+      "resumo": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel Gouvêa. Servidor público desde 2015, no cargo de tecnologista em saúde pública, Gouvêa integrava a equipe do Centro de Terapia Intensiva (CTI) do Instituto Nacional de Infectologia Evandro Chagas (INI/Fiocruz). Com atuação nas áreas de Med...",
+      "link": "https://agencia.fiocruz.br/fiocruz-lamenta-morte-do-medico-e-servidor-elias-pimentel-gouvea",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-29T15:19:05.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 104.4,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "88e44ceca0f3",
+      "titulo": "Anvisa determina recolhimento de lote de água Indaiá",
+      "resumo": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira (29) o recolhimento de um lote de água mineral natural sem gás da marca Indaiá devido à presença de uma bactéria em uma amostra analisada. A medida atinge garrafas de 500 ml do lote 260718, fabricadas pela empresa Carmo Mineração, Indústria...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/29/anvisa-recolhimento-lote-agua-indaia.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T13:47:10.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 104.3,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "e639bf17266c",
+      "titulo": "Crianças podem se afogar em piscinas rasas? Veja 5 mitos sobre segurança na água",
+      "resumo": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfortavelmente úmidas – todos estes fatores associados a um risco acrescido de afogamentos fatais. Cabeça cheia neste fim de ano estressante? Veja como parar a mente Como refrescar a casa sem ar-condicionado? Confira 5 dicas de uma especialista...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/29/criancas-podem-se-afogar-em-piscinas-rasas-veja-cinco-mitos-sobre-seguranca-na-agua.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T13:11:25.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 103.8,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "237c55b38539",
+      "titulo": "Cabeça cheia neste fim de ano estressante? Veja como parar a mente",
+      "resumo": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor próprio. \"Sou uma filha ruim\", ela pensava repetidamente. \"Continuo falhando nisso e falhando naquilo.\" Seus pensamentos não paravam de girar, criando um frenesi. Gelo na tigela e brincadeiras na água: veja como proteger os pets do calor extremo...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/29/cabeca-cheia-neste-fim-de-ano-estressante-veja-como-parar-a-mente.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.0,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "176ade332896",
+      "titulo": "Sou jovem, devo me preocupar com a doença de Alzheimer?",
+      "resumo": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito antes. Mais especificamente, estudos em famílias com formas hereditárias indicam que as primeiras alterações no cérebro ocorrem entre 15 e 25 anos antes do surgimento dos sintomas. Nesse período, ocorre uma disfunção vascular progressiva e,...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/29/sou-jovem-devo-me-preocupar-com-a-doenca-de-alzheimer.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T08:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 101.0,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "7fa84855dd6b",
+      "titulo": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico",
+      "resumo": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico ricardo.valverde Ter, 29/12/2026 - 10:43",
+      "link": "https://agencia.fiocruz.br/pesquisadoras-da-fiocruz-recebem-gra-cruz-da-ordem-nacional-do-merito-cientifico",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-29T13:43:34.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 95.3,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "e44a2949acca",
+      "titulo": "Conselho de Segurança da ONU se reúne sobre ataque dos EUA a Cuba",
+      "resumo": "Representante permanente cubano nas Nações Unidas solicitiou a reunião de emergência horas após os bombardeios que atingiram Havana",
+      "link": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-se-reune-sobre-ataque-dos-eua-a-cuba/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T15:31:17.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 94.4,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "34bfbc047e9c",
+      "titulo": "Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades",
+      "resumo": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28), em nota conjunta, o bombardeio dos Estados Unidos à Cuba, ocorrido na última noite. “A ação constitui flagrante violação do direito internacional e da Carta das Nações Unidas, cujo Artigo 2º, parágrafo 4º, proíbe a ameaça ou o uso da força contra a integridade territorial ou a in...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ataque-dos-eua-agrava-danos-saude-publica-de-cuba-alertam-entidades",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-29T00:24:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Debate",
+      "pontos": 94.1,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "309e236c6ae0",
+      "titulo": "UTI Pediátrica: novo secretário estadual da Saúde promete diálogo para construir solução definitiva",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUnI3d2FRTmRUMU9VSzBqQjlBTGlBZmp3Q0hrYlU2MTFwd3NoMkYyQW1ndWRSa1dvVGQzbk12ZEVFZWxxNHhqZFVXWXN3ZmhNeFZ6OFJuTmtuZHZzX2I2Y183cGJ1T3pvMkxGSlUzOU1SakctYURDQ3lSYjJGcy13OWlOLUJxYWJoaDk4UU1rSU15b2paVkN4QW9YQ240NEhpOWJGM2pMMTctNF8yVkN3YnUzZ1BVdUMwRGs0NnNEYTRwQnZrS0FqdWZiNTVSS1FoLXJaLQ?oc=5",
+      "fonte": "Folha do Mate",
+      "fontes": [
+        "Folha do Mate"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T13:00:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 89.8,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "77b0d7fc9bb3",
+      "titulo": "Familiares de pacientes reclamam de UTI sem ar-condicionado em hospital de Imbituba",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcnFuUzBBNk5yR3Z1bkY2cks0X3NYM1NKSnd5Zmh6YkQ5Y1ZjR05HTFdncVU2SmdxTFZ2Mng1a2Ryd3IzdGp6a3pYQWFoQXRJZUFyQlpQVlh2SWwyc3N2OEJwamEzSnBmSU5PMGRZV3BIaWV6ejgwRW1rc1Ata1ZiR3JnNFl5aG1jTExnT3BHX1NWWllrdEN4RWlUSG5WcERHZ29kalp2WmttcE1aMVdpenJSUTVIOFRwQmp0LW91ejdBOWJFWDhjQ1B4cmphRDJUM25xb0JiX01YNDJIak1iMUNBS1psN0RkWGEwQndwNzdhREljTF9hdWIzVdIBigJBVV95cUxPeU1LOVhBdC1ucUdsNW5aWmV2SzJrWm1BTUtwMEVnVkVKSHJvNUpkdXlqWUU4M1I5cjRhYTRBem5hVzlEVlVvVzZXSlUzelBTRkxUZUpFQTZ6LUNyYTA2VXo5VWFrUmoyQWVXdkpSd2hhQlkzeUZ2WmxZbUlub29vQWJodGNvUmRrRjNKQ1lzejFPb3daZUFqUWFESFZjSmg4QUpEV3l0UEpvbElCSjhMQ3prZGMxUWRMdnpGUExHSnNlOE9WZnM2b25qQVlaZi1MY203MHRzYzBJcUtiVmdfem1Cb2IxZnMwT1oxc3ltV2t3S3ZDamwzcHBlYVBKSWxsbl95bkZjeFJSZw?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T16:01:10.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 85.4,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "c7d7a477367b",
+      "titulo": "Deputado Yuri do Paredão recebe alta hospitalar após três dias internado em UTI no Cariri",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFhHU2M3V0RkdFk3TjJocWlxSHVHT2NJU2FNZHBZSWF5ZzFsZUV6OHF3NFhEOXpLeTNUMEk3cmlVcU03eHFNYzJEVTFQVWtUeTVyajd1LU1XMUFhZEVZMGRWRG5uXzh4N3FPMWMzS3RwWWJ1d1JtSzYwMDNkNGxjY0xhU3Nuckh4WWpRdXdURi15ZTh6a3V4RmppdW51X1hxQlJDRmR4UjVQNGR6ck16NGVlRlIwVk1nLWc?oc=5",
+      "fonte": "O POVO",
+      "fontes": [
+        "O POVO"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T13:39:57.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.3,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "19bc7fe4dfb6",
+      "titulo": "José Sarney segue estável no Sírio-Libanês, e 'médicos já falam em deixar a UTI', diz nota da assessoria do ex-presidente",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZzBoeC11RTMxYklvWEt1ajZkR0N6TFhvdG1qYUpnV3pYVXBDOE5NVW4tYnZHMGtRWEN1azFfLUpVUjIxN01mYzhtT29maFBLRjBCSVFVSUxVTFFxbVJxc2FFNndlZTBTcW5kaXh3SEpBdFBfNW5CZXJGR1BWenUwdlYzWEVSSDkwNXNSX1lVZ3V0eS1DakpVVlRmcWk0aS1HVFJkMTFHX0RfWDZOd3NtVVVhMWNTVmFDZGF5NGkzR1Fqc2NTQnRJZUNJNUIwRmhhVl96b2h0eG1HTll3ckVaVF9KSXEyTV9oVkJkSFV0MFNUTUQ0NXFIc0NudGRkTDR0dlNVaXE5VdIBlgJBVV95cUxPbjZoZ3FVN0NpbndsVzFTNF9odVRhejRjVXJXLThOTnFxT08wZFI0bzFOTlI4a0N5UWZGMGQxOXZNTWdIb2ZvMmJJczhCS0UtTzh1dkNTTksxS29UOEtJdTFkZk5hUFJvOEtGM3dUb1BKTmNFZ29WR3NLME1vQzJWQW5fTnowakZqV2VJWlE4S1pERGNrekl5WnVpamRsQkMxLXVKZXhJc0FTczQzcjI4a0xVVUtfSFAwTklvaWJ5R3hBZVBJd1dYRlNyejJyX0Ezc1o4dkZjY05RNmdjRVBwSVhhQXFENGliRkRJYkRYb3BNckNXa3h4RjNVWVBZa05vUEM0bFpEQVN5b3FxT1pGak5CRlZJQQ?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "Estadão"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T23:16:51.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 82.6,
+      "coletada": "2026-12-29T00:08:08.6777386+00:00"
+    }
+  ]
+}

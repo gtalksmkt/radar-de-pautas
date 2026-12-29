@@ -1,6 +1,6 @@
 {
-  "data": "2026-12-28",
-  "atualizado": "2026-12-29T00:08:08.6777386+00:00",
+  "data": "2026-12-29",
+  "atualizado": "2026-12-29T16:43:35.4433276+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
@@ -12,67 +12,67 @@
       "gancho": ""
     },
     {
-      "id": "bee2764b207d",
-      "chamada": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada...",
+      "id": "ff67fca61ff8",
+      "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
       "por_que_importa": "",
-      "formato": "Carrossel",
+      "formato": "Notícia rápida",
       "gancho": ""
     },
     {
-      "id": "6dd74fe0c18e",
-      "chamada": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
+      "id": "88e44ceca0f3",
+      "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
       "por_que_importa": "",
-      "formato": "Carrossel",
+      "formato": "Notícia rápida",
       "gancho": ""
     },
     {
-      "id": "d0a49c0a42ea",
-      "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
+      "id": "e639bf17266c",
+      "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
       "por_que_importa": "",
-      "formato": "Carrossel",
+      "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "12e572d315b2",
-      "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de lotes falsificados do produto Sculptra (ácido polilático), um bioestimulador de colágeno. A resoluç...",
+      "id": "7fa84855dd6b",
+      "chamada": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico ricardo.valverde Ter, 29/12/2026 - 10:43",
       "por_que_importa": "",
-      "formato": "Debate",
+      "formato": "Carrossel",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "6dd74fe0c18e",
-        "chamada": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
+        "id": "88e44ceca0f3",
+        "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "d0a49c0a42ea",
-        "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "8e36a30d9842",
-        "chamada": "A recente onda de calor que atinge o Brasil tem levado as temperaturas a baterem recordes em diversas cidades do país. Em meio ao calorão e nesse período de festas, praias e pis...",
+        "id": "e639bf17266c",
+        "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "993c14642f58",
-        "chamada": "Colisão frontal ocorreu em Água Doce; vítimas que morreram estavam no mesmo veículo, enquanto menina de 12 anos foi encaminhada a hospital em Joaçaba",
+        "id": "237c55b38539",
+        "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "2686e32b1826",
-        "chamada": "",
+        "id": "176ade332896",
+        "chamada": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "e44a2949acca",
+        "chamada": "Representante permanente cubano nas Nações Unidas solicitiou a reunião de emergência horas após os bombardeios que atingiram Havana",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -87,31 +87,31 @@
         "gancho": ""
       },
       {
-        "id": "bee2764b207d",
-        "chamada": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "d0a49c0a42ea",
-        "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "8e36a30d9842",
-        "chamada": "A recente onda de calor que atinge o Brasil tem levado as temperaturas a baterem recordes em diversas cidades do país. Em meio ao calorão e nesse período de festas, praias e pis...",
+        "id": "e639bf17266c",
+        "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "993c14642f58",
-        "chamada": "Colisão frontal ocorreu em Água Doce; vítimas que morreram estavam no mesmo veículo, enquanto menina de 12 anos foi encaminhada a hospital em Joaçaba",
+        "id": "237c55b38539",
+        "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
         "por_que_importa": "",
         "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "176ade332896",
+        "chamada": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "34bfbc047e9c",
+        "chamada": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28), em nota conjunta, o bombardeio dos Estad...",
+        "por_que_importa": "",
+        "formato": "Debate",
         "gancho": ""
       }
     ],
@@ -124,29 +124,29 @@
         "gancho": ""
       },
       {
-        "id": "bee2764b207d",
-        "chamada": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada...",
+        "id": "ff67fca61ff8",
+        "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "6dd74fe0c18e",
-        "chamada": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
+        "id": "88e44ceca0f3",
+        "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "d0a49c0a42ea",
-        "chamada": "Adolescentes que utilizam aplicativos de inteligência artificial desenvolvidos especificamente para auxiliar nos estudos apresentaram resultados inferiores em testes de capacida...",
+        "id": "e639bf17266c",
+        "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "4f39078cb195",
-        "chamada": "A Organização Mundial da Saúde (OMS) classificou como moderado o risco global à saúde pública associado aos vírus da dengue, do chikungunya e da Zika. Em alerta divulgado este m...",
+        "id": "237c55b38539",
+        "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -154,7 +154,28 @@
     ],
     "intensiva": [
       {
-        "id": "07b3f61052ea",
+        "id": "ff67fca61ff8",
+        "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "309e236c6ae0",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "77b0d7fc9bb3",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "c7d7a477367b",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -166,27 +187,6 @@
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
-      },
-      {
-        "id": "64d6c863498f",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "8c394756a0cc",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "cbb4e2471ce3",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
       }
     ]
   },
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "6dd74fe0c18e",
-        "d0a49c0a42ea",
-        "8e36a30d9842",
-        "993c14642f58"
+        "88e44ceca0f3",
+        "e639bf17266c",
+        "237c55b38539",
+        "176ade332896"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Calor afeta a saúde mental? Entenda o elo com ansiedade e irritação"
+          "formato": "Notícia rápida",
+          "ideia": "Anvisa determina recolhimento de lote de água Indaiá"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Adolescentes que usam IA no dever de casa têm pior desempenho cognitivo, aponta estudo"
+          "formato": "Reels",
+          "ideia": "Crianças podem se afogar em piscinas rasas? Veja 5 mitos sobre segurança na água"
         }
       ],
       "especialidade": "emergencia"
@@ -217,9 +217,9 @@
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
         "0b1c0fc47fd3",
-        "bee2764b207d",
-        "d0a49c0a42ea",
-        "8e36a30d9842"
+        "e639bf17266c",
+        "237c55b38539",
+        "176ade332896"
       ],
       "ideias": [
         {
@@ -227,8 +227,8 @@
           "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Nav. ed. pt Fio da Historia 'criança anormal'"
+          "formato": "Reels",
+          "ideia": "Crianças podem se afogar em piscinas rasas? Veja 5 mitos sobre segurança na água"
         }
       ],
       "especialidade": "pediatria"
@@ -238,9 +238,9 @@
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
         "0b1c0fc47fd3",
-        "bee2764b207d",
-        "6dd74fe0c18e",
-        "d0a49c0a42ea"
+        "ff67fca61ff8",
+        "88e44ceca0f3",
+        "e639bf17266c"
       ],
       "ideias": [
         {
@@ -248,8 +248,8 @@
           "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
         },
         {
-          "formato": "Carrossel",
-          "ideia": "Nav. ed. pt Fio da Historia 'criança anormal'"
+          "formato": "Notícia rápida",
+          "ideia": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "07b3f61052ea",
-        "19bc7fe4dfb6",
-        "64d6c863498f",
-        "8c394756a0cc"
+        "ff67fca61ff8",
+        "309e236c6ae0",
+        "77b0d7fc9bb3",
+        "c7d7a477367b"
       ],
       "ideias": [
         {
           "formato": "Notícia rápida",
-          "ideia": "MPF monitora ações contra falta de medicamentos em UTI de hospital"
+          "ideia": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "José Sarney segue estável no Sírio-Libanês, e 'médicos já falam em deixar a UTI', diz nota da assessoria do ex-presidente"
+          "ideia": "UTI Pediátrica: novo secretário estadual da Saúde promete diálogo para construir solução definitiva"
         }
       ],
       "especialidade": "intensiva"
