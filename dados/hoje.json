@@ -1,6 +1,6 @@
 {
   "data": "2026-12-29",
-  "atualizado": "2026-12-29T16:43:35.4433276+00:00",
+  "atualizado": "2026-12-29T21:47:15.5558692+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
@@ -19,29 +19,36 @@
       "gancho": ""
     },
     {
-      "id": "88e44ceca0f3",
-      "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
+      "id": "8b8e4536ec07",
+      "chamada": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores ricardo.valverde Ter, 29/12/2026 - 16:26",
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
     },
     {
-      "id": "e639bf17266c",
-      "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+      "id": "b0e290236396",
+      "chamada": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "7fa84855dd6b",
-      "chamada": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico ricardo.valverde Ter, 29/12/2026 - 10:43",
+      "id": "88e44ceca0f3",
+      "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
       "por_que_importa": "",
-      "formato": "Carrossel",
+      "formato": "Notícia rápida",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
+      {
+        "id": "b0e290236396",
+        "chamada": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
       {
         "id": "88e44ceca0f3",
         "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
@@ -57,22 +64,15 @@
         "gancho": ""
       },
       {
-        "id": "237c55b38539",
-        "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
+        "id": "5ab5a717c9a0",
+        "chamada": "Defesa Civil contabiliza 93 ocorrências em 78 municípios gaúchos desde 20 de dezembro, com três mortes confirmadas",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "176ade332896",
-        "chamada": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "e44a2949acca",
-        "chamada": "Representante permanente cubano nas Nações Unidas solicitiou a reunião de emergência horas após os bombardeios que atingiram Havana",
+        "id": "70a818be6a84",
+        "chamada": "Lesões podem ser provocadas por calor, sol, produtos químicos, eletricidade e animais marinhos. The post Queimaduras: conheça os tipos, saiba como agir e quando procurar atendim...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -87,6 +87,13 @@
         "gancho": ""
       },
       {
+        "id": "8b8e4536ec07",
+        "chamada": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores ricardo.valverde Ter, 29/12/2026 - 16:26",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
         "id": "e639bf17266c",
         "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
         "por_que_importa": "",
@@ -94,24 +101,17 @@
         "gancho": ""
       },
       {
-        "id": "237c55b38539",
-        "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
+        "id": "ae0955405252",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "176ade332896",
-        "chamada": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito...",
+        "id": "aa069d9c31e1",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "34bfbc047e9c",
-        "chamada": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28), em nota conjunta, o bombardeio dos Estad...",
-        "por_que_importa": "",
-        "formato": "Debate",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
@@ -131,22 +131,22 @@
         "gancho": ""
       },
       {
-        "id": "88e44ceca0f3",
-        "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "e639bf17266c",
-        "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+        "id": "b0e290236396",
+        "chamada": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "237c55b38539",
-        "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
+        "id": "7fa84855dd6b",
+        "chamada": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico ricardo.valverde Ter, 29/12/2026 - 10:43",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "6ca018427e53",
+        "chamada": "As altas temperaturas não representam um risco apenas para os seres humanos. Cães e gatos também sofrem com o calor intenso e podem desenvolver problemas como desidratação, inso...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -161,28 +161,28 @@
         "gancho": ""
       },
       {
+        "id": "2e2babfb2ff5",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "7082fb81574c",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "a9b2d59f4af2",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
         "id": "309e236c6ae0",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "77b0d7fc9bb3",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "c7d7a477367b",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "19bc7fe4dfb6",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "b0e290236396",
         "88e44ceca0f3",
         "e639bf17266c",
-        "237c55b38539",
-        "176ade332896"
+        "5ab5a717c9a0"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "Anvisa determina recolhimento de lote de água Indaiá"
+          "formato": "Reels",
+          "ideia": "Ano Novo: abrir espumante pode oferecer riscos; entenda"
         },
         {
-          "formato": "Reels",
-          "ideia": "Crianças podem se afogar em piscinas rasas? Veja 5 mitos sobre segurança na água"
+          "formato": "Notícia rápida",
+          "ideia": "Anvisa determina recolhimento de lote de água Indaiá"
         }
       ],
       "especialidade": "emergencia"
@@ -217,9 +217,9 @@
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
         "0b1c0fc47fd3",
+        "8b8e4536ec07",
         "e639bf17266c",
-        "237c55b38539",
-        "176ade332896"
+        "ae0955405252"
       ],
       "ideias": [
         {
@@ -227,8 +227,8 @@
           "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
         },
         {
-          "formato": "Reels",
-          "ideia": "Crianças podem se afogar em piscinas rasas? Veja 5 mitos sobre segurança na água"
+          "formato": "Notícia rápida",
+          "ideia": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores"
         }
       ],
       "especialidade": "pediatria"
@@ -239,8 +239,8 @@
       "ids": [
         "0b1c0fc47fd3",
         "ff67fca61ff8",
-        "88e44ceca0f3",
-        "e639bf17266c"
+        "b0e290236396",
+        "7fa84855dd6b"
       ],
       "ideias": [
         {
@@ -259,9 +259,9 @@
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
         "ff67fca61ff8",
-        "309e236c6ae0",
-        "77b0d7fc9bb3",
-        "c7d7a477367b"
+        "2e2babfb2ff5",
+        "7082fb81574c",
+        "a9b2d59f4af2"
       ],
       "ideias": [
         {
@@ -269,8 +269,8 @@
           "ideia": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "UTI Pediátrica: novo secretário estadual da Saúde promete diálogo para construir solução definitiva"
+          "formato": "Reels",
+          "ideia": "Alta suplementação proteica em pacientes críticos eleva mortes em 7%"
         }
       ],
       "especialidade": "intensiva"

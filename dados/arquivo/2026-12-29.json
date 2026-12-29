@@ -1,7 +1,7 @@
 {
   "pauta": {
     "data": "2026-12-29",
-    "atualizado": "2026-12-29T16:43:35.4433276+00:00",
+    "atualizado": "2026-12-29T21:47:15.5558692+00:00",
     "curadoria": "regras",
     "curadoria_especialidades": "regras",
     "destaques": [
@@ -20,29 +20,36 @@
         "gancho": ""
       },
       {
-        "id": "88e44ceca0f3",
-        "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
+        "id": "8b8e4536ec07",
+        "chamada": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores ricardo.valverde Ter, 29/12/2026 - 16:26",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "e639bf17266c",
-        "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+        "id": "b0e290236396",
+        "chamada": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "7fa84855dd6b",
-        "chamada": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico ricardo.valverde Ter, 29/12/2026 - 10:43",
+        "id": "88e44ceca0f3",
+        "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
         "por_que_importa": "",
-        "formato": "Carrossel",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "por_especialidade": {
       "emergencia": [
+        {
+          "id": "b0e290236396",
+          "chamada": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
         {
           "id": "88e44ceca0f3",
           "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
@@ -58,22 +65,15 @@
           "gancho": ""
         },
         {
-          "id": "237c55b38539",
-          "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
+          "id": "5ab5a717c9a0",
+          "chamada": "Defesa Civil contabiliza 93 ocorrências em 78 municípios gaúchos desde 20 de dezembro, com três mortes confirmadas",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
         },
         {
-          "id": "176ade332896",
-          "chamada": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito...",
-          "por_que_importa": "",
-          "formato": "Carrossel",
-          "gancho": ""
-        },
-        {
-          "id": "e44a2949acca",
-          "chamada": "Representante permanente cubano nas Nações Unidas solicitiou a reunião de emergência horas após os bombardeios que atingiram Havana",
+          "id": "70a818be6a84",
+          "chamada": "Lesões podem ser provocadas por calor, sol, produtos químicos, eletricidade e animais marinhos. The post Queimaduras: conheça os tipos, saiba como agir e quando procurar atendim...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -88,6 +88,13 @@
           "gancho": ""
         },
         {
+          "id": "8b8e4536ec07",
+          "chamada": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores ricardo.valverde Ter, 29/12/2026 - 16:26",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
           "id": "e639bf17266c",
           "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
           "por_que_importa": "",
@@ -95,24 +102,17 @@
           "gancho": ""
         },
         {
-          "id": "237c55b38539",
-          "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
+          "id": "ae0955405252",
+          "chamada": "",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
         },
         {
-          "id": "176ade332896",
-          "chamada": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito...",
+          "id": "aa069d9c31e1",
+          "chamada": "",
           "por_que_importa": "",
-          "formato": "Carrossel",
-          "gancho": ""
-        },
-        {
-          "id": "34bfbc047e9c",
-          "chamada": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28), em nota conjunta, o bombardeio dos Estad...",
-          "por_que_importa": "",
-          "formato": "Debate",
+          "formato": "Notícia rápida",
           "gancho": ""
         }
       ],
@@ -132,22 +132,22 @@
           "gancho": ""
         },
         {
-          "id": "88e44ceca0f3",
-          "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "e639bf17266c",
-          "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+          "id": "b0e290236396",
+          "chamada": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
         },
         {
-          "id": "237c55b38539",
-          "chamada": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor própr...",
+          "id": "7fa84855dd6b",
+          "chamada": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico ricardo.valverde Ter, 29/12/2026 - 10:43",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "6ca018427e53",
+          "chamada": "As altas temperaturas não representam um risco apenas para os seres humanos. Cães e gatos também sofrem com o calor intenso e podem desenvolver problemas como desidratação, inso...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -162,28 +162,28 @@
           "gancho": ""
         },
         {
+          "id": "2e2babfb2ff5",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "7082fb81574c",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "a9b2d59f4af2",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
           "id": "309e236c6ae0",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "77b0d7fc9bb3",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "c7d7a477367b",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "19bc7fe4dfb6",
           "chamada": "",
           "por_que_importa": "",
           "formato": "Notícia rápida",
@@ -196,19 +196,19 @@
         "tema": "Medicina de emergência",
         "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
         "ids": [
+          "b0e290236396",
           "88e44ceca0f3",
           "e639bf17266c",
-          "237c55b38539",
-          "176ade332896"
+          "5ab5a717c9a0"
         ],
         "ideias": [
           {
-            "formato": "Notícia rápida",
-            "ideia": "Anvisa determina recolhimento de lote de água Indaiá"
+            "formato": "Reels",
+            "ideia": "Ano Novo: abrir espumante pode oferecer riscos; entenda"
           },
           {
-            "formato": "Reels",
-            "ideia": "Crianças podem se afogar em piscinas rasas? Veja 5 mitos sobre segurança na água"
+            "formato": "Notícia rápida",
+            "ideia": "Anvisa determina recolhimento de lote de água Indaiá"
           }
         ],
         "especialidade": "emergencia"
@@ -218,9 +218,9 @@
         "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
         "ids": [
           "0b1c0fc47fd3",
+          "8b8e4536ec07",
           "e639bf17266c",
-          "237c55b38539",
-          "176ade332896"
+          "ae0955405252"
         ],
         "ideias": [
           {
@@ -228,8 +228,8 @@
             "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
           },
           {
-            "formato": "Reels",
-            "ideia": "Crianças podem se afogar em piscinas rasas? Veja 5 mitos sobre segurança na água"
+            "formato": "Notícia rápida",
+            "ideia": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores"
           }
         ],
         "especialidade": "pediatria"
@@ -240,8 +240,8 @@
         "ids": [
           "0b1c0fc47fd3",
           "ff67fca61ff8",
-          "88e44ceca0f3",
-          "e639bf17266c"
+          "b0e290236396",
+          "7fa84855dd6b"
         ],
         "ideias": [
           {
@@ -260,9 +260,9 @@
         "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
         "ids": [
           "ff67fca61ff8",
-          "309e236c6ae0",
-          "77b0d7fc9bb3",
-          "c7d7a477367b"
+          "2e2babfb2ff5",
+          "7082fb81574c",
+          "a9b2d59f4af2"
         ],
         "ideias": [
           {
@@ -270,8 +270,8 @@
             "ideia": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa"
           },
           {
-            "formato": "Notícia rápida",
-            "ideia": "UTI Pediátrica: novo secretário estadual da Saúde promete diálogo para construir solução definitiva"
+            "formato": "Reels",
+            "ideia": "Alta suplementação proteica em pacientes críticos eleva mortes em 7%"
           }
         ],
         "especialidade": "intensiva"
@@ -291,7 +291,9 @@
         "Poder360",
         "Portal Terra da Luz",
         "Estado de Minas",
-        "Web Rádio Terra"
+        "Web Rádio Terra",
+        "Afya",
+        "Folha Vitória"
       ],
       "nivel": 1,
       "pais": "BR",
@@ -302,7 +304,7 @@
         "geral"
       ],
       "formato": "Debate",
-      "pontos": 114.8,
+      "pontos": 112.0,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
     },
     {
@@ -323,8 +325,49 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 104.4,
+      "pontos": 101.7,
       "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "8b8e4536ec07",
+      "titulo": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores",
+      "resumo": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores ricardo.valverde Ter, 29/12/2026 - 16:26",
+      "link": "https://agencia.fiocruz.br/jornais-escolares-e-comunitarios-aproximam-ciencia-da-sociedade-e-estimulam-novos-divulgadores",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-29T19:26:05.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 96.9,
+      "coletada": "2026-12-29T21:47:15.5558692+00:00"
+    },
+    {
+      "id": "b0e290236396",
+      "titulo": "Ano Novo: abrir espumante pode oferecer riscos; entenda",
+      "resumo": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de lesões. Em um relato de caso publicado na revista científica BMJ Case Reports, um homem de 80 anos precisou ser submetido a uma cirurgia de emergência para evitar o risco de cegueira após ter seu olho atingido por uma rolha. Presença de ba...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/29/vai-abrir-champanhe-na-virada-medicos-alertam-para-risco-de-lesoes-graves-causadas-pela-rolha.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T15:29:46.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 96.7,
+      "coletada": "2026-12-29T21:47:15.5558692+00:00"
     },
     {
       "id": "88e44ceca0f3",
@@ -341,11 +384,10 @@
       "data": "2026-12-29T13:47:10.0000000+00:00",
       "tags": [
         "emergencia",
-        "clinica",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 104.3,
+      "pontos": 96.6,
       "coletada": "2026-12-29T16:43:35.4433276+00:00"
     },
     {
@@ -363,56 +405,51 @@
       "tags": [
         "emergencia",
         "pediatria",
-        "clinica",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 103.8,
+      "pontos": 96.0,
       "coletada": "2026-12-29T16:43:35.4433276+00:00"
     },
     {
-      "id": "237c55b38539",
-      "titulo": "Cabeça cheia neste fim de ano estressante? Veja como parar a mente",
-      "resumo": "No ensino médio, Ashley Clemmer estava passando por dificuldades. Ela havia se tornado tão obcecada com seu desempenho acadêmico que deixou que isso determinasse seu valor próprio. \"Sou uma filha ruim\", ela pensava repetidamente. \"Continuo falhando nisso e falhando naquilo.\" Seus pensamentos não paravam de girar, criando um frenesi. Gelo na tigela e brincadeiras na água: veja como proteger os pets do calor extremo...",
-      "link": "https://oglobo.globo.com/saude/noticia/2026/12/29/cabeca-cheia-neste-fim-de-ano-estressante-veja-como-parar-a-mente.ghtml",
-      "fonte": "O Globo",
+      "id": "5ab5a717c9a0",
+      "titulo": "Temporais no RS deixam centenas fora de casa; Rosário do Sul decreta emergência",
+      "resumo": "Defesa Civil contabiliza 93 ocorrências em 78 municípios gaúchos desde 20 de dezembro, com três mortes confirmadas",
+      "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/temporais-no-rs-deixam-centenas-fora-de-casa-rosario-do-sul-decreta-emergencia/",
+      "fonte": "CNN Brasil",
       "fontes": [
-        "O Globo"
+        "CNN Brasil"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-29T07:30:00.0000000+00:00",
+      "data": "2026-12-29T19:50:37.0000000+00:00",
       "tags": [
         "emergencia",
-        "pediatria",
-        "clinica",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 101.0,
-      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+      "pontos": 93.9,
+      "coletada": "2026-12-29T21:47:15.5558692+00:00"
     },
     {
-      "id": "176ade332896",
-      "titulo": "Sou jovem, devo me preocupar com a doença de Alzheimer?",
-      "resumo": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito antes. Mais especificamente, estudos em famílias com formas hereditárias indicam que as primeiras alterações no cérebro ocorrem entre 15 e 25 anos antes do surgimento dos sintomas. Nesse período, ocorre uma disfunção vascular progressiva e,...",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/29/sou-jovem-devo-me-preocupar-com-a-doenca-de-alzheimer.ghtml",
-      "fonte": "G1",
+      "id": "70a818be6a84",
+      "titulo": "Queimaduras: conheça os tipos, saiba como agir e quando procurar atendimento médico",
+      "resumo": "Lesões podem ser provocadas por calor, sol, produtos químicos, eletricidade e animais marinhos. The post Queimaduras: conheça os tipos, saiba como agir e quando procurar atendimento médico first appeared on Portal Drauzio Varella .",
+      "link": "https://drauziovarella.uol.com.br/dermatologia/queimaduras-conheca-os-tipos-saiba-como-agir-e-quando-procurar-atendimento-medico/",
+      "fonte": "Portal Drauzio Varella",
       "fontes": [
-        "G1"
+        "Portal Drauzio Varella"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-29T08:00:00.0000000+00:00",
+      "data": "2026-12-29T18:00:30.0000000+00:00",
       "tags": [
         "emergencia",
-        "pediatria",
-        "clinica",
         "geral"
       ],
-      "formato": "Carrossel",
-      "pontos": 101.0,
-      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+      "formato": "Reels",
+      "pontos": 92.8,
+      "coletada": "2026-12-29T21:47:15.5558692+00:00"
     },
     {
       "id": "7fa84855dd6b",
@@ -431,48 +468,130 @@
         "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 95.3,
+      "pontos": 92.6,
       "coletada": "2026-12-29T16:43:35.4433276+00:00"
     },
     {
-      "id": "e44a2949acca",
-      "titulo": "Conselho de Segurança da ONU se reúne sobre ataque dos EUA a Cuba",
-      "resumo": "Representante permanente cubano nas Nações Unidas solicitiou a reunião de emergência horas após os bombardeios que atingiram Havana",
-      "link": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-se-reune-sobre-ataque-dos-eua-a-cuba/",
-      "fonte": "CNN Brasil",
+      "id": "2e2babfb2ff5",
+      "titulo": "Alta suplementação proteica em pacientes críticos eleva mortes em 7%",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2VHejBwUTR4N092YWYtSTZsMHVlaVZGalo0NXdmWmZUT3IxanBhR3I0U1VBSWJibHI0VHJ3MW05cER0NklaT2FqQ1Y3d0hQNDJmYkpmdUQ4Rzh0Uk43U1hQZzhSdDFTbGN4elMtWDdJc1NXT09wNGVPOVYtX0c3REJ3cm0zVTc2cTVXVWJvcVdMaTRvajBHMFQ2VEVwTmxDTmhrVnAyS0hFd0NLQ0pJZTRn?oc=5",
+      "fonte": "Afya",
       "fontes": [
-        "CNN Brasil"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-29T15:31:17.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 94.4,
-      "coletada": "2026-12-29T16:43:35.4433276+00:00"
-    },
-    {
-      "id": "34bfbc047e9c",
-      "titulo": "Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades",
-      "resumo": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28), em nota conjunta, o bombardeio dos Estados Unidos à Cuba, ocorrido na última noite. “A ação constitui flagrante violação do direito internacional e da Carta das Nações Unidas, cujo Artigo 2º, parágrafo 4º, proíbe a ameaça ou o uso da força contra a integridade territorial ou a in...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ataque-dos-eua-agrava-danos-saude-publica-de-cuba-alertam-entidades",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde"
+        "Afya"
       ],
       "nivel": 1,
       "pais": "BR",
-      "data": "2026-12-29T00:24:00.0000000+00:00",
+      "data": "2026-12-29T20:34:11.0000000+00:00",
       "tags": [
-        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 92.4,
+      "coletada": "2026-12-29T21:47:15.5558692+00:00"
+    },
+    {
+      "id": "6ca018427e53",
+      "titulo": "Gelo na tigela e brincadeiras na água: veja como proteger os pets do calor extremo",
+      "resumo": "As altas temperaturas não representam um risco apenas para os seres humanos. Cães e gatos também sofrem com o calor intenso e podem desenvolver problemas como desidratação, insolação e alterações cardiovasculares. Por isso, durante períodos de temperaturas elevadas, alguns cuidados simples podem fazer a diferença para garantir o bem-estar dos animais de estimação. Calor intenso faz mal aos pets: veja 10 dicas de c...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/29/gelo-na-tigela-e-brincadeiras-na-agua-veja-como-proteger-os-pets-do-calor-extremo.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
         "clinica",
         "geral"
       ],
-      "formato": "Debate",
-      "pontos": 94.1,
+      "formato": "Reels",
+      "pontos": 92.2,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "7082fb81574c",
+      "titulo": "Telemedicina pode beneficiar pacientes em ventilação mecânica",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnJCd0lsWW94Vm84OVJNUXNfdWI3QW5rQlRmUTZ5SVNYa2ZEbWZzWEJ3aGxGTUlVM0RzdE1VWHVNUFRXS0YtRVpxd2QxdC0zTUFKckxqRzBvT2ZRYl85S3EyUEY4RkVnME4tZ01wMWFSanpuUk4tZkE4SVJ1REZHLWloWm5vaDhoN0FRMWVYbzd1UFlrYlFQTl9VN1B2QkRWTzA2S1E2SHNUZw?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-29T18:51:40.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.3,
+      "coletada": "2026-12-29T21:47:15.5558692+00:00"
+    },
+    {
+      "id": "a9b2d59f4af2",
+      "titulo": "Governo de Sergipe",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSkZWVEZRRF82WUlYN0ltbDNjWVR4MzRvS19hRW1lQkpQN3pNeHFSMVlRM1h3S2xyY3k3a0I4OHNqS1M3Ulp5YmhNOE9zMGxBTWVSdmRlNnBBUzlWV3FvNktHVTNQNHR2cHZVSVdyalNvSjEzeXpPSmswb3NzR2tITEIydTFlTThWMmJTVDVGb0wwUVZpYm9FTzFn?oc=5",
+      "fonte": "se.gov.br",
+      "fontes": [
+        "se.gov.br"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-29T19:00:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.3,
+      "coletada": "2026-12-29T21:47:15.5558692+00:00"
+    },
+    {
+      "id": "ae0955405252",
+      "titulo": "Duas crianças morrem por afogamento em Florianópolis em intervalo de uma hora",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORW14ZUk0bGJWQzE5X0p6ZU9iYUhnVFZmOXRiZEhKVUIwR1NfbV9UdVUzaGtrc19fRkN1dmthZnBkc0x6djlscGRjZGQ5dTdjMFlyU3pLTFRzWndwdjBHcHl2SXpZdWdGb0tuXzg2SWk0VDR0RHRrQWZtck1jaE5jWjFEeHA0X1kxRExWWVpHem5ITUZELUhla3FBTDhGekJUSVhqb1ppdEpyM3M1M0ozTENGZm51ZDZ5TkZ4alM3dHEwMHZabUpudUh3dHBiVmY2eWdNUEo3cXAwRlpQUGdVa19qRmNYUG9XR25Ja21KZE4ydmY4?oc=5",
+      "fonte": "GZH",
+      "fontes": [
+        "GZH"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T16:18:45.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 91.2,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "aa069d9c31e1",
+      "titulo": "Mulher é presa após corpo de recém-nascido ser encontrado dentro de fogão em Juazeiro do Norte",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWGQ5OTlmdnBNdHhUV1N4SjhETlpTQ0lHbm10SzVWZS1FWEpkcDVSc3hOcjJuZWFrbHRuTlRwN1JLZWZ6REtaaUdmcm00MmljMVF0V2RhaG9IREUyWkoybklybWZQeFRlSEdMeVA2T1NhdVh3NVUzbDZVVGlUTEpvZmpJeUpqRkV5V2VsYjV2QmlSMWRESFM40gGmAUFVX3lxTFBuSUt0RVhvUXVGUnFLMjRHZGczejFJSHhJNlJYc2FqakhlV216YnYyMW10Mk1fdnRiYzFWSWVqX0ZaY2ZTX1pWUS1KMjNHM1c3MnlYMnBMTE5hUklzekZFMVVpankzaThwZnZVODZ1R3NDbE4wVWdRYUxDOUxjcC1sZHVMaEptZXBSdGJBc0h0NkRtNFJBMzdEemh0NnNEY1FyM3FORHc?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "O POVO"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-29T16:19:35.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 87.2,
       "coletada": "2026-12-29T16:43:35.4433276+00:00"
     },
     {
@@ -493,69 +612,8 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 89.8,
+      "pontos": 87.0,
       "coletada": "2026-12-29T16:43:35.4433276+00:00"
-    },
-    {
-      "id": "77b0d7fc9bb3",
-      "titulo": "Familiares de pacientes reclamam de UTI sem ar-condicionado em hospital de Imbituba",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcnFuUzBBNk5yR3Z1bkY2cks0X3NYM1NKSnd5Zmh6YkQ5Y1ZjR05HTFdncVU2SmdxTFZ2Mng1a2Ryd3IzdGp6a3pYQWFoQXRJZUFyQlpQVlh2SWwyc3N2OEJwamEzSnBmSU5PMGRZV3BIaWV6ejgwRW1rc1Ata1ZiR3JnNFl5aG1jTExnT3BHX1NWWllrdEN4RWlUSG5WcERHZ29kalp2WmttcE1aMVdpenJSUTVIOFRwQmp0LW91ejdBOWJFWDhjQ1B4cmphRDJUM25xb0JiX01YNDJIak1iMUNBS1psN0RkWGEwQndwNzdhREljTF9hdWIzVdIBigJBVV95cUxPeU1LOVhBdC1ucUdsNW5aWmV2SzJrWm1BTUtwMEVnVkVKSHJvNUpkdXlqWUU4M1I5cjRhYTRBem5hVzlEVlVvVzZXSlUzelBTRkxUZUpFQTZ6LUNyYTA2VXo5VWFrUmoyQWVXdkpSd2hhQlkzeUZ2WmxZbUlub29vQWJodGNvUmRrRjNKQ1lzejFPb3daZUFqUWFESFZjSmg4QUpEV3l0UEpvbElCSjhMQ3prZGMxUWRMdnpGUExHSnNlOE9WZnM2b25qQVlaZi1MY203MHRzYzBJcUtiVmdfem1Cb2IxZnMwT1oxc3ltV2t3S3ZDamwzcHBlYVBKSWxsbl95bkZjeFJSZw?oc=5",
-      "fonte": "G1",
-      "fontes": [
-        "G1"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-29T16:01:10.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 85.4,
-      "coletada": "2026-12-29T16:43:35.4433276+00:00"
-    },
-    {
-      "id": "c7d7a477367b",
-      "titulo": "Deputado Yuri do Paredão recebe alta hospitalar após três dias internado em UTI no Cariri",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFhHU2M3V0RkdFk3TjJocWlxSHVHT2NJU2FNZHBZSWF5ZzFsZUV6OHF3NFhEOXpLeTNUMEk3cmlVcU03eHFNYzJEVTFQVWtUeTVyajd1LU1XMUFhZEVZMGRWRG5uXzh4N3FPMWMzS3RwWWJ1d1JtSzYwMDNkNGxjY0xhU3Nuckh4WWpRdXdURi15ZTh6a3V4RmppdW51X1hxQlJDRmR4UjVQNGR6ck16NGVlRlIwVk1nLWc?oc=5",
-      "fonte": "O POVO",
-      "fontes": [
-        "O POVO"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-29T13:39:57.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 84.3,
-      "coletada": "2026-12-29T16:43:35.4433276+00:00"
-    },
-    {
-      "id": "19bc7fe4dfb6",
-      "titulo": "José Sarney segue estável no Sírio-Libanês, e 'médicos já falam em deixar a UTI', diz nota da assessoria do ex-presidente",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZzBoeC11RTMxYklvWEt1ajZkR0N6TFhvdG1qYUpnV3pYVXBDOE5NVW4tYnZHMGtRWEN1azFfLUpVUjIxN01mYzhtT29maFBLRjBCSVFVSUxVTFFxbVJxc2FFNndlZTBTcW5kaXh3SEpBdFBfNW5CZXJGR1BWenUwdlYzWEVSSDkwNXNSX1lVZ3V0eS1DakpVVlRmcWk0aS1HVFJkMTFHX0RfWDZOd3NtVVVhMWNTVmFDZGF5NGkzR1Fqc2NTQnRJZUNJNUIwRmhhVl96b2h0eG1HTll3ckVaVF9KSXEyTV9oVkJkSFV0MFNUTUQ0NXFIc0NudGRkTDR0dlNVaXE5VdIBlgJBVV95cUxPbjZoZ3FVN0NpbndsVzFTNF9odVRhejRjVXJXLThOTnFxT08wZFI0bzFOTlI4a0N5UWZGMGQxOXZNTWdIb2ZvMmJJczhCS0UtTzh1dkNTTksxS29UOEtJdTFkZk5hUFJvOEtGM3dUb1BKTmNFZ29WR3NLME1vQzJWQW5fTnowakZqV2VJWlE4S1pERGNrekl5WnVpamRsQkMxLXVKZXhJc0FTczQzcjI4a0xVVUtfSFAwTklvaWJ5R3hBZVBJd1dYRlNyejJyX0Ezc1o4dkZjY05RNmdjRVBwSVhhQXFENGliRkRJYkRYb3BNckNXa3h4RjNVWVBZa05vUEM0bFpEQVN5b3FxT1pGak5CRlZJQQ?oc=5",
-      "fonte": "G1",
-      "fontes": [
-        "G1",
-        "Estadão"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-28T23:16:51.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 82.6,
-      "coletada": "2026-12-29T00:08:08.6777386+00:00"
     }
   ]
 }
