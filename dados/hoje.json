@@ -1,6 +1,6 @@
 {
   "data": "2026-12-28",
-  "atualizado": "2026-12-28T19:21:48.4642565+00:00",
+  "atualizado": "2026-12-29T00:08:08.6777386+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
@@ -12,15 +12,15 @@
       "gancho": ""
     },
     {
-      "id": "f84a289fc53c",
-      "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+      "id": "bee2764b207d",
+      "chamada": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada...",
       "por_que_importa": "",
-      "formato": "Reels",
+      "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "186c40007902",
-      "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+      "id": "6dd74fe0c18e",
+      "chamada": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
       "por_que_importa": "",
       "formato": "Carrossel",
       "gancho": ""
@@ -43,10 +43,10 @@
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "f84a289fc53c",
-        "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+        "id": "6dd74fe0c18e",
+        "chamada": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
@@ -71,8 +71,8 @@
         "gancho": ""
       },
       {
-        "id": "479fc2a5cb0f",
-        "chamada": "Uma elevação repentina da pressão exige calma e atenção aos sintomas que podem indicar uma emergência. The post O que fazer para ajudar alguém com pressão alta? first appeared o...",
+        "id": "2686e32b1826",
+        "chamada": "",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -87,15 +87,8 @@
         "gancho": ""
       },
       {
-        "id": "f84a289fc53c",
-        "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "186c40007902",
-        "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+        "id": "bee2764b207d",
+        "chamada": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
@@ -113,6 +106,13 @@
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
+      },
+      {
+        "id": "993c14642f58",
+        "chamada": "Colisão frontal ocorreu em Água Doce; vítimas que morreram estavam no mesmo veículo, enquanto menina de 12 anos foi encaminhada a hospital em Joaçaba",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
       }
     ],
     "clinica": [
@@ -124,15 +124,15 @@
         "gancho": ""
       },
       {
-        "id": "f84a289fc53c",
-        "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+        "id": "bee2764b207d",
+        "chamada": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada...",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "186c40007902",
-        "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+        "id": "6dd74fe0c18e",
+        "chamada": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
@@ -154,14 +154,28 @@
     ],
     "intensiva": [
       {
-        "id": "c43cf94361ad",
-        "chamada": "Até quando vai a onda de calor em Goiás? O clínico geral prescreve 50 miligramas de um betabloqueador, duas vezes ao dia, para uma pessoa de 70 anos com insuficiência cardíaca c...",
+        "id": "07b3f61052ea",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "07b3f61052ea",
+        "id": "19bc7fe4dfb6",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "64d6c863498f",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "8c394756a0cc",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -173,20 +187,6 @@
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
-      },
-      {
-        "id": "78d4c7e31506",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "779be5dcfb7c",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
       }
     ]
   },
@@ -195,15 +195,15 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "f84a289fc53c",
+        "6dd74fe0c18e",
         "d0a49c0a42ea",
         "8e36a30d9842",
-        "c43cf94361ad"
+        "993c14642f58"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
+          "formato": "Carrossel",
+          "ideia": "Calor afeta a saúde mental? Entenda o elo com ansiedade e irritação"
         },
         {
           "formato": "Carrossel",
@@ -217,9 +217,9 @@
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
         "0b1c0fc47fd3",
-        "f84a289fc53c",
-        "186c40007902",
-        "bee2764b207d"
+        "bee2764b207d",
+        "d0a49c0a42ea",
+        "8e36a30d9842"
       ],
       "ideias": [
         {
@@ -227,8 +227,8 @@
           "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
         },
         {
-          "formato": "Reels",
-          "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
+          "formato": "Carrossel",
+          "ideia": "Nav. ed. pt Fio da Historia 'criança anormal'"
         }
       ],
       "especialidade": "pediatria"
@@ -238,9 +238,9 @@
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
         "0b1c0fc47fd3",
-        "f84a289fc53c",
-        "186c40007902",
-        "bee2764b207d"
+        "bee2764b207d",
+        "6dd74fe0c18e",
+        "d0a49c0a42ea"
       ],
       "ideias": [
         {
@@ -248,8 +248,8 @@
           "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
         },
         {
-          "formato": "Reels",
-          "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
+          "formato": "Carrossel",
+          "ideia": "Nav. ed. pt Fio da Historia 'criança anormal'"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "c43cf94361ad",
         "07b3f61052ea",
-        "cbb4e2471ce3",
-        "78d4c7e31506"
+        "19bc7fe4dfb6",
+        "64d6c863498f",
+        "8c394756a0cc"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Calor extremo pode mudar o efeito de remédios e aumentar riscos para idosos; entenda"
+          "formato": "Notícia rápida",
+          "ideia": "MPF monitora ações contra falta de medicamentos em UTI de hospital"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "MPF monitora ações contra falta de medicamentos em UTI de hospital"
+          "ideia": "José Sarney segue estável no Sírio-Libanês, e 'médicos já falam em deixar a UTI', diz nota da assessoria do ex-presidente"
         }
       ],
       "especialidade": "intensiva"

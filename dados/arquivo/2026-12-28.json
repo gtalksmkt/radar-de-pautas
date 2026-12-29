@@ -1,7 +1,7 @@
 {
   "pauta": {
     "data": "2026-12-28",
-    "atualizado": "2026-12-28T19:21:48.4642565+00:00",
+    "atualizado": "2026-12-29T00:08:08.6777386+00:00",
     "curadoria": "regras",
     "curadoria_especialidades": "regras",
     "destaques": [
@@ -13,15 +13,15 @@
         "gancho": ""
       },
       {
-        "id": "f84a289fc53c",
-        "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+        "id": "bee2764b207d",
+        "chamada": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada...",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "186c40007902",
-        "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+        "id": "6dd74fe0c18e",
+        "chamada": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
@@ -44,10 +44,10 @@
     "por_especialidade": {
       "emergencia": [
         {
-          "id": "f84a289fc53c",
-          "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+          "id": "6dd74fe0c18e",
+          "chamada": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
           "por_que_importa": "",
-          "formato": "Reels",
+          "formato": "Carrossel",
           "gancho": ""
         },
         {
@@ -72,8 +72,8 @@
           "gancho": ""
         },
         {
-          "id": "479fc2a5cb0f",
-          "chamada": "Uma elevação repentina da pressão exige calma e atenção aos sintomas que podem indicar uma emergência. The post O que fazer para ajudar alguém com pressão alta? first appeared o...",
+          "id": "2686e32b1826",
+          "chamada": "",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -88,15 +88,8 @@
           "gancho": ""
         },
         {
-          "id": "f84a289fc53c",
-          "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "186c40007902",
-          "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+          "id": "bee2764b207d",
+          "chamada": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada...",
           "por_que_importa": "",
           "formato": "Carrossel",
           "gancho": ""
@@ -114,6 +107,13 @@
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
+        },
+        {
+          "id": "993c14642f58",
+          "chamada": "Colisão frontal ocorreu em Água Doce; vítimas que morreram estavam no mesmo veículo, enquanto menina de 12 anos foi encaminhada a hospital em Joaçaba",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
         }
       ],
       "clinica": [
@@ -125,15 +125,15 @@
           "gancho": ""
         },
         {
-          "id": "f84a289fc53c",
-          "chamada": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de...",
+          "id": "bee2764b207d",
+          "chamada": "Nav. ed. pt Fio da Historia 'criança anormal' ricardo.valverde Seg, 28/12/2026 - 12:50 Tipo de caixa Duplo horizontal Título Fio da História: exclusão na educação Imagem Chamada...",
           "por_que_importa": "",
-          "formato": "Reels",
+          "formato": "Carrossel",
           "gancho": ""
         },
         {
-          "id": "186c40007902",
-          "chamada": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores...",
+          "id": "6dd74fe0c18e",
+          "chamada": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
           "por_que_importa": "",
           "formato": "Carrossel",
           "gancho": ""
@@ -155,14 +155,28 @@
       ],
       "intensiva": [
         {
-          "id": "c43cf94361ad",
-          "chamada": "Até quando vai a onda de calor em Goiás? O clínico geral prescreve 50 miligramas de um betabloqueador, duas vezes ao dia, para uma pessoa de 70 anos com insuficiência cardíaca c...",
+          "id": "07b3f61052ea",
+          "chamada": "",
           "por_que_importa": "",
-          "formato": "Reels",
+          "formato": "Notícia rápida",
           "gancho": ""
         },
         {
-          "id": "07b3f61052ea",
+          "id": "19bc7fe4dfb6",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "64d6c863498f",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "8c394756a0cc",
           "chamada": "",
           "por_que_importa": "",
           "formato": "Notícia rápida",
@@ -174,20 +188,6 @@
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
-        },
-        {
-          "id": "78d4c7e31506",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "779be5dcfb7c",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Carrossel",
-          "gancho": ""
         }
       ]
     },
@@ -196,15 +196,15 @@
         "tema": "Medicina de emergência",
         "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "f84a289fc53c",
+          "6dd74fe0c18e",
           "d0a49c0a42ea",
           "8e36a30d9842",
-          "c43cf94361ad"
+          "993c14642f58"
         ],
         "ideias": [
           {
-            "formato": "Reels",
-            "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
+            "formato": "Carrossel",
+            "ideia": "Calor afeta a saúde mental? Entenda o elo com ansiedade e irritação"
           },
           {
             "formato": "Carrossel",
@@ -218,9 +218,9 @@
         "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
         "ids": [
           "0b1c0fc47fd3",
-          "f84a289fc53c",
-          "186c40007902",
-          "bee2764b207d"
+          "bee2764b207d",
+          "d0a49c0a42ea",
+          "8e36a30d9842"
         ],
         "ideias": [
           {
@@ -228,8 +228,8 @@
             "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
           },
           {
-            "formato": "Reels",
-            "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
+            "formato": "Carrossel",
+            "ideia": "Nav. ed. pt Fio da Historia 'criança anormal'"
           }
         ],
         "especialidade": "pediatria"
@@ -239,9 +239,9 @@
         "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
         "ids": [
           "0b1c0fc47fd3",
-          "f84a289fc53c",
-          "186c40007902",
-          "bee2764b207d"
+          "bee2764b207d",
+          "6dd74fe0c18e",
+          "d0a49c0a42ea"
         ],
         "ideias": [
           {
@@ -249,8 +249,8 @@
             "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
           },
           {
-            "formato": "Reels",
-            "ideia": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais"
+            "formato": "Carrossel",
+            "ideia": "Nav. ed. pt Fio da Historia 'criança anormal'"
           }
         ],
         "especialidade": "clinica"
@@ -259,19 +259,19 @@
         "tema": "Medicina intensiva",
         "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "c43cf94361ad",
           "07b3f61052ea",
-          "cbb4e2471ce3",
-          "78d4c7e31506"
+          "19bc7fe4dfb6",
+          "64d6c863498f",
+          "8c394756a0cc"
         ],
         "ideias": [
           {
-            "formato": "Reels",
-            "ideia": "Calor extremo pode mudar o efeito de remédios e aumentar riscos para idosos; entenda"
+            "formato": "Notícia rápida",
+            "ideia": "MPF monitora ações contra falta de medicamentos em UTI de hospital"
           },
           {
             "formato": "Notícia rápida",
-            "ideia": "MPF monitora ações contra falta de medicamentos em UTI de hospital"
+            "ideia": "José Sarney segue estável no Sírio-Libanês, e 'médicos já falam em deixar a UTI', diz nota da assessoria do ex-presidente"
           }
         ],
         "especialidade": "intensiva"
@@ -287,7 +287,9 @@
       "fonte": "Agência Brasil · Saúde",
       "fontes": [
         "Agência Brasil · Saúde",
-        "Agência Brasil"
+        "Agência Brasil",
+        "Poder360",
+        "Portal Terra da Luz"
       ],
       "nivel": 1,
       "pais": "BR",
@@ -298,50 +300,7 @@
         "geral"
       ],
       "formato": "Debate",
-      "pontos": 108.4,
-      "coletada": "2026-12-28T19:21:48.4642565+00:00"
-    },
-    {
-      "id": "f84a289fc53c",
-      "titulo": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais",
-      "resumo": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de monitoramento da pasta, 483 municípios estão em alerta para excesso de calor nesta segunda, sendo 323 em nível severo e 160 em nível baixo. A projeção para o período de Ano Novo indica um agravamento expressivo no cenário: entre os dias 28...",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/28/calor-extremo-no-pais-ministerio-da-saude-reforca-orientacoes-para-populacao-se-proteger-veja-quais.ghtml",
-      "fonte": "G1",
-      "fontes": [
-        "G1"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-28T15:21:55.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 103.8,
-      "coletada": "2026-12-28T19:21:48.4642565+00:00"
-    },
-    {
-      "id": "186c40007902",
-      "titulo": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação",
-      "resumo": "História da “criança anormal” revela persistência de lógicas de normalização e exclusão na educação Em março de 1903, um relatório do Ministério da Justiça e Negócios Interiores apresentado ao presidente da República denunciou que as crianças internadas no pioneiro Hospital Nacional de Alienados, situado na Praia Vermelha, no Rio de Janeiro, viviam em situação precária: “…algumas em camisola, muitas vezes seminuas...",
-      "link": "https://agencia.fiocruz.br/historia-da-crianca-anormal-revela-persistencia-de-logicas-de-normalizacao-e-exclusao-na-educacao",
-      "fonte": "Fiocruz",
-      "fontes": [
-        "Fiocruz"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-28T15:44:28.0000000+00:00",
-      "tags": [
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Carrossel",
-      "pontos": 100.8,
+      "pontos": 117.7,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
     },
     {
@@ -362,8 +321,29 @@
         "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 100.8,
+      "pontos": 98.6,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "6dd74fe0c18e",
+      "titulo": "Calor afeta a saúde mental? Entenda o elo com ansiedade e irritação",
+      "resumo": "Estudo mostra que um único dia de calor extremo pode ter efeitos sentidos por até uma semana",
+      "link": "https://saude.abril.com.br/mente-saudavel/calor-saude-mental-ansiedade/",
+      "fonte": "Veja Saúde",
+      "fontes": [
+        "Veja Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T20:05:10.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 97.8,
+      "coletada": "2026-12-29T00:08:08.6777386+00:00"
     },
     {
       "id": "d0a49c0a42ea",
@@ -384,7 +364,7 @@
         "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 99.3,
+      "pontos": 96.6,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
     },
     {
@@ -405,30 +385,7 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 99.3,
-      "coletada": "2026-12-28T19:21:48.4642565+00:00"
-    },
-    {
-      "id": "c43cf94361ad",
-      "titulo": "Calor extremo pode mudar o efeito de remédios e aumentar riscos para idosos; entenda",
-      "resumo": "Até quando vai a onda de calor em Goiás? O clínico geral prescreve 50 miligramas de um betabloqueador, duas vezes ao dia, para uma pessoa de 70 anos com insuficiência cardíaca crônica e arritmias. Normalmente, isso ajuda o paciente. Mas o que acontece quando lá fora faz quase 40 graus, como nas ondas de calor extremo do Brasil? Esta é uma pergunta com a qual especialistas têm se confrontado cada vez mais diante da...",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/27/calor-idosos-remedios.ghtml",
-      "fonte": "G1",
-      "fontes": [
-        "G1"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-27T16:17:37.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "pediatria",
-        "clinica",
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 99.0,
+      "pontos": 96.6,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
     },
     {
@@ -449,7 +406,28 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 98.8,
+      "pontos": 96.6,
+      "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "2686e32b1826",
+      "titulo": "Confira o guia do Ministério da Saúde com orientações sobre os cuidados com a saúde em situações de calor extremo",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQld2ak4wUDh6Mjkyd0NKYzRjTW9ZSjlpMmtwRFpVbG1HV3EweE5jZVQxSlBpOXpWWWhzZDlsNGgwWGxtRktTclYzYjdTMENGajhvU1Y3UzJna0ZuQmpVbFUwWDE4UG5waU92UkFuNVgwRFFOWkdVZ1RxU1cyTjFxM0RZQ3d5amRvR3hQeTRMdGxBN2pQVTBoM3RZYkt6elhqRkJkaDZLNHBsS2ZLR2lSbkVVeXI2cUNPdHZqZk9pZlppQXBHUzNJZGN2Qmp5QzRmSGR1TUxrclpYS3c?oc=5",
+      "fonte": "Fiocruz Bahia",
+      "fontes": [
+        "Fiocruz Bahia",
+        "Fiocruz Brasília"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-28T14:39:50.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 96.0,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
     },
     {
@@ -469,7 +447,7 @@
         "geral"
       ],
       "formato": "Debate",
-      "pontos": 98.0,
+      "pontos": 95.2,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
     },
     {
@@ -490,27 +468,7 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 98.0,
-      "coletada": "2026-12-28T19:21:48.4642565+00:00"
-    },
-    {
-      "id": "479fc2a5cb0f",
-      "titulo": "O que fazer para ajudar alguém com pressão alta?",
-      "resumo": "Uma elevação repentina da pressão exige calma e atenção aos sintomas que podem indicar uma emergência. The post O que fazer para ajudar alguém com pressão alta? first appeared on Portal Drauzio Varella .",
-      "link": "https://drauziovarella.uol.com.br/doencas-cronicas/hipertensao/o-que-fazer-para-ajudar-alguem-com-pressao-alta/",
-      "fonte": "Portal Drauzio Varella",
-      "fontes": [
-        "Portal Drauzio Varella"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-28T18:00:51.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 94.4,
+      "pontos": 95.2,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
     },
     {
@@ -531,8 +489,68 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 88.8,
+      "pontos": 86.6,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
+    },
+    {
+      "id": "19bc7fe4dfb6",
+      "titulo": "José Sarney segue estável no Sírio-Libanês, e 'médicos já falam em deixar a UTI', diz nota da assessoria do ex-presidente",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZzBoeC11RTMxYklvWEt1ajZkR0N6TFhvdG1qYUpnV3pYVXBDOE5NVW4tYnZHMGtRWEN1azFfLUpVUjIxN01mYzhtT29maFBLRjBCSVFVSUxVTFFxbVJxc2FFNndlZTBTcW5kaXh3SEpBdFBfNW5CZXJGR1BWenUwdlYzWEVSSDkwNXNSX1lVZ3V0eS1DakpVVlRmcWk0aS1HVFJkMTFHX0RfWDZOd3NtVVVhMWNTVmFDZGF5NGkzR1Fqc2NTQnRJZUNJNUIwRmhhVl96b2h0eG1HTll3ckVaVF9KSXEyTV9oVkJkSFV0MFNUTUQ0NXFIc0NudGRkTDR0dlNVaXE5VdIBlgJBVV95cUxPbjZoZ3FVN0NpbndsVzFTNF9odVRhejRjVXJXLThOTnFxT08wZFI0bzFOTlI4a0N5UWZGMGQxOXZNTWdIb2ZvMmJJczhCS0UtTzh1dkNTTksxS29UOEtJdTFkZk5hUFJvOEtGM3dUb1BKTmNFZ29WR3NLME1vQzJWQW5fTnowakZqV2VJWlE4S1pERGNrekl5WnVpamRsQkMxLXVKZXhJc0FTczQzcjI4a0xVVUtfSFAwTklvaWJ5R3hBZVBJd1dYRlNyejJyX0Ezc1o4dkZjY05RNmdjRVBwSVhhQXFENGliRkRJYkRYb3BNckNXa3h4RjNVWVBZa05vUEM0bFpEQVN5b3FxT1pGak5CRlZJQQ?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T23:16:51.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 85.4,
+      "coletada": "2026-12-29T00:08:08.6777386+00:00"
+    },
+    {
+      "id": "64d6c863498f",
+      "titulo": "Consumidora recebe ligações de cobrança da dívida de outra pessoa até durante uma internação na UTI, e as Lojas Renner são condenadas a pagar R$ 2 mil no DF",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2FZc3VZeF9xcm5IcDA4dUtzc01nTU45WTNMRVVzSll3b1NFNDdVSkp1MC1za3ZtV2piUXprRU1JWFRkanJHZFBLR0J5ZG0zdFNFektRWlFZRkNEQzRWY19TOHdmYjAyMWx6NHlnSUJGY1FrZkVTdDZnQ3NIejFFQ3kxUWV0NDZ5anRkbGhTMUd6d0tKNDBrMWoza1Z0RzVmWFZnREZUTXExVDA?oc=5",
+      "fonte": "Correio Braziliense",
+      "fontes": [
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T21:20:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.3,
+      "coletada": "2026-12-29T00:08:08.6777386+00:00"
+    },
+    {
+      "id": "8c394756a0cc",
+      "titulo": "Médico explica que estresse intenso pode provocar arritmia cardíaca, que levou Janones para UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWmdpMHc3Y2NkRlE1N1lDVzZFT3VOSjd6eVpDSnh4QWtYY3dpM0J5Sl9TblRDeDhacGVZMlB2Tlo2T3B6SVkwTHA1UzdtQkZoa19xbmFtVUw2OXlGc2lTa1d1RXZ0Z3F5YXRwa2RGTmQ3TGdPNnVWcC1Ic0ZwcW5QX292LW5BeDlHMGNWT1FURHVwNnZrWkQzby1rS1JwVThyNXRhczVkSC1ETGcxOWZQVjdEYTNrQ1VxalNwNjBMRTViQVZrUWFiVHhYS1pGY2M5SFl6QmY2NXNNd3ZMeWV0UDVQbExOaG9CSWx5YTRKVmplbS1BMWtiM2lJeC1YeFFrNkI0QkkzeG9GcVVUVnU4eVFkNThVcjBEdEczSExiOU9LYUVnek9fRU0xMA?oc=5",
+      "fonte": "Terra",
+      "fontes": [
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-28T18:44:39.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 83.2,
+      "coletada": "2026-12-29T00:08:08.6777386+00:00"
     },
     {
       "id": "cbb4e2471ce3",
@@ -551,49 +569,7 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 84.9,
-      "coletada": "2026-12-28T19:21:48.4642565+00:00"
-    },
-    {
-      "id": "78d4c7e31506",
-      "titulo": "José Sarney apresenta melhora clínica diária, mas segue internado na UTI do Sírio-Libanês em São Paulo",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWXk4eU1ZX1BWQzRQZndBZ25HQWtNdG8zTjMxNWZobU9CX29hb1R3WEZBWDAyZ3J2TXBlbVZzR0VobVJ0cjNNVlJnUjFEaFpqSkdkQThobGZhbzM4U2MxQXhQeUZZRXE5UTYxMkNLa2FPSHIyZ1VvOWVDVnhNWU9jQ0NkZlp1THpxZXhEQUNYSDQwSE1YSWlva25QanNaZUNIcXo2aml5MDNLajhkdXM4S0xLZnRydENmZXlPLS1BQVZVNzc2SjZkR2Y5bTVOeGJUcjl1N2hwQTR3ZWpFUFRhbTEwUVlXNmE3YUQzM0hPZTXSAf8BQVVfeXFMT2NRYzN5RVhYU1M4NTgzRF83UTQxOU9RMmZTOVgzbHM0a25nZ1ExOHRVblZBb3RlY2JpejB0c3UyNkdaLVBsTWU3WE1mc1U4dkJ1bzZNRlM3Sm92T21ZeV8yMDh2dWpnTkJhQ2tSeDhWOXVDRW81RVF1T1pfc3g0amF6QlpsOWZSeEhOaWJPc1FCU0pfdmNsb0FHVDh2czJQS2NpZTlYb1ppT2hUd0k0alJqODRDck5zcnBVTzdxRjY5dTRKNnlfYUpaa05OWlJ0SHJVX21BNTVSZ0NpeWhDSF83QjVMN1E4azhBR2NPZVBYenZYci1iWnZob2pjbGtz?oc=5",
-      "fonte": "G1",
-      "fontes": [
-        "G1",
-        "Band"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-27T20:16:35.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 79.2,
-      "coletada": "2026-12-28T19:21:48.4642565+00:00"
-    },
-    {
-      "id": "779be5dcfb7c",
-      "titulo": "Custo de infecção respiratória depende de UTI, diz estudo",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTFh5Uy1BMUNUdTludDN2Ym5mbUtRVzM2b1NhdUxraDJ3R0pCbFlFX1d2Z3BDUjM5U1htZEd3TjdhQmtPMDl6XzZGRkJ6RTJPOEFHXzAwdmc3c1RzbUQ2cGFoZWhleG0wRENiX1BzVDA1ekFfY3lFN0hVWlBLOFE5c0pDa2NlRmRCbGJEeXJfay1QeXFCMG84cmZlYzU4UQ?oc=5",
-      "fonte": "Poder360",
-      "fontes": [
-        "Poder360"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-27T20:03:04.0000000+00:00",
-      "tags": [
-        "clinica",
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Carrossel",
-      "pontos": 78.2,
+      "pontos": 82.7,
       "coletada": "2026-12-28T19:21:48.4642565+00:00"
     }
   ]
