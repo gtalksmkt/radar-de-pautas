@@ -1,78 +1,78 @@
 {
-  "data": "2026-12-29",
-  "atualizado": "2026-12-29T21:47:15.5558692+00:00",
+  "data": "2026-12-30",
+  "atualizado": "2026-12-30T16:26:46.9699880+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "0b1c0fc47fd3",
-      "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
-      "por_que_importa": "",
-      "formato": "Debate",
-      "gancho": ""
-    },
-    {
-      "id": "ff67fca61ff8",
-      "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
-      "gancho": ""
-    },
-    {
-      "id": "8b8e4536ec07",
-      "chamada": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores ricardo.valverde Ter, 29/12/2026 - 16:26",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
-      "gancho": ""
-    },
-    {
-      "id": "b0e290236396",
-      "chamada": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de...",
+      "id": "bb90dfe8e05a",
+      "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
       "por_que_importa": "",
       "formato": "Reels",
       "gancho": ""
     },
     {
-      "id": "88e44ceca0f3",
-      "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
+      "id": "9b65c870c401",
+      "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
+      "por_que_importa": "",
+      "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "bdcaae4f9b89",
+      "chamada": "",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
+      "id": "e064a8ceff46",
+      "chamada": "“O que era uma internação a cada seis meses virou praticamente duas por mês. Em 2026, já perdi a conta de quantas vezes fui internado. Quando chego ao hospital, vou direto para...",
       "por_que_importa": "",
       "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "9e15ffe03e41",
+      "chamada": "O sofrimento psíquico já provoca impactos concretos na vida de adolescentes e jovens adultos antes mesmo de evoluir para um transtorno mental formalmente diagnosticado. É o que...",
+      "por_que_importa": "",
+      "formato": "Carrossel",
       "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
       {
-        "id": "b0e290236396",
-        "chamada": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de...",
+        "id": "bb90dfe8e05a",
+        "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "88e44ceca0f3",
-        "chamada": "Anvisa determinou o recolhimento de um lote de água mineral sem gás da marca Indaiá. Reprodução A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "e639bf17266c",
-        "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+        "id": "9b65c870c401",
+        "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "5ab5a717c9a0",
-        "chamada": "Defesa Civil contabiliza 93 ocorrências em 78 municípios gaúchos desde 20 de dezembro, com três mortes confirmadas",
+        "id": "4e8aeb24d83d",
+        "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "70a818be6a84",
-        "chamada": "Lesões podem ser provocadas por calor, sol, produtos químicos, eletricidade e animais marinhos. The post Queimaduras: conheça os tipos, saiba como agir e quando procurar atendim...",
+        "id": "0183aad8aa60",
+        "chamada": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "8d3da4cd7c56",
+        "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses, sua mãe, Vilma Maria Silva, e a babá da criança, Kátia Regina Nunes.",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -80,73 +80,73 @@
     ],
     "pediatria": [
       {
-        "id": "0b1c0fc47fd3",
-        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "8b8e4536ec07",
-        "chamada": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores ricardo.valverde Ter, 29/12/2026 - 16:26",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "e639bf17266c",
-        "chamada": "Prevê-se que este verão seja mais quente do que o habitual em quase todo o país. Existe também um risco acrescido de ondas de calor, dias incomumente quentes e noites desconfort...",
+        "id": "bb90dfe8e05a",
+        "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "ae0955405252",
-        "chamada": "",
+        "id": "9b65c870c401",
+        "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "aa069d9c31e1",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      }
-    ],
-    "clinica": [
-      {
-        "id": "0b1c0fc47fd3",
-        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e ind...",
-        "por_que_importa": "",
-        "formato": "Debate",
-        "gancho": ""
-      },
-      {
-        "id": "ff67fca61ff8",
-        "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "b0e290236396",
-        "chamada": "Estourar o espumante é um dos pontos altos das festas de final de ano. No entanto, especialistas alertam que é preciso manusear essas bebidas com mais cuidado devido ao risco de...",
+        "id": "4e8aeb24d83d",
+        "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "7fa84855dd6b",
-        "chamada": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico ricardo.valverde Ter, 29/12/2026 - 10:43",
+        "id": "0183aad8aa60",
+        "chamada": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "6ca018427e53",
-        "chamada": "As altas temperaturas não representam um risco apenas para os seres humanos. Cães e gatos também sofrem com o calor intenso e podem desenvolver problemas como desidratação, inso...",
+        "id": "8d3da4cd7c56",
+        "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses, sua mãe, Vilma Maria Silva, e a babá da criança, Kátia Regina Nunes.",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      }
+    ],
+    "clinica": [
+      {
+        "id": "bb90dfe8e05a",
+        "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "9b65c870c401",
+        "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "4e8aeb24d83d",
+        "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "0183aad8aa60",
+        "chamada": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "861e1a81543d",
+        "chamada": "A cena é conhecida: alguém empalidece no calor, diz que a vista escureceu, e logo aparece quem corra até a cozinha atrás de uma pitada de sal. O gesto atravessa gerações, mas nã...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -154,6 +154,20 @@
     ],
     "intensiva": [
       {
+        "id": "4e8aeb24d83d",
+        "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "e064a8ceff46",
+        "chamada": "“O que era uma internação a cada seis meses virou praticamente duas por mês. Em 2026, já perdi a conta de quantas vezes fui internado. Quando chego ao hospital, vou direto para...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
         "id": "ff67fca61ff8",
         "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
         "por_que_importa": "",
@@ -161,28 +175,14 @@
         "gancho": ""
       },
       {
-        "id": "2e2babfb2ff5",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "7082fb81574c",
+        "id": "0df24e4cf321",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "a9b2d59f4af2",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "309e236c6ae0",
+        "id": "5fef0cf03bf1",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "b0e290236396",
-        "88e44ceca0f3",
-        "e639bf17266c",
-        "5ab5a717c9a0"
+        "bb90dfe8e05a",
+        "9b65c870c401",
+        "4e8aeb24d83d",
+        "e0f54edd1a73"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Ano Novo: abrir espumante pode oferecer riscos; entenda"
+          "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Anvisa determina recolhimento de lote de água Indaiá"
+          "formato": "Reels",
+          "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "0b1c0fc47fd3",
-        "8b8e4536ec07",
-        "e639bf17266c",
-        "ae0955405252"
+        "bb90dfe8e05a",
+        "9b65c870c401",
+        "4e8aeb24d83d",
+        "0183aad8aa60"
       ],
       "ideias": [
         {
-          "formato": "Debate",
-          "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
+          "formato": "Reels",
+          "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Jornais escolares e comunitários aproximam ciência da sociedade e estimulam novos divulgadores"
+          "formato": "Reels",
+          "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "0b1c0fc47fd3",
-        "ff67fca61ff8",
-        "b0e290236396",
-        "7fa84855dd6b"
+        "bb90dfe8e05a",
+        "9b65c870c401",
+        "4e8aeb24d83d",
+        "e0f54edd1a73"
       ],
       "ideias": [
         {
-          "formato": "Debate",
-          "ideia": "Anvisa aprova registro de insulina de aplicação semanal"
+          "formato": "Reels",
+          "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa"
+          "formato": "Reels",
+          "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "4e8aeb24d83d",
+        "e064a8ceff46",
         "ff67fca61ff8",
-        "2e2babfb2ff5",
-        "7082fb81574c",
-        "a9b2d59f4af2"
+        "0df24e4cf321"
       ],
       "ideias": [
         {
-          "formato": "Notícia rápida",
-          "ideia": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa"
+          "formato": "Reels",
+          "ideia": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros"
         },
         {
-          "formato": "Reels",
-          "ideia": "Alta suplementação proteica em pacientes críticos eleva mortes em 7%"
+          "formato": "Notícia rápida",
+          "ideia": "Morte assistida: 'Não é só para mim. É para as pessoas que estão aí e as que virão’, diz advogado que mandou carta a Lula"
         }
       ],
       "especialidade": "intensiva"

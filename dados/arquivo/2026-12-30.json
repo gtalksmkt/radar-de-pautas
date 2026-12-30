@@ -1,0 +1,564 @@
+{
+  "pauta": {
+    "data": "2026-12-30",
+    "atualizado": "2026-12-30T16:26:46.9699880+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "bb90dfe8e05a",
+        "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "9b65c870c401",
+        "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "bdcaae4f9b89",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "e064a8ceff46",
+        "chamada": "“O que era uma internação a cada seis meses virou praticamente duas por mês. Em 2026, já perdi a conta de quantas vezes fui internado. Quando chego ao hospital, vou direto para...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "9e15ffe03e41",
+        "chamada": "O sofrimento psíquico já provoca impactos concretos na vida de adolescentes e jovens adultos antes mesmo de evoluir para um transtorno mental formalmente diagnosticado. É o que...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "bb90dfe8e05a",
+          "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "9b65c870c401",
+          "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4e8aeb24d83d",
+          "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "0183aad8aa60",
+          "chamada": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "8d3da4cd7c56",
+          "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses, sua mãe, Vilma Maria Silva, e a babá da criança, Kátia Regina Nunes.",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "bb90dfe8e05a",
+          "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "9b65c870c401",
+          "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4e8aeb24d83d",
+          "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "0183aad8aa60",
+          "chamada": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "8d3da4cd7c56",
+          "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses, sua mãe, Vilma Maria Silva, e a babá da criança, Kátia Regina Nunes.",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "bb90dfe8e05a",
+          "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "9b65c870c401",
+          "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "4e8aeb24d83d",
+          "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "0183aad8aa60",
+          "chamada": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "861e1a81543d",
+          "chamada": "A cena é conhecida: alguém empalidece no calor, diz que a vista escureceu, e logo aparece quem corra até a cozinha atrás de uma pitada de sal. O gesto atravessa gerações, mas nã...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "4e8aeb24d83d",
+          "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "e064a8ceff46",
+          "chamada": "“O que era uma internação a cada seis meses virou praticamente duas por mês. Em 2026, já perdi a conta de quantas vezes fui internado. Quando chego ao hospital, vou direto para...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "ff67fca61ff8",
+          "chamada": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "0df24e4cf321",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "5fef0cf03bf1",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "bb90dfe8e05a",
+          "9b65c870c401",
+          "4e8aeb24d83d",
+          "e0f54edd1a73"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "bb90dfe8e05a",
+          "9b65c870c401",
+          "4e8aeb24d83d",
+          "0183aad8aa60"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "bb90dfe8e05a",
+          "9b65c870c401",
+          "4e8aeb24d83d",
+          "e0f54edd1a73"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "4e8aeb24d83d",
+          "e064a8ceff46",
+          "ff67fca61ff8",
+          "0df24e4cf321"
+        ],
+        "ideias": [
+          {
+            "formato": "Reels",
+            "ideia": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Morte assistida: 'Não é só para mim. É para as pessoas que estão aí e as que virão’, diz advogado que mandou carta a Lula"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "bb90dfe8e05a",
+      "titulo": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
+      "resumo": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar a capacidade de resposta da rede assistencial na capital e na região metropolitana, onde as altas temperaturas vêm impactando, sobretudo, idosos e a população em situação de maior vulnerabilidade. Em nota, a pasta informou que vai enviar in...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil",
+        "Estadão",
+        "SBT News"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-30T13:48:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 129.3,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "9b65c870c401",
+      "titulo": "Calor na cidade do Rio leva a 10 mil atendimentos médicos",
+      "resumo": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e 2.085 atendimentos nas clínicas de família e nos centros municipais de saúde. Na rede de emergência e urgência, os atendimentos ficaram divididos na seguinte ordem: tontura e vertigem - 3.256 (43,6%); fraqueza - 2.160 (28,9%); desmaio - 729...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/calor-na-cidade-do-rio-leva-10-mil-atendimentos-medicos",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-30T14:56:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 117.9,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "4e8aeb24d83d",
+      "titulo": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros",
+      "resumo": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacionadas a quatro grandes grupos de doenças: cardiovasculares, câncer, respiratórias e diabetes. Em 2023, essas condições somaram aproximadamente 880 mil óbitos no país, segundo dados do Sistema de Informações sobre Mortalidade (SIM), do Minist...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/30/saude-em-2027-especialistas-veem-novas-perspectivas-contra-as-quatro-doencas-que-mais-afetam-os-brasileiros.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 109.0,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "e0f54edd1a73",
+      "titulo": "Calor extremo: Saúde publica orientações para proteger idosos",
+      "resumo": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país. A nota técnica recomenda ações de prevenção, atendimento e acompanhamento, desde a identificação de quem precisa de mais atenção até a organização da assistência durante e após esse tipo de evento. Notícia...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-30T15:14:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 106.4,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "0183aad8aa60",
+      "titulo": "Por que viajar pode causar mal-estar estomacal? Aqui está o que você precisa saber sobre a 'diarreia do viajante'",
+      "resumo": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode não causar problemas para alguém que mora na Colômbia, enquanto um turista pode passar mal depois de bebê-lo. Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros 'Não é só para mim....",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/30/por-que-viajar-pode-causar-mal-estar-estomacal-aqui-esta-o-que-voce-precisa-saber-sobre-a-diarreia-do-viajante.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T13:23:28.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 104.3,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "8d3da4cd7c56",
+      "titulo": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
+      "resumo": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses, sua mãe, Vilma Maria Silva, e a babá da criança, Kátia Regina Nunes.",
+      "link": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC News Brasil",
+      "fontes": [
+        "BBC News Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T15:40:03.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 100.4,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "861e1a81543d",
+      "titulo": "Sal debaixo da língua não reverte queda de pressão; saiba reconhecer os sinais no calor e o que fazer",
+      "resumo": "A cena é conhecida: alguém empalidece no calor, diz que a vista escureceu, e logo aparece quem corra até a cozinha atrás de uma pitada de sal. O gesto atravessa gerações, mas não resolve o mal-estar. Quando a pressão cai, o corpo precisa que o sangue volte a chegar ao cérebro em segundos, e o sal demora muito mais do que isso para começar a agir. O que ajuda de imediato é deitar a pessoa, proteger a cabeça dela e...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/30/sal-debaixo-da-lingua-nao-reverte-queda-de-pressao-saiba-reconhecer-os-sinais-no-calor-e-o-que-fazer.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T06:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 100.4,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "bdcaae4f9b89",
+      "titulo": "Restrições podem reduzir a diversidade nos estudos sobre cânceres infantis",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeWxzSjE2WVR5T25CcGVkcm9aX2FVeHJ6UkFfblBUOVczMnhXeGdCaFlqRW5uTDRkdHk5VnhLNXVCN0E0Wmx4Ml9JeHNMNTg2SjI0WXlHTndJN2VWNWVEQkd5bDR5TzFCY2xnQkNPd2FBMHlUdVJIT3dIbngtZFE2SXFGeVJkOGsweFNpMlpYaDI2RGowZFNDcEM2OFdqWXNrbndPUldLZWt6TzdNbHZDN1dRU3pDUmVfYWJn?oc=5",
+      "fonte": "Medscape",
+      "fontes": [
+        "Medscape"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-30T14:00:34.0000000+00:00",
+      "tags": [
+        "geral",
+        "pediatria",
+        "clinica"
+      ],
+      "formato": "Carrossel",
+      "pontos": 94.9,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "e064a8ceff46",
+      "titulo": "Morte assistida: 'Não é só para mim. É para as pessoas que estão aí e as que virão’, diz advogado que mandou carta a Lula",
+      "resumo": "“O que era uma internação a cada seis meses virou praticamente duas por mês. Em 2026, já perdi a conta de quantas vezes fui internado. Quando chego ao hospital, vou direto para a UTI. Depois que o quadro melhora, vou para o quarto. Em cada internação, observo o sofrimento de outras pessoas. Sempre tive vontade de contribuir com alguma coisa. Quando a doença avançou, pensei: o que posso fazer para ajudar? Matéria e...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/30/nao-e-so-para-mim-e-para-as-pessoas-que-estao-ai-e-as-que-virao-diz-advogado-sobre-carta-a-lula-pela-morte-assistida.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T07:30:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 93.0,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "9e15ffe03e41",
+      "titulo": "Sofrimento mental prejudica jovens antes mesmo do diagnóstico",
+      "resumo": "O sofrimento psíquico já provoca impactos concretos na vida de adolescentes e jovens adultos antes mesmo de evoluir para um transtorno mental formalmente diagnosticado. É o que aponta um estudo brasileiro publicado na revista científica Early Intervention in Psychiatry, conduzido com 1.288 participantes acompanhados desde a infância em São Paulo (SP) e Porto Alegre (RS). […] The post Sofrimento mental prejudica jo...",
+      "link": "https://medicinasa.com.br/sofrimento-mental-jovens/",
+      "fonte": "Medicina S/A",
+      "fontes": [
+        "Medicina S/A"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T08:06:28.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 91.6,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "ff67fca61ff8",
+      "titulo": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa",
+      "resumo": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel Gouvêa. Servidor público desde 2015, no cargo de tecnologista em saúde pública, Gouvêa integrava a equipe do Centro de Terapia Intensiva (CTI) do Instituto Nacional de Infectologia Evandro Chagas (INI/Fiocruz). Com atuação nas áreas de Med...",
+      "link": "https://agencia.fiocruz.br/fiocruz-lamenta-morte-do-medico-e-servidor-elias-pimentel-gouvea",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-29T15:19:05.0000000+00:00",
+      "tags": [
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.1,
+      "coletada": "2026-12-29T16:43:35.4433276+00:00"
+    },
+    {
+      "id": "0df24e4cf321",
+      "titulo": "Patrocínio em 2027: hospital com UTI, parque e viaduto (MG)",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJYkhPOVMxN2swcGpWR0w4UkUxTzhhaW1vSTFiNXQ3b1JnZThna2M0MEJUSlpKX0IwUXdkNllMN2ZFVmRreVc4elU0UFBqaHJIRWZPYXgzMlNmN3dMOC1kTEJCTXg0UWpYTWc?oc=5",
+      "fonte": "folhadepatrocinio.com",
+      "fontes": [
+        "folhadepatrocinio.com"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T15:57:21.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 86.0,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "5fef0cf03bf1",
+      "titulo": "UTI do Hospital São Camilo sem ar-condicionado em Imbituba",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTFlIWTRScHRvcVNlUExaM1JSWml0ZTY1blUzb2xzclRjUnVLZXJKNzl3QmxKajZ5Wl9CNmFqMjFtYU1FNnIzZVE1djlZNi1xZU1TOVhrN1FUV01vamlKNTVEQkhKYkRfVjB3eTNGSWV0QldLZzZfR19QMmNVRmgxQmhQdVNlMUdyTXhBQ3FBbkxQeWFvWW81NDV6MnBNNVUzRU8yemJHRGotcmpvX3E1QmstR2c0Z3cwQWZ1YmwtWUdsSlhIMFZnejctQlRITnhZUkt4Q0gtYWp3dVI1dzZUU0Z30gHwAUFVX3lxTE5DUG1XZDVmNUZFMk5BbUR1SW5RM0lpNm1QV19yM0FkcjBER0R6T0NjdXlXbjl5VVJJM2luYWJ4elpaVGd5X093dkpfay1tWkZqSGV0NVMwTHN3aEpIT0RaVElPSWRMVU5Fa3dXZ2YwMzR6QnYxLTh3OEE4N1VGQnlCYWphd05rc0JFSTk5Y3c3eGZxVHd1MnpzcDFxZ2hOZGI2RDJmdlFaQ2VQNktLY2RIR2F5Q2VkblhCRmNISGJKUE1NV19vQmRVQ0NJcmRrbTF6THFlNGdnUUlpN2tVRHczT0NTaVdTWDR3QVRoTWFGVQ?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T10:48:09.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 82.7,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    }
+  ]
+}
