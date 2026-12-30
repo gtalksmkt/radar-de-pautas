@@ -1,7 +1,7 @@
 {
   "pauta": {
     "data": "2026-12-30",
-    "atualizado": "2026-12-30T16:26:46.9699880+00:00",
+    "atualizado": "2026-12-30T21:10:50.7876812+00:00",
     "curadoria": "regras",
     "curadoria_especialidades": "regras",
     "destaques": [
@@ -20,6 +20,13 @@
         "gancho": ""
       },
       {
+        "id": "f84ea4f281f7",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
         "id": "bdcaae4f9b89",
         "chamada": "",
         "por_que_importa": "",
@@ -31,13 +38,6 @@
         "chamada": "“O que era uma internação a cada seis meses virou praticamente duas por mês. Em 2026, já perdi a conta de quantas vezes fui internado. Quando chego ao hospital, vou direto para...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "9e15ffe03e41",
-        "chamada": "O sofrimento psíquico já provoca impactos concretos na vida de adolescentes e jovens adultos antes mesmo de evoluir para um transtorno mental formalmente diagnosticado. É o que...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
         "gancho": ""
       }
     ],
@@ -58,8 +58,8 @@
           "gancho": ""
         },
         {
-          "id": "4e8aeb24d83d",
-          "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+          "id": "de3bea1e536a",
+          "chamada": "O país está passando por uma onda de calor há dias com as temperaturas beirando os 40ºC. Uma das estratégias mais simples e eficazes para se refrescar durante esses dias escalda...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -72,31 +72,17 @@
           "gancho": ""
         },
         {
-          "id": "8d3da4cd7c56",
-          "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses, sua mãe, Vilma Maria Silva, e a babá da criança, Kátia Regina Nunes.",
+          "id": "695a8a063fb6",
+          "chamada": "",
           "por_que_importa": "",
-          "formato": "Reels",
+          "formato": "Notícia rápida",
           "gancho": ""
         }
       ],
       "pediatria": [
         {
-          "id": "bb90dfe8e05a",
-          "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "9b65c870c401",
-          "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "4e8aeb24d83d",
-          "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+          "id": "de3bea1e536a",
+          "chamada": "O país está passando por uma onda de calor há dias com as temperaturas beirando os 40ºC. Uma das estratégias mais simples e eficazes para se refrescar durante esses dias escalda...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -106,6 +92,13 @@
           "chamada": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode...",
           "por_que_importa": "",
           "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "695a8a063fb6",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
           "gancho": ""
         },
         {
@@ -114,26 +107,19 @@
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
+        },
+        {
+          "id": "f84ea4f281f7",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
         }
       ],
       "clinica": [
         {
-          "id": "bb90dfe8e05a",
-          "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "9b65c870c401",
-          "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "4e8aeb24d83d",
-          "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+          "id": "de3bea1e536a",
+          "chamada": "O país está passando por uma onda de calor há dias com as temperaturas beirando os 40ºC. Uma das estratégias mais simples e eficazes para se refrescar durante esses dias escalda...",
           "por_que_importa": "",
           "formato": "Reels",
           "gancho": ""
@@ -146,19 +132,40 @@
           "gancho": ""
         },
         {
-          "id": "861e1a81543d",
-          "chamada": "A cena é conhecida: alguém empalidece no calor, diz que a vista escureceu, e logo aparece quem corra até a cozinha atrás de uma pitada de sal. O gesto atravessa gerações, mas nã...",
+          "id": "f70b6a010cd6",
+          "chamada": "Mortes ocorreram entre 20 de novembro e 28 de dezembro, de acordo com um boletim sanitário do governo Tsvangirayi Mukwazhi / AP Photo/Tsvangirayi Mukwazhi Um surto de cólera dei...",
           "por_que_importa": "",
           "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "cc0cd16836b7",
+          "chamada": "O aposentado Rubens Cury Júnior, 65, descobriu que tinha uma pinça cirúrgica de aproximadamente 18 centímetros alojada próximo à coluna. O instrumento foi identificado em um exa...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "4e990c7a6b9e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
           "gancho": ""
         }
       ],
       "intensiva": [
         {
-          "id": "4e8aeb24d83d",
-          "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+          "id": "695a8a063fb6",
+          "chamada": "",
           "por_que_importa": "",
-          "formato": "Reels",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "9f3e843f0d52",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
           "gancho": ""
         },
         {
@@ -181,13 +188,6 @@
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
-        },
-        {
-          "id": "5fef0cf03bf1",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
         }
       ]
     },
@@ -198,8 +198,8 @@
         "ids": [
           "bb90dfe8e05a",
           "9b65c870c401",
-          "4e8aeb24d83d",
-          "e0f54edd1a73"
+          "de3bea1e536a",
+          "0183aad8aa60"
         ],
         "ideias": [
           {
@@ -217,19 +217,19 @@
         "tema": "Pediatria",
         "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "bb90dfe8e05a",
-          "9b65c870c401",
-          "4e8aeb24d83d",
-          "0183aad8aa60"
+          "de3bea1e536a",
+          "0183aad8aa60",
+          "53e5f14a6bd8",
+          "695a8a063fb6"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+            "ideia": "Quantos litros de água tenho que beber por dia nesse calorão?"
           },
           {
-            "formato": "Reels",
-            "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
+            "formato": "Carrossel",
+            "ideia": "Por que viajar pode causar mal-estar estomacal? Aqui está o que você precisa saber sobre a 'diarreia do viajante'"
           }
         ],
         "especialidade": "pediatria"
@@ -238,19 +238,19 @@
         "tema": "Clínica médica",
         "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "bb90dfe8e05a",
-          "9b65c870c401",
-          "4e8aeb24d83d",
-          "e0f54edd1a73"
+          "de3bea1e536a",
+          "0183aad8aa60",
+          "53e5f14a6bd8",
+          "f70b6a010cd6"
         ],
         "ideias": [
           {
             "formato": "Reels",
-            "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+            "ideia": "Quantos litros de água tenho que beber por dia nesse calorão?"
           },
           {
-            "formato": "Reels",
-            "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
+            "formato": "Carrossel",
+            "ideia": "Por que viajar pode causar mal-estar estomacal? Aqui está o que você precisa saber sobre a 'diarreia do viajante'"
           }
         ],
         "especialidade": "clinica"
@@ -259,19 +259,19 @@
         "tema": "Medicina intensiva",
         "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "4e8aeb24d83d",
+          "695a8a063fb6",
+          "9f3e843f0d52",
           "e064a8ceff46",
-          "ff67fca61ff8",
-          "0df24e4cf321"
+          "ff67fca61ff8"
         ],
         "ideias": [
           {
-            "formato": "Reels",
-            "ideia": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros"
+            "formato": "Notícia rápida",
+            "ideia": "Bebê está na UTI após ser queimado por água quente, e família faz apelo por doação de sangue"
           },
           {
             "formato": "Notícia rápida",
-            "ideia": "Morte assistida: 'Não é só para mim. É para as pessoas que estão aí e as que virão’, diz advogado que mandou carta a Lula"
+            "ideia": "Vizinho que sofreu queimaduras após salvar idosos de incêndio que matou 14 em SC deixa UTI"
           }
         ],
         "especialidade": "intensiva"
@@ -296,12 +296,10 @@
       "data": "2026-12-30T13:48:00.0000000+00:00",
       "tags": [
         "emergencia",
-        "pediatria",
-        "clinica",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 129.3,
+      "pontos": 116.1,
       "coletada": "2026-12-30T16:26:46.9699880+00:00"
     },
     {
@@ -319,57 +317,33 @@
       "data": "2026-12-30T14:56:00.0000000+00:00",
       "tags": [
         "emergencia",
-        "pediatria",
-        "clinica",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 117.9,
+      "pontos": 104.7,
       "coletada": "2026-12-30T16:26:46.9699880+00:00"
     },
     {
-      "id": "4e8aeb24d83d",
-      "titulo": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros",
-      "resumo": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacionadas a quatro grandes grupos de doenças: cardiovasculares, câncer, respiratórias e diabetes. Em 2023, essas condições somaram aproximadamente 880 mil óbitos no país, segundo dados do Sistema de Informações sobre Mortalidade (SIM), do Minist...",
-      "link": "https://oglobo.globo.com/saude/noticia/2026/12/30/saude-em-2027-especialistas-veem-novas-perspectivas-contra-as-quatro-doencas-que-mais-afetam-os-brasileiros.ghtml",
+      "id": "de3bea1e536a",
+      "titulo": "Quantos litros de água tenho que beber por dia nesse calorão?",
+      "resumo": "O país está passando por uma onda de calor há dias com as temperaturas beirando os 40ºC. Uma das estratégias mais simples e eficazes para se refrescar durante esses dias escaldantes é beber água, mas quanto devemos? Morte assistida: 'Não é só para mim. É para as pessoas que estão aí e as que virão’, diz advogado que mandou carta a Lula Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças q...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/30/quantos-litros-de-agua-tenho-que-beber-por-dia-nesse-calorao.ghtml",
       "fonte": "O Globo",
       "fontes": [
         "O Globo"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-30T07:30:00.0000000+00:00",
+      "data": "2026-12-30T17:26:23.0000000+00:00",
       "tags": [
         "emergencia",
         "pediatria",
         "clinica",
-        "intensiva",
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 109.0,
-      "coletada": "2026-12-30T16:26:46.9699880+00:00"
-    },
-    {
-      "id": "e0f54edd1a73",
-      "titulo": "Calor extremo: Saúde publica orientações para proteger idosos",
-      "resumo": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país. A nota técnica recomenda ações de prevenção, atendimento e acompanhamento, desde a identificação de quem precisa de mais atenção até a organização da assistência durante e após esse tipo de evento. Notícia...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
-      "fonte": "Agência Brasil · Saúde",
-      "fontes": [
-        "Agência Brasil · Saúde"
-      ],
-      "nivel": 1,
-      "pais": "BR",
-      "data": "2026-12-30T15:14:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 106.4,
-      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+      "pontos": 103.8,
+      "coletada": "2026-12-30T21:10:50.7876812+00:00"
     },
     {
       "id": "0183aad8aa60",
@@ -390,8 +364,73 @@
         "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 104.3,
+      "pontos": 101.6,
       "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "53e5f14a6bd8",
+      "titulo": "Diarreia do viajante: por que as férias podem acabar em mal-estar intestinal",
+      "resumo": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode não causar problemas para alguém que mora na Colômbia, enquanto um turista pode passar mal depois de bebê-lo. Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros 'Não é só para mim....",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/30/por-que-viajar-pode-causar-mal-estar-estomacal-aqui-esta-o-que-voce-precisa-saber-sobre-a-diarreia-do-viajante.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T13:23:28.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 101.6,
+      "coletada": "2026-12-30T21:10:50.7876812+00:00"
+    },
+    {
+      "id": "695a8a063fb6",
+      "titulo": "Bebê está na UTI após ser queimado por água quente, e família faz apelo por doação de sangue",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZVppU3JmWTNCY19LeGtVb1UxTHM0VXdlVXN0T2hYb0hlbkI3VGhsZmpiZy1rMXVKa2V2MTdYbUVFUllqS1A3S0ZtTGp6VlFfcjlSemVsQmJER0g1RWlOUEpqemJ1ZnB0T3NHMUdzZkdOVzZ0dDBNSTZOMlhfa1lFTlhSd2hqeWpSVndPTXl4Z29sYV94TXJ3ZWZLMWkxYkRSN2duWms4bFNlYWdzS3hWQnBlLXQwOU1GS19kOFc4emJVZ3p2OWNMZkxnU2h4LVZGcDM2TEk1Skw5X2tpV2Zz0gHuAUFVX3lxTFA4Y2F5Vll6WVNYd3llcHpwd09HVmJteUtNMm9OZlNnTXFKekRpSDdjdmJ2aUxEenppT0dOZnlkZHpzRjk2bU5zdzNzX2laMXIyeG1lNVNJZk9pa1Vqak9CajdkLWo2NzdBcW5fbDVUdnJUaUgxU2NUdEJ2S09zX0QyV0dXQWtuWG9BdkluVkNIUnp6STNnbFVERTZqYlY2ZnpiZjhMVFBmS004Q0VqVjBBRVk5c2t0UmdCQ1hiTVdaM25VOXZiR1RDbjBJbFl0VXJFZWFVdWxHdHVPMFNLdElPaXNGRE56Um9OZjhONVE?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T17:32:03.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 99.8,
+      "coletada": "2026-12-30T21:10:50.7876812+00:00"
+    },
+    {
+      "id": "f70b6a010cd6",
+      "titulo": "Surto de cólera deixa nove mortos e mais de 760 infectados em Moçambique",
+      "resumo": "Mortes ocorreram entre 20 de novembro e 28 de dezembro, de acordo com um boletim sanitário do governo Tsvangirayi Mukwazhi / AP Photo/Tsvangirayi Mukwazhi Um surto de cólera deixou nove mortos e 766 infectados na província de Nampula, no norte de Moçambique, segundo informações divulgadas pelas autoridades de saúde do país nesta quarta-feira (30). As mortes foram registradas entre 20 de novembro e 28 de dezembro....",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/30/surto-de-colera-deixa-nove-mortos-e-mais-de-760-infectados-em-mocambique.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T19:26:57.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 98.9,
+      "coletada": "2026-12-30T21:10:50.7876812+00:00"
     },
     {
       "id": "8d3da4cd7c56",
@@ -411,30 +450,92 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 100.4,
+      "pontos": 97.7,
       "coletada": "2026-12-30T16:26:46.9699880+00:00"
     },
     {
-      "id": "861e1a81543d",
-      "titulo": "Sal debaixo da língua não reverte queda de pressão; saiba reconhecer os sinais no calor e o que fazer",
-      "resumo": "A cena é conhecida: alguém empalidece no calor, diz que a vista escureceu, e logo aparece quem corra até a cozinha atrás de uma pitada de sal. O gesto atravessa gerações, mas não resolve o mal-estar. Quando a pressão cai, o corpo precisa que o sangue volte a chegar ao cérebro em segundos, e o sal demora muito mais do que isso para começar a agir. O que ajuda de imediato é deitar a pessoa, proteger a cabeça dela e...",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/30/sal-debaixo-da-lingua-nao-reverte-queda-de-pressao-saiba-reconhecer-os-sinais-no-calor-e-o-que-fazer.ghtml",
+      "id": "cc0cd16836b7",
+      "titulo": "Aposentado descobre pinça no abdômen 18 anos após cirurgia",
+      "resumo": "O aposentado Rubens Cury Júnior, 65, descobriu que tinha uma pinça cirúrgica de aproximadamente 18 centímetros alojada próximo à coluna. O instrumento foi identificado em um exame de raio-x realizado em março deste ano, quando o morador de Catanduva (a 430 km de São Paulo) procurou uma UPA (Unidade de Pronto Atendimento) com dores na barriga e nas costas, suspeitando de infecção urinária. Leia mais (12/30/2026 - 1...",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/aposentado-descobre-pinca-no-abdomen-18-anos-apos-cirurgia.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T15:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 96.7,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "4e990c7a6b9e",
+      "titulo": "30/12/2026 | Anestesia, infarto e IA no câncer",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBVTNkTFpTNWdVWnpFWi1yRkxnY3c4dVd3ZVZIcm1wNHAtS2VEdWZGUGkwdFZ0OUxNMC1PMWduYURDOWVueW1BYW5TRFRpTGdmTmhpc2JJOWF1eGp1a0FGdHlHeDhoa0U?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-30T09:55:14.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 93.9,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "9f3e843f0d52",
+      "titulo": "Vizinho que sofreu queimaduras após salvar idosos de incêndio que matou 14 em SC deixa UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOczJKUXRvb0pZSmJWLWU1dm1kaExzQlhYbXJxNlM3WW9pTGs2Mk1QWHV0bU96eUhzLWZodzl3T2szZ3VMYlQwTl9JbGJkekpzczNha21nYk5RaGFUempJQnZEMGR6QzZnb0xjd2dXT3l1V3RTRnhIMmQyNnBral9rNjAzVWt0ZUJnWERuNU9mWjhXWGRaeXlwVEc3TW9kWS1QNUlhWjc2UlhsMmRLU1dSWEswVllpelAzTHlzRWdtWVdGaXJnY3lCZEhYek5ZUGVnZy1TSWdCVzRKVmJhanZPTHd3M21TMDFzdHfSAfgBQVVfeXFMTzlybDd6RjJoeTBRZVk4eE04anRraWMxanllbEZUR29fcnVlM3FYNVVmTUw4WElxTlBjV2hYT3c5d1BPcWg1eWo1UTlkUXBuemcwdUVjdzRobjNFdVAxS19hMDc0LWZCR1NmcDlXLVRtdzh6d01vZDd3MVI4ckcycXlpV0h3WWRaRXYta2NXdUoyNXBqekVXVmFiOU8xakQ1Rk9RaGVzOExvcG9zMG5tNlpZZ1k3eTRIYXFnS2I4elNRUFhVQnBkZXFURk56RUljTnBVckpCdEhndWVRSEhaUDZ3UGY2ZG5vR3BDYUVwUkdmWnlqUWZsYXI?oc=5",
       "fonte": "G1",
       "fontes": [
         "G1"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-30T06:00:00.0000000+00:00",
+      "data": "2026-12-30T16:43:21.0000000+00:00",
       "tags": [
         "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 93.8,
+      "coletada": "2026-12-30T21:10:50.7876812+00:00"
+    },
+    {
+      "id": "f84ea4f281f7",
+      "titulo": "Cetorolaco na dor aguda pediátrica: estudo não sustenta redução de dose",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamtDanlzOVM4NEpUclBDektpUEZhTldEbFhHYkFLM2gwY1gzTWJSOEYwbXU3UTEyZDFqQW9CMDR4dU5iMlIxWU1pN2o2Um9FUGkzYmtkVTdqQVlqbDZIaFQ5ZkFuUmdoellKbi1iTEt3MUlwazJtZm1yZ2NrZ0VJYm9LSmg0RkxvOTNlTHRScm5kaFRyelhSRUZLenl5amk3bHlFaElpUTFxSWM?oc=5",
+      "fonte": "Afya",
+      "fontes": [
+        "Afya"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-30T17:21:36.0000000+00:00",
+      "tags": [
         "pediatria",
         "clinica",
         "geral"
       ],
-      "formato": "Reels",
-      "pontos": 100.4,
-      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+      "formato": "Carrossel",
+      "pontos": 93.8,
+      "coletada": "2026-12-30T21:10:50.7876812+00:00"
     },
     {
       "id": "bdcaae4f9b89",
@@ -449,12 +550,12 @@
       "pais": "BR",
       "data": "2026-12-30T14:00:34.0000000+00:00",
       "tags": [
-        "geral",
         "pediatria",
-        "clinica"
+        "clinica",
+        "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 94.9,
+      "pontos": 92.1,
       "coletada": "2026-12-30T16:26:46.9699880+00:00"
     },
     {
@@ -475,28 +576,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 93.0,
-      "coletada": "2026-12-30T16:26:46.9699880+00:00"
-    },
-    {
-      "id": "9e15ffe03e41",
-      "titulo": "Sofrimento mental prejudica jovens antes mesmo do diagnóstico",
-      "resumo": "O sofrimento psíquico já provoca impactos concretos na vida de adolescentes e jovens adultos antes mesmo de evoluir para um transtorno mental formalmente diagnosticado. É o que aponta um estudo brasileiro publicado na revista científica Early Intervention in Psychiatry, conduzido com 1.288 participantes acompanhados desde a infância em São Paulo (SP) e Porto Alegre (RS). […] The post Sofrimento mental prejudica jo...",
-      "link": "https://medicinasa.com.br/sofrimento-mental-jovens/",
-      "fonte": "Medicina S/A",
-      "fontes": [
-        "Medicina S/A"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-30T08:06:28.0000000+00:00",
-      "tags": [
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Carrossel",
-      "pontos": 91.6,
+      "pontos": 90.2,
       "coletada": "2026-12-30T16:26:46.9699880+00:00"
     },
     {
@@ -517,7 +597,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 91.1,
+      "pontos": 88.3,
       "coletada": "2026-12-29T16:43:35.4433276+00:00"
     },
     {
@@ -537,27 +617,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 86.0,
-      "coletada": "2026-12-30T16:26:46.9699880+00:00"
-    },
-    {
-      "id": "5fef0cf03bf1",
-      "titulo": "UTI do Hospital São Camilo sem ar-condicionado em Imbituba",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTFlIWTRScHRvcVNlUExaM1JSWml0ZTY1blUzb2xzclRjUnVLZXJKNzl3QmxKajZ5Wl9CNmFqMjFtYU1FNnIzZVE1djlZNi1xZU1TOVhrN1FUV01vamlKNTVEQkhKYkRfVjB3eTNGSWV0QldLZzZfR19QMmNVRmgxQmhQdVNlMUdyTXhBQ3FBbkxQeWFvWW81NDV6MnBNNVUzRU8yemJHRGotcmpvX3E1QmstR2c0Z3cwQWZ1YmwtWUdsSlhIMFZnejctQlRITnhZUkt4Q0gtYWp3dVI1dzZUU0Z30gHwAUFVX3lxTE5DUG1XZDVmNUZFMk5BbUR1SW5RM0lpNm1QV19yM0FkcjBER0R6T0NjdXlXbjl5VVJJM2luYWJ4elpaVGd5X093dkpfay1tWkZqSGV0NVMwTHN3aEpIT0RaVElPSWRMVU5Fa3dXZ2YwMzR6QnYxLTh3OEE4N1VGQnlCYWphd05rc0JFSTk5Y3c3eGZxVHd1MnpzcDFxZ2hOZGI2RDJmdlFaQ2VQNktLY2RIR2F5Q2VkblhCRmNISGJKUE1NV19vQmRVQ0NJcmRrbTF6THFlNGdnUUlpN2tVRHczT0NTaVdTWDR3QVRoTWFGVQ?oc=5",
-      "fonte": "G1",
-      "fontes": [
-        "G1"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-30T10:48:09.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 82.7,
+      "pontos": 83.2,
       "coletada": "2026-12-30T16:26:46.9699880+00:00"
     }
   ]

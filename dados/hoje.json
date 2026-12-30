@@ -1,6 +1,6 @@
 {
   "data": "2026-12-30",
-  "atualizado": "2026-12-30T16:26:46.9699880+00:00",
+  "atualizado": "2026-12-30T21:10:50.7876812+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
@@ -19,6 +19,13 @@
       "gancho": ""
     },
     {
+      "id": "f84ea4f281f7",
+      "chamada": "",
+      "por_que_importa": "",
+      "formato": "Carrossel",
+      "gancho": ""
+    },
+    {
       "id": "bdcaae4f9b89",
       "chamada": "",
       "por_que_importa": "",
@@ -30,13 +37,6 @@
       "chamada": "“O que era uma internação a cada seis meses virou praticamente duas por mês. Em 2026, já perdi a conta de quantas vezes fui internado. Quando chego ao hospital, vou direto para...",
       "por_que_importa": "",
       "formato": "Notícia rápida",
-      "gancho": ""
-    },
-    {
-      "id": "9e15ffe03e41",
-      "chamada": "O sofrimento psíquico já provoca impactos concretos na vida de adolescentes e jovens adultos antes mesmo de evoluir para um transtorno mental formalmente diagnosticado. É o que...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
       "gancho": ""
     }
   ],
@@ -57,8 +57,8 @@
         "gancho": ""
       },
       {
-        "id": "4e8aeb24d83d",
-        "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+        "id": "de3bea1e536a",
+        "chamada": "O país está passando por uma onda de calor há dias com as temperaturas beirando os 40ºC. Uma das estratégias mais simples e eficazes para se refrescar durante esses dias escalda...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -71,31 +71,17 @@
         "gancho": ""
       },
       {
-        "id": "8d3da4cd7c56",
-        "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses, sua mãe, Vilma Maria Silva, e a babá da criança, Kátia Regina Nunes.",
+        "id": "695a8a063fb6",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "pediatria": [
       {
-        "id": "bb90dfe8e05a",
-        "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "9b65c870c401",
-        "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "4e8aeb24d83d",
-        "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+        "id": "de3bea1e536a",
+        "chamada": "O país está passando por uma onda de calor há dias com as temperaturas beirando os 40ºC. Uma das estratégias mais simples e eficazes para se refrescar durante esses dias escalda...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -105,6 +91,13 @@
         "chamada": "Viajar para outro país permite descobrir novos lugares e experimentar comidas diferentes, mas também pode causar problemas digestivos. Por exemplo, um suco preparado na rua pode...",
         "por_que_importa": "",
         "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "695a8a063fb6",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -113,26 +106,19 @@
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
+      },
+      {
+        "id": "f84ea4f281f7",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
       }
     ],
     "clinica": [
       {
-        "id": "bb90dfe8e05a",
-        "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "9b65c870c401",
-        "chamada": "A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de urgência e emergência e...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "4e8aeb24d83d",
-        "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+        "id": "de3bea1e536a",
+        "chamada": "O país está passando por uma onda de calor há dias com as temperaturas beirando os 40ºC. Uma das estratégias mais simples e eficazes para se refrescar durante esses dias escalda...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -145,19 +131,40 @@
         "gancho": ""
       },
       {
-        "id": "861e1a81543d",
-        "chamada": "A cena é conhecida: alguém empalidece no calor, diz que a vista escureceu, e logo aparece quem corra até a cozinha atrás de uma pitada de sal. O gesto atravessa gerações, mas nã...",
+        "id": "f70b6a010cd6",
+        "chamada": "Mortes ocorreram entre 20 de novembro e 28 de dezembro, de acordo com um boletim sanitário do governo Tsvangirayi Mukwazhi / AP Photo/Tsvangirayi Mukwazhi Um surto de cólera dei...",
         "por_que_importa": "",
         "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "cc0cd16836b7",
+        "chamada": "O aposentado Rubens Cury Júnior, 65, descobriu que tinha uma pinça cirúrgica de aproximadamente 18 centímetros alojada próximo à coluna. O instrumento foi identificado em um exa...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "4e990c7a6b9e",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       }
     ],
     "intensiva": [
       {
-        "id": "4e8aeb24d83d",
-        "chamada": "Em 2026, a ciência avançou a passos largos. E a expectativa não é menor para 2027 no que se refere à saúde. Cerca de seis em cada dez mortes registradas no Brasil estão relacion...",
+        "id": "695a8a063fb6",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "9f3e843f0d52",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -180,13 +187,6 @@
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
-      },
-      {
-        "id": "5fef0cf03bf1",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
       }
     ]
   },
@@ -197,8 +197,8 @@
       "ids": [
         "bb90dfe8e05a",
         "9b65c870c401",
-        "4e8aeb24d83d",
-        "e0f54edd1a73"
+        "de3bea1e536a",
+        "0183aad8aa60"
       ],
       "ideias": [
         {
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "bb90dfe8e05a",
-        "9b65c870c401",
-        "4e8aeb24d83d",
-        "0183aad8aa60"
+        "de3bea1e536a",
+        "0183aad8aa60",
+        "53e5f14a6bd8",
+        "695a8a063fb6"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+          "ideia": "Quantos litros de água tenho que beber por dia nesse calorão?"
         },
         {
-          "formato": "Reels",
-          "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
+          "formato": "Carrossel",
+          "ideia": "Por que viajar pode causar mal-estar estomacal? Aqui está o que você precisa saber sobre a 'diarreia do viajante'"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "bb90dfe8e05a",
-        "9b65c870c401",
-        "4e8aeb24d83d",
-        "e0f54edd1a73"
+        "de3bea1e536a",
+        "0183aad8aa60",
+        "53e5f14a6bd8",
+        "f70b6a010cd6"
       ],
       "ideias": [
         {
           "formato": "Reels",
-          "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+          "ideia": "Quantos litros de água tenho que beber por dia nesse calorão?"
         },
         {
-          "formato": "Reels",
-          "ideia": "Calor na cidade do Rio leva a 10 mil atendimentos médicos"
+          "formato": "Carrossel",
+          "ideia": "Por que viajar pode causar mal-estar estomacal? Aqui está o que você precisa saber sobre a 'diarreia do viajante'"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "4e8aeb24d83d",
+        "695a8a063fb6",
+        "9f3e843f0d52",
         "e064a8ceff46",
-        "ff67fca61ff8",
-        "0df24e4cf321"
+        "ff67fca61ff8"
       ],
       "ideias": [
         {
-          "formato": "Reels",
-          "ideia": "Saúde em 2027: especialistas veem novas perspectivas contra as quatro doenças que mais afetam os brasileiros"
+          "formato": "Notícia rápida",
+          "ideia": "Bebê está na UTI após ser queimado por água quente, e família faz apelo por doação de sangue"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Morte assistida: 'Não é só para mim. É para as pessoas que estão aí e as que virão’, diz advogado que mandou carta a Lula"
+          "ideia": "Vizinho que sofreu queimaduras após salvar idosos de incêndio que matou 14 em SC deixa UTI"
         }
       ],
       "especialidade": "intensiva"
