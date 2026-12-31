@@ -1,0 +1,543 @@
+{
+  "pauta": {
+    "data": "2026-12-31",
+    "atualizado": "2026-12-31T16:40:26.8623294+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "e1b54e02a427",
+        "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "69639f922b84",
+        "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "3ba1f1adeeed",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da m...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "5675d32229aa",
+        "chamada": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos menores de 2...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "b05c4637877d",
+        "chamada": "InfoGripe: número de casos de SRAG por Covid-19 mantém sinal de aumento ricardo.valverde Qui, 31/12/2026 - 10:19",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "e1b54e02a427",
+          "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "69639f922b84",
+          "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "bb90dfe8e05a",
+          "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "82d7f3dcd373",
+          "chamada": "O ano de 2026 dá adeus nesta quinta-feira (31) e 2027, como manda a tradição, deverá ser recebido com muita festa, alegria e fogos de artifício. Apesar do belo espetáculo no céu...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "f2c94affb26e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "e1b54e02a427",
+          "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "69639f922b84",
+          "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "82d7f3dcd373",
+          "chamada": "O ano de 2026 dá adeus nesta quinta-feira (31) e 2027, como manda a tradição, deverá ser recebido com muita festa, alegria e fogos de artifício. Apesar do belo espetáculo no céu...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "5675d32229aa",
+          "chamada": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos menores de 2...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "f2c94affb26e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "e1b54e02a427",
+          "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "69639f922b84",
+          "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "5675d32229aa",
+          "chamada": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos menores de 2...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "97426e5e48f7",
+          "chamada": "Pesquisadores da Escola de Medicina Grossman da Universidade de Nova York (NYU) descobriram que alguns pacientes, que voltaram à vida por reanimação cardiopulmonar (RCP), até um...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "55526d5a9646",
+          "chamada": "Manter uma alimentação equilibrada para crianças e adolescentes durante o período de férias escolares pode se tornar um desafio para muitos pais e cuidadores. São mais de 30 dia...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "e1b54e02a427",
+          "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "82d7f3dcd373",
+          "chamada": "O ano de 2026 dá adeus nesta quinta-feira (31) e 2027, como manda a tradição, deverá ser recebido com muita festa, alegria e fogos de artifício. Apesar do belo espetáculo no céu...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "f2c94affb26e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "49ad74a0822e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "9f3e843f0d52",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "e1b54e02a427",
+          "69639f922b84",
+          "bb90dfe8e05a",
+          "82d7f3dcd373"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Como realizar a reanimação cardiopulmonar (RCP) em uma pessoa que está se afogando? Especialistas explicam"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "e1b54e02a427",
+          "69639f922b84",
+          "82d7f3dcd373",
+          "5675d32229aa"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Como realizar a reanimação cardiopulmonar (RCP) em uma pessoa que está se afogando? Especialistas explicam"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "e1b54e02a427",
+          "69639f922b84",
+          "5675d32229aa",
+          "97426e5e48f7"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Como realizar a reanimação cardiopulmonar (RCP) em uma pessoa que está se afogando? Especialistas explicam"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "e1b54e02a427",
+          "82d7f3dcd373",
+          "97426e5e48f7",
+          "f2c94affb26e"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Como realizar a reanimação cardiopulmonar (RCP) em uma pessoa que está se afogando? Especialistas explicam"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Saiba como evitar estresse causado por fogos de artifícios em cães e gatos na virada do ano"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "e1b54e02a427",
+      "titulo": "Como realizar a reanimação cardiopulmonar (RCP) em uma pessoa que está se afogando? Especialistas explicam",
+      "resumo": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiração boca a boca e compressões torácicas para indivíduos que sofrem parada cardíaca após afogamento, assim que forem retirados da água. As diretrizes também foram publicadas nos periódicos Pediatrics e Circulation. Réveillon 2027: quais cores...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/31/como-realizar-a-reanimacao-cardiopulmonar-rcp-em-uma-pessoa-que-esta-se-afogando-especialistas-explicam.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T12:10:34.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 111.8,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "69639f922b84",
+      "titulo": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca",
+      "resumo": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a bebida podem ajudar a evitar que a ressaca do dia seguinte fique ainda pior. Da mesma forma, o que você pedir no delivery a caminho de casa ou preparar na frigideira na manhã seguinte pode agravar a náusea e o desconforto estomacal, segundo e...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/31/vai-beber-na-festa-de-ano-novo-o-que-comer-antes-e-depois-para-evitar-a-ressaca.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "BBC News Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T13:49:04.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 110.3,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "bb90dfe8e05a",
+      "titulo": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
+      "resumo": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar a capacidade de resposta da rede assistencial na capital e na região metropolitana, onde as altas temperaturas vêm impactando, sobretudo, idosos e a população em situação de maior vulnerabilidade. Em nota, a pasta informou que vai enviar in...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil",
+        "Estadão",
+        "SBT News"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-30T13:48:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 105.0,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
+    },
+    {
+      "id": "3ba1f1adeeed",
+      "titulo": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
+      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da marca Ypê produzidos a partir de janeiro de 2025. Os produtos haviam sido suspensos em maio . Em nota, a Anvisa informou que a liberação foi adotada após a apresentação, por parte do fabricante, de laudos satisfatórios para todos os lotes de...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "G1",
+        "O Globo"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-31T16:24:00.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 104.0,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "82d7f3dcd373",
+      "titulo": "Saiba como evitar estresse causado por fogos de artifícios em cães e gatos na virada do ano",
+      "resumo": "O ano de 2026 dá adeus nesta quinta-feira (31) e 2027, como manda a tradição, deverá ser recebido com muita festa, alegria e fogos de artifício. Apesar do belo espetáculo no céu, a prática preocupa tutores de animais de estimação, já que os cães e gatos, apesar de maneiras diferentes, costumam ser sensíveis aos estrondos. Então, como minimizar o sofrimento de cães e gatos diante dos barulhos intensos provocados pe...",
+      "link": "https://oglobo.globo.com/saude/bem-estar/noticia/2026/12/31/saiba-como-evitar-estresse-causado-por-fogos-de-artificios-em-caes-e-gatos-na-virada-do-ano.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T07:00:01.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 103.4,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "5675d32229aa",
+      "titulo": "Covid-19: crianças e idosos concentram 74% das hospitalizações",
+      "resumo": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos menores de 2 anos constavam como não vacinados contra a doença. Em nota, a pasta informou que, atualmente, a faixa etária é a que apresenta maior risco de internação pela doença no país. Já o risco de morte continua mais elevado na população com 60 anos...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-31T14:49:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 101.9,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "97426e5e48f7",
+      "titulo": "Quase morte: estudo comprova memórias em pacientes mesmo minutos após coração ter parado; entenda",
+      "resumo": "Pesquisadores da Escola de Medicina Grossman da Universidade de Nova York (NYU) descobriram que alguns pacientes, que voltaram à vida por reanimação cardiopulmonar (RCP), até uma hora depois de os seus corações terem parado, tinham memórias claras de experimentar a morte e, enquanto inconscientes, tinham padrões cerebrais ligados ao pensamento e à memória. Choque térmico: é perigoso entrar no mar gelado em dias mu...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/31/quase-morte-estudo-comprova-memorias-em-pacientes-mesmo-minutos-apos-coracao-ter-parado-entenda.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T06:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 101.9,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "f2c94affb26e",
+      "titulo": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2pQRG5QakljS0k0TkZNZFlSb0RGbjdWSmtaeHhmTTR0aEpBQU1KN0pIWDdfZDMxYVRZTEI3M3VxMUR1WE9SbWFBZnZtVEUyVFdGNk50WFNHM2tvLS1fTDZjVWVqT21GbUpwZTNzWUUzU2pkdndia1VGNGwwbUVXQ1h4bU96SDYxdmI5UVpLYVBJdFFPQnJ2aVhkbVV3SjlY0gGvAUFVX3lxTE51STBKOWdLWXcxS1hQb0JWWHc5X19pYUM0OHo3TXdVbXlXUGRaLS1EQTNWaVBmaERwWFpUSVdOQk5PZjlIRW5ZUkZlQkVVaXBnNE13ZU91dHpCZzV4YzYzWTNBSmVWUTdVSmJZempyelFJTEt0VU9UMUlrRnpoc19FY3pVR2tIeHl6MWZMQVJHS1lqcTA5ZWJLQ0lPaW1peGVUdnh3ckpMV2o1WmI0SU0?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T15:21:49.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 101.4,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "55526d5a9646",
+      "titulo": "Férias exigem atenção à alimentação de crianças e adolescentes",
+      "resumo": "Manter uma alimentação equilibrada para crianças e adolescentes durante o período de férias escolares pode se tornar um desafio para muitos pais e cuidadores. São mais de 30 dias ouvindo, em looping , a frase “Estou com fome”. Criar uma rotina leve, manter opções saudáveis à mão e incluir os pequenos no preparo dos alimentos pode tornar o processo menos complexo. Notícias relacionadas: Férias escolares de 2027 coi...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferias-exigem-atencao-alimentacao-de-criancas-e-adolescentes",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-31T11:23:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 100.2,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "b05c4637877d",
+      "titulo": "InfoGripe: número de casos de SRAG por Covid-19 mantém sinal de aumento",
+      "resumo": "InfoGripe: número de casos de SRAG por Covid-19 mantém sinal de aumento ricardo.valverde Qui, 31/12/2026 - 10:19",
+      "link": "https://agencia.fiocruz.br/infogripe-numero-de-casos-de-srag-por-covid-19-mantem-sinal-de-aumento",
+      "fonte": "Fiocruz",
+      "fontes": [
+        "Fiocruz"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-31T13:19:12.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 95.3,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "49ad74a0822e",
+      "titulo": "Bebê intubada em Passos necessita de UTI aérea para chegar a BH",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ1phQ2hwUjItcG5hekxSZ2JvV0stQ2hZS1pKQXVQYkJMS2ZhNDV0QWFSc01wNjIxbTN3SXhjMHduWm55Wi1vT2ctTzY3VnAyQk55T0lBZ3E2akkwT3pNcWpWbE5TRmVoV0FWWno2blZNS3huSHV2SnBpQzNLUTBJMnBoejM4RGpSdWpUbkVXdHRFN29hNWlzNU13RndnNDFlTXBrYlcxTTVxZmpVWUJSNWxBbGdwRlJYUmdqUVcyelJNUGVBMjVzMFZCRnVYeFBLT3NZZy1pa3poVG8?oc=5",
+      "fonte": "Terra",
+      "fontes": [
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T12:09:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 89.2,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "9f3e843f0d52",
+      "titulo": "Vizinho que sofreu queimaduras após salvar idosos de incêndio que matou 14 em SC deixa UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOczJKUXRvb0pZSmJWLWU1dm1kaExzQlhYbXJxNlM3WW9pTGs2Mk1QWHV0bU96eUhzLWZodzl3T2szZ3VMYlQwTl9JbGJkekpzczNha21nYk5RaGFUempJQnZEMGR6QzZnb0xjd2dXT3l1V3RTRnhIMmQyNnBral9rNjAzVWt0ZUJnWERuNU9mWjhXWGRaeXlwVEc3TW9kWS1QNUlhWjc2UlhsMmRLU1dSWEswVllpelAzTHlzRWdtWVdGaXJnY3lCZEhYek5ZUGVnZy1TSWdCVzRKVmJhanZPTHd3M21TMDFzdHfSAfgBQVVfeXFMTzlybDd6RjJoeTBRZVk4eE04anRraWMxanllbEZUR29fcnVlM3FYNVVmTUw4WElxTlBjV2hYT3c5d1BPcWg1eWo1UTlkUXBuemcwdUVjdzRobjNFdVAxS19hMDc0LWZCR1NmcDlXLVRtdzh6d01vZDd3MVI4ckcycXlpV0h3WWRaRXYta2NXdUoyNXBqekVXVmFiOU8xakQ1Rk9RaGVzOExvcG9zMG5tNlpZZ1k3eTRIYXFnS2I4elNRUFhVQnBkZXFURk56RUljTnBVckpCdEhndWVRSEhaUDZ3UGY2ZG5vR3BDYUVwUkdmWnlqUWZsYXI?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-30T16:43:21.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 82.7,
+      "coletada": "2026-12-30T21:10:50.7876812+00:00"
+    }
+  ]
+}
