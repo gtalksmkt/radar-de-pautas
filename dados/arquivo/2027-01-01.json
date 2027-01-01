@@ -1,0 +1,605 @@
+{
+  "pauta": {
+    "data": "2027-01-01",
+    "atualizado": "2027-01-01T16:53:04.2919339+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "89172dda1436",
+        "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "a36ff26beb57",
+        "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "62dd13339091",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "e4423aa9d8fa",
+        "chamada": "Se você tem arrependimentos de 2026, não fique se torturando por causa deles. Escolha apenas um e crie um plano para que, no fim de 2027, ele não seja mais motivo de arrependime...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "3ba1f1adeeed",
+        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da m...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "89172dda1436",
+          "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "a36ff26beb57",
+          "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "5de5168ea957",
+          "chamada": "REUTERS/Ibraheem Al Omari O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º), cerca de duas semanas depois de sofrer um choque de cabeça durante um tr...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "69639f922b84",
+          "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "522b08c5893a",
+          "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "89172dda1436",
+          "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "a36ff26beb57",
+          "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "69639f922b84",
+          "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "522b08c5893a",
+          "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "e4423aa9d8fa",
+          "chamada": "Se você tem arrependimentos de 2026, não fique se torturando por causa deles. Escolha apenas um e crie um plano para que, no fim de 2027, ele não seja mais motivo de arrependime...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "89172dda1436",
+          "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "a36ff26beb57",
+          "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "5de5168ea957",
+          "chamada": "REUTERS/Ibraheem Al Omari O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º), cerca de duas semanas depois de sofrer um choque de cabeça durante um tr...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "045b6a7030ef",
+          "chamada": "Cada pessoa tóxica em sua vida pode acrescentar 5,7 meses à sua idade biológica BBC/ Emmanuel Lafont Pense nas pessoas do seu círculo social. Provavelmente você conseguirá divid...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "fa38e6640e6e",
+          "chamada": "Diante da onda de calor que atinge várias cidades, a busca por se refrescar no mar, na piscina ou em um chuveirão aumenta durante todo o verão . Mas entrar na água gelada em dia...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "62dd13339091",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "f2c94affb26e",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "4fa11fcdba01",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "41487a3f7b92",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "b7c8e27403f4",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "89172dda1436",
+          "a36ff26beb57",
+          "5de5168ea957",
+          "69639f922b84"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Longevidade: os melhores conselhos recentes para aplicar em 2027"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "89172dda1436",
+          "a36ff26beb57",
+          "69639f922b84",
+          "522b08c5893a"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Longevidade: os melhores conselhos recentes para aplicar em 2027"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "89172dda1436",
+          "a36ff26beb57",
+          "5de5168ea957",
+          "045b6a7030ef"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "Longevidade: os melhores conselhos recentes para aplicar em 2027"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "62dd13339091",
+          "f2c94affb26e",
+          "a0cd875a557d",
+          "4fa11fcdba01"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Ex-presidente José Sarney tem alta da UTI do Sírio-Libanês"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "89172dda1436",
+      "titulo": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano",
+      "resumo": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações da noite anterior. Dores de cabeça, náuseas, sede e fadiga são sintomas comuns, às vezes acompanhados pela busca de remédios para voltar ao normal o mais rápido possível. Exagerou na virada e acordou cansado? Veja os alimentos que podem dar...",
+      "link": "https://oglobo.globo.com/saude/noticia/2027/01/01/1o-de-janeiro-6-erros-que-podem-piorar-a-ressaca-no-primeiro-dia-do-ano.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T14:47:58.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 104.9,
+      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    },
+    {
+      "id": "a36ff26beb57",
+      "titulo": "Longevidade: os melhores conselhos recentes para aplicar em 2027",
+      "resumo": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa facilidade — e muitas delas são gratuitas. Morre António Damásio, aos 82 anos, um dos maiores especialistas da neurociência Feng shui: veja dicas curiosas da tradição milenar chinesa para ter uma casa com sorte e equilíbrio É claro que nada p...",
+      "link": "https://oglobo.globo.com/saude/noticia/2027/01/01/longevidade-os-melhores-conselhos-recentes-para-aplicar-em-2027.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.0,
+      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    },
+    {
+      "id": "5de5168ea957",
+      "titulo": "Morte de Arthur Sales: entenda por que pancadas na cabeça podem ser fatais",
+      "resumo": "REUTERS/Ibraheem Al Omari O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º), cerca de duas semanas depois de sofrer um choque de cabeça durante um treinamento do Mamelodi Sundowns, clube da África do Sul. Revelado pelo Vasco, o jogador passou por uma cirurgia de emergência e estava internado na Cidade do Cabo. O clube confirmou a morte em nota oficial, mas não detalhou as lesões sofrida...",
+      "link": "https://g1.globo.com/saude/noticia/2027/01/01/arthur-sales-entenda-pancada-na-cabeca.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T15:58:10.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 99.4,
+      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    },
+    {
+      "id": "62dd13339091",
+      "titulo": "Ex-presidente José Sarney tem alta da UTI do Sírio-Libanês",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQU0dMNEtacWlFTXMxaG1fS0l2TUMyOEhBVF9nMmVKbVQzdExya2tXTmx3Qy0xeVNCUDByeHk5Y3BhZmpraFlKX09WZVR5MWhZbl9vTXJ1ZC1tb2l2MHpxQ2lOejhHNElHUnFoU1cyOW9ydm1VRHpfc1hxR1VBcHk2QTE4MTJtTTdxeUdHaFJoemlxdTdNSlB1NzMwWFlIRzdtel82SlY3TC13NGhGc2ZjZ1lTcG55VEUxa0pQb1BUMzczSDh3dnBVd09nbTdMbUtpLUd5NjRqdjMyTHZFMEdn?oc=5",
+      "fonte": "GZH",
+      "fontes": [
+        "GZH",
+        "Estadão",
+        "SBT News",
+        "UOL Notícias",
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T20:53:36.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 98.9,
+      "coletada": "2026-12-31T21:17:24.9284613+00:00"
+    },
+    {
+      "id": "69639f922b84",
+      "titulo": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca",
+      "resumo": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a bebida podem ajudar a evitar que a ressaca do dia seguinte fique ainda pior. Da mesma forma, o que você pedir no delivery a caminho de casa ou preparar na frigideira na manhã seguinte pode agravar a náusea e o desconforto estomacal, segundo e...",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/31/vai-beber-na-festa-de-ano-novo-o-que-comer-antes-e-depois-para-evitar-a-ressaca.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1",
+        "BBC News Brasil",
+        "Correio Braziliense"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T13:49:04.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 98.0,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "522b08c5893a",
+      "titulo": "Diógenes, goleiro do Santos morto em acidente de lancha, é velado por familiares",
+      "resumo": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
+      "link": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC News Brasil",
+      "fontes": [
+        "BBC News Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T10:55:31.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 97.7,
+      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    },
+    {
+      "id": "045b6a7030ef",
+      "titulo": "Não é impressão sua: amigos e familiares tóxicos realmente aceleram o envelhecimento",
+      "resumo": "Cada pessoa tóxica em sua vida pode acrescentar 5,7 meses à sua idade biológica BBC/ Emmanuel Lafont Pense nas pessoas do seu círculo social. Provavelmente você conseguirá dividi-las em três grandes grupos. Há aquelas que só trazem alegria e com quem você sempre se sente melhor quando as encontra. Outras são tão desagradáveis que você sempre faz questão de evitar a companhia delas. Mas entre esses dois extremos es...",
+      "link": "https://g1.globo.com/saude/noticia/2027/01/01/nao-e-impressao-sua-amigos-e-familiares-toxicos-realmente-aceleram-o-envelhecimento.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T07:00:01.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 94.4,
+      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    },
+    {
+      "id": "fa38e6640e6e",
+      "titulo": "Entrar na água fria com o corpo quente pode provocar choque térmico; saiba como se proteger",
+      "resumo": "Diante da onda de calor que atinge várias cidades, a busca por se refrescar no mar, na piscina ou em um chuveirão aumenta durante todo o verão . Mas entrar na água gelada em dias muito quentes pode apresentar riscos à saúde cardiovascular. Leia mais (01/01/2027 - 04h00)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2027/01/entrar-na-agua-fria-com-o-corpo-quente-pode-provocar-choque-termico-saiba-como-se-proteger.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T07:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 94.4,
+      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    },
+    {
+      "id": "e4423aa9d8fa",
+      "titulo": "O que aprendi ao analisar 26 mil arrependimentos das pessoas ao redor do mundo — e as lições para ter um 2027 melhor",
+      "resumo": "Se você tem arrependimentos de 2026, não fique se torturando por causa deles. Escolha apenas um e crie um plano para que, no fim de 2027, ele não seja mais motivo de arrependimento, diz Pink Getty Images via BBC Daniel Pink nunca imaginou que, em determinado momento da sua pesquisa sobre o arrependimento, se sentiria como se estivesse diante de um gigantesco confessionário global. Depois de convidar pessoas de dif...",
+      "link": "https://g1.globo.com/saude/saude-mental/noticia/2027/01/01/o-que-aprendi-ao-analisar-26-mil-arrependimentos-das-pessoas-ao-redor-do-mundo-e-as-licoes-para-ter-um-2027-melhor.ghtml",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T12:29:35.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 93.8,
+      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    },
+    {
+      "id": "3ba1f1adeeed",
+      "titulo": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
+      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da marca Ypê produzidos a partir de janeiro de 2025. Os produtos haviam sido suspensos em maio . Em nota, a Anvisa informou que a liberação foi adotada após a apresentação, por parte do fabricante, de laudos satisfatórios para todos os lotes de...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "G1",
+        "O Globo"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-31T16:24:00.0000000+00:00",
+      "tags": [
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.7,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "f2c94affb26e",
+      "titulo": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2pQRG5QakljS0k0TkZNZFlSb0RGbjdWSmtaeHhmTTR0aEpBQU1KN0pIWDdfZDMxYVRZTEI3M3VxMUR1WE9SbWFBZnZtVEUyVFdGNk50WFNHM2tvLS1fTDZjVWVqT21GbUpwZTNzWUUzU2pkdndia1VGNGwwbUVXQ1h4bU96SDYxdmI5UVpLYVBJdFFPQnJ2aVhkbVV3SjlY0gGvAUFVX3lxTE51STBKOWdLWXcxS1hQb0JWWHc5X19pYUM0OHo3TXdVbXlXUGRaLS1EQTNWaVBmaERwWFpUSVdOQk5PZjlIRW5ZUkZlQkVVaXBnNE13ZU91dHpCZzV4YzYzWTNBSmVWUTdVSmJZempyelFJTEt0VU9UMUlrRnpoc19FY3pVR2tIeHl6MWZMQVJHS1lqcTA5ZWJLQ0lPaW1peGVUdnh3ckpMV2o1WmI0SU0?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T15:21:49.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 87.6,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "a0cd875a557d",
+      "titulo": "Motorista com CNH cassada causa acidente na BR-376; bebê está na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkNXbEJKWk9GVUJNMzNiXzBEZEFYRmxSSlJQdnY1R3pCS01EU3l6ZGM4LXl6dXZWWjREejYwVFEwODRDWU1LN2lRWFZnZ2dDMldNWGx5WTRwOG9GbU01UUhtQnE4dVc4VHRqUlV6YV90MDl0MXhHS1Y4cWxxOXFpSnpsU1VGVV9HQldKcXhfOWNGUG9hdkx4c3VJSUFNR3FFSnVMQTVn?oc=5",
+      "fonte": "Band",
+      "fontes": [
+        "Band"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T12:54:38.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 86.4,
+      "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "4fa11fcdba01",
+      "titulo": "Furlan diz que Amapá está \"na UTI\" e aponta dívida de R$ 12,6 bilhões",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeDFHWlZhY1lva1pxeElFYkFXLTMzQ1ViMWFfMVZCUlZSM25aYUJCR19QaXdKVDZqNmRxT3BJWmR3bFg4czlhVjNXTkNqeHBNd0hsMWVLV1pQRjNDVmpFR1IxRWxjSHNlcWxnSmlOeVlUTWlnMWM2R3pBU05LZjRjTk12aUxfTDF1Sko0M2M0dElVQTBtV0lCd1JucVRVZXNj?oc=5",
+      "fonte": "Metrópoles",
+      "fontes": [
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T16:34:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 86.0,
+      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    },
+    {
+      "id": "41487a3f7b92",
+      "titulo": "Criança de 11 anos morre esfaqueada ao tentar defender a mãe de agressão, no Sertão de Pernambuco",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONWRWVk9mT1JqWndZV2ttcktxYl9PeGY4S3p0SEtYOGJhblNpS3lHQU5nUDZPb01tc2hlQ01FUG04NUF0MnNhVC1UWmNPcWJJREwwTjhydnhQTm5QcWZrRHNFVFlidUlqNHVDeE4xaUhqemxtQlA4cGZUNUVGMmJPNVplT2tZRndpYWJWbEQzM3V4eW4waE1YOWY1OTRpTlc2aWE5NTBMQXF5WFFLS1RWcXdYdzYyODVoX2F4VmtpdGpuVUUxaGxwR210NDV3WXZRNkJ1R25IcGNqQmU3eVdfdElwazV5cWZOcXJickI5VzNlX3pCdlc4UkN2QTRGZFkwU0lfUW1rOA?oc=5",
+      "fonte": "Terra",
+      "fontes": [
+        "Terra"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T20:28:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 80.9,
+      "coletada": "2026-12-31T21:17:24.9284613+00:00"
+    },
+    {
+      "id": "b7c8e27403f4",
+      "titulo": "José Sarney deixa UTI e apresenta quadro de saúde estável",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQazBtbmIwdFFVYnpqRTh1Mkt3cXR3b0Z3MXhVWE1DT3NzeWlJcC1XZDl5LTU3d0h2bjFTRld6ZFpUSDFud2JOWVlJU09MSDNsdVNiT05rbHRzRjJuTmZhZHdkSzJ1T2xlWnBOMUt6Q3pwdDZ0RXhDR0s5VUxwVllTVGlpT0xkQ0VxS2E1OU4wYTZpV0QzSWt4T2lMT0xqOXQyemhBSy16b3ZQcVRJUmtqM1FsT3l6eXVCYTVIbzB1SnhaRTVGbXpud1FRRErSAdsBQVVfeXFMTTJZMEpOeTJKTlNUa1lKVzVuZzQwWHdQVXFldnJlNVFndE0wZVZqNjRqTnNhcEpwcVlTNzJQcmhpVy1hbkVyUzdPdzY5V3dpMXFBa2h4QlpJNFZuRWhmTGxFVi1DTWNvT1EwRW1pYk5RVmxxNXgtQUtGS01FV1dyS3puZ3RXSTVPWS1QZFl1MFB3OEpVZGNsaTd1MzNEZDhkQTBBS2FnRFNXRlJINUxWa0RBUVF3amRCZXpzOGhYT25WajFWS0txYS1aSE5JZzhZc0R1S1VfMUQ4eWFj?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T22:29:24.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 76.0,
+      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    }
+  ]
+}

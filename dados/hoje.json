@@ -1,21 +1,35 @@
 {
-  "data": "2026-12-31",
-  "atualizado": "2026-12-31T21:17:24.9284613+00:00",
+  "data": "2027-01-01",
+  "atualizado": "2027-01-01T16:53:04.2919339+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "69639f922b84",
-      "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
+      "id": "89172dda1436",
+      "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
     },
     {
-      "id": "bb90dfe8e05a",
-      "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
+      "id": "a36ff26beb57",
+      "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
       "por_que_importa": "",
       "formato": "Reels",
+      "gancho": ""
+    },
+    {
+      "id": "62dd13339091",
+      "chamada": "",
+      "por_que_importa": "",
+      "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "e4423aa9d8fa",
+      "chamada": "Se você tem arrependimentos de 2026, não fique se torturando por causa deles. Escolha apenas um e crie um plano para que, no fim de 2027, ele não seja mais motivo de arrependime...",
+      "por_que_importa": "",
+      "formato": "Carrossel",
       "gancho": ""
     },
     {
@@ -24,24 +38,31 @@
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
-    },
-    {
-      "id": "a03587192c8d",
-      "chamada": "",
-      "por_que_importa": "",
-      "formato": "Debate",
-      "gancho": ""
-    },
-    {
-      "id": "b05c4637877d",
-      "chamada": "InfoGripe: número de casos de SRAG por Covid-19 mantém sinal de aumento ricardo.valverde Qui, 31/12/2026 - 10:19",
-      "por_que_importa": "",
-      "formato": "Reels",
-      "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
+      {
+        "id": "89172dda1436",
+        "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "a36ff26beb57",
+        "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "5de5168ea957",
+        "chamada": "REUTERS/Ibraheem Al Omari O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º), cerca de duas semanas depois de sofrer um choque de cabeça durante um tr...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
       {
         "id": "69639f922b84",
         "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
@@ -50,29 +71,8 @@
         "gancho": ""
       },
       {
-        "id": "bb90dfe8e05a",
-        "chamada": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "e1b54e02a427",
-        "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "6651afdba402",
-        "chamada": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia d...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "a0cd875a557d",
-        "chamada": "",
+        "id": "522b08c5893a",
+        "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
@@ -80,6 +80,20 @@
     ],
     "pediatria": [
       {
+        "id": "89172dda1436",
+        "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "a36ff26beb57",
+        "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
         "id": "69639f922b84",
         "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
         "por_que_importa": "",
@@ -87,72 +101,65 @@
         "gancho": ""
       },
       {
-        "id": "e1b54e02a427",
-        "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
+        "id": "522b08c5893a",
+        "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "5675d32229aa",
-        "chamada": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos menores de 2...",
+        "id": "e4423aa9d8fa",
+        "chamada": "Se você tem arrependimentos de 2026, não fique se torturando por causa deles. Escolha apenas um e crie um plano para que, no fim de 2027, ele não seja mais motivo de arrependime...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "f2c94affb26e",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "55526d5a9646",
-        "chamada": "Manter uma alimentação equilibrada para crianças e adolescentes durante o período de férias escolares pode se tornar um desafio para muitos pais e cuidadores. São mais de 30 dia...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Carrossel",
         "gancho": ""
       }
     ],
     "clinica": [
       {
-        "id": "e1b54e02a427",
-        "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
+        "id": "89172dda1436",
+        "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "5675d32229aa",
-        "chamada": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos menores de 2...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "6651afdba402",
-        "chamada": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia d...",
-        "por_que_importa": "",
-        "formato": "Carrossel",
-        "gancho": ""
-      },
-      {
-        "id": "b05c4637877d",
-        "chamada": "InfoGripe: número de casos de SRAG por Covid-19 mantém sinal de aumento ricardo.valverde Qui, 31/12/2026 - 10:19",
+        "id": "a36ff26beb57",
+        "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
       },
       {
-        "id": "15e3ad78f164",
-        "chamada": "Calor intenso marca tarde de verão na capital paulista MARCO AMBROSIO / ESTADÃO CONTEÚDO Um estudo alerta que o risco maior de morte relacionado ao calor extremo poderá passar d...",
+        "id": "5de5168ea957",
+        "chamada": "REUTERS/Ibraheem Al Omari O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º), cerca de duas semanas depois de sofrer um choque de cabeça durante um tr...",
         "por_que_importa": "",
         "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "045b6a7030ef",
+        "chamada": "Cada pessoa tóxica em sua vida pode acrescentar 5,7 meses à sua idade biológica BBC/ Emmanuel Lafont Pense nas pessoas do seu círculo social. Provavelmente você conseguirá divid...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "fa38e6640e6e",
+        "chamada": "Diante da onda de calor que atinge várias cidades, a busca por se refrescar no mar, na piscina ou em um chuveirão aumenta durante todo o verão . Mas entrar na água gelada em dia...",
+        "por_que_importa": "",
+        "formato": "Reels",
         "gancho": ""
       }
     ],
     "intensiva": [
+      {
+        "id": "62dd13339091",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
       {
         "id": "f2c94affb26e",
         "chamada": "",
@@ -161,7 +168,7 @@
         "gancho": ""
       },
       {
-        "id": "62dd13339091",
+        "id": "4fa11fcdba01",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -175,14 +182,7 @@
         "gancho": ""
       },
       {
-        "id": "49ad74a0822e",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "ab5409eb2285",
+        "id": "b7c8e27403f4",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "69639f922b84",
-        "bb90dfe8e05a",
-        "e1b54e02a427",
-        "6651afdba402"
+        "89172dda1436",
+        "a36ff26beb57",
+        "5de5168ea957",
+        "69639f922b84"
       ],
       "ideias": [
         {
           "formato": "Notícia rápida",
-          "ideia": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca"
+          "ideia": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano"
         },
         {
           "formato": "Reels",
-          "ideia": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+          "ideia": "Longevidade: os melhores conselhos recentes para aplicar em 2027"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "89172dda1436",
+        "a36ff26beb57",
         "69639f922b84",
-        "e1b54e02a427",
-        "5675d32229aa",
-        "f2c94affb26e"
+        "522b08c5893a"
       ],
       "ideias": [
         {
           "formato": "Notícia rápida",
-          "ideia": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca"
+          "ideia": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Como realizar a reanimação cardiopulmonar (RCP) em uma pessoa que está se afogando? Especialistas explicam"
+          "formato": "Reels",
+          "ideia": "Longevidade: os melhores conselhos recentes para aplicar em 2027"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "e1b54e02a427",
-        "5675d32229aa",
-        "6651afdba402",
-        "b05c4637877d"
+        "89172dda1436",
+        "a36ff26beb57",
+        "5de5168ea957",
+        "045b6a7030ef"
       ],
       "ideias": [
         {
           "formato": "Notícia rápida",
-          "ideia": "Como realizar a reanimação cardiopulmonar (RCP) em uma pessoa que está se afogando? Especialistas explicam"
+          "ideia": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Covid-19: crianças e idosos concentram 74% das hospitalizações"
+          "formato": "Reels",
+          "ideia": "Longevidade: os melhores conselhos recentes para aplicar em 2027"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "62dd13339091",
         "f2c94affb26e",
         "a0cd875a557d",
-        "62dd13339091",
-        "41487a3f7b92"
+        "4fa11fcdba01"
       ],
       "ideias": [
         {
           "formato": "Notícia rápida",
-          "ideia": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI"
+          "ideia": "Ex-presidente José Sarney tem alta da UTI do Sírio-Libanês"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Motorista com CNH cassada causa acidente na BR-376; bebê está na UTI"
+          "ideia": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI"
         }
       ],
       "especialidade": "intensiva"
