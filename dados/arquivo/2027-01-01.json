@@ -1,26 +1,33 @@
 {
   "pauta": {
     "data": "2027-01-01",
-    "atualizado": "2027-01-01T16:53:04.2919339+00:00",
+    "atualizado": "2027-01-01T21:39:16.2661920+00:00",
     "curadoria": "regras",
     "curadoria_especialidades": "regras",
     "destaques": [
       {
-        "id": "89172dda1436",
-        "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
+        "id": "750314fc9c2f",
+        "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "1ca7cab2a31c",
+        "chamada": "Diógenes Vinícius da Silva estava a 15 metros de profundidade no mar; acidente com embarcação também deixou outras três vítimas: seu filho, Miguel Vinícius, de 11 meses, sua mãe...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "a36ff26beb57",
-        "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
+        "id": "62dd13339091",
+        "chamada": "",
         "por_que_importa": "",
-        "formato": "Reels",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "62dd13339091",
+        "id": "1647a30e3275",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -32,39 +39,25 @@
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
-      },
-      {
-        "id": "3ba1f1adeeed",
-        "chamada": "A Agência Nacional de Vigilância Sanitária (Anvisa) autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da m...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
       }
     ],
     "por_especialidade": {
       "emergencia": [
         {
-          "id": "89172dda1436",
-          "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "a36ff26beb57",
-          "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "5de5168ea957",
-          "chamada": "REUTERS/Ibraheem Al Omari O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º), cerca de duas semanas depois de sofrer um choque de cabeça durante um tr...",
+          "id": "750314fc9c2f",
+          "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
           "por_que_importa": "",
           "formato": "Carrossel",
           "gancho": ""
         },
         {
+          "id": "1ca7cab2a31c",
+          "chamada": "Diógenes Vinícius da Silva estava a 15 metros de profundidade no mar; acidente com embarcação também deixou outras três vítimas: seu filho, Miguel Vinícius, de 11 meses, sua mãe...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
           "id": "69639f922b84",
           "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
           "por_que_importa": "",
@@ -72,38 +65,38 @@
           "gancho": ""
         },
         {
-          "id": "522b08c5893a",
-          "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
+          "id": "cc5d73010283",
+          "chamada": "",
           "por_que_importa": "",
           "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "4b65ff2cc3cb",
+          "chamada": "Jogador brasileiro havia passado por cirurgia de emergência após lesão na cabeça em treino",
+          "por_que_importa": "",
+          "formato": "Reels",
           "gancho": ""
         }
       ],
       "pediatria": [
         {
-          "id": "89172dda1436",
-          "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
+          "id": "750314fc9c2f",
+          "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
           "por_que_importa": "",
-          "formato": "Notícia rápida",
+          "formato": "Carrossel",
           "gancho": ""
         },
         {
-          "id": "a36ff26beb57",
-          "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
+          "id": "1ca7cab2a31c",
+          "chamada": "Diógenes Vinícius da Silva estava a 15 metros de profundidade no mar; acidente com embarcação também deixou outras três vítimas: seu filho, Miguel Vinícius, de 11 meses, sua mãe...",
           "por_que_importa": "",
-          "formato": "Reels",
+          "formato": "Notícia rápida",
           "gancho": ""
         },
         {
           "id": "69639f922b84",
           "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "522b08c5893a",
-          "chamada": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
           "por_que_importa": "",
           "formato": "Notícia rápida",
           "gancho": ""
@@ -114,35 +107,21 @@
           "por_que_importa": "",
           "formato": "Carrossel",
           "gancho": ""
+        },
+        {
+          "id": "e1b54e02a427",
+          "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
         }
       ],
       "clinica": [
         {
-          "id": "89172dda1436",
-          "chamada": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações...",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "a36ff26beb57",
-          "chamada": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa fa...",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "5de5168ea957",
-          "chamada": "REUTERS/Ibraheem Al Omari O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º), cerca de duas semanas depois de sofrer um choque de cabeça durante um tr...",
+          "id": "750314fc9c2f",
+          "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
           "por_que_importa": "",
           "formato": "Carrossel",
-          "gancho": ""
-        },
-        {
-          "id": "045b6a7030ef",
-          "chamada": "Cada pessoa tóxica em sua vida pode acrescentar 5,7 meses à sua idade biológica BBC/ Emmanuel Lafont Pense nas pessoas do seu círculo social. Provavelmente você conseguirá divid...",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
           "gancho": ""
         },
         {
@@ -150,6 +129,27 @@
           "chamada": "Diante da onda de calor que atinge várias cidades, a busca por se refrescar no mar, na piscina ou em um chuveirão aumenta durante todo o verão . Mas entrar na água gelada em dia...",
           "por_que_importa": "",
           "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "e4423aa9d8fa",
+          "chamada": "Se você tem arrependimentos de 2026, não fique se torturando por causa deles. Escolha apenas um e crie um plano para que, no fim de 2027, ele não seja mais motivo de arrependime...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "b257824f3438",
+          "chamada": "A doença mental pode estar relacionada à forma como nosso corpo produz energia a partir dos alimentos? O que as pessoas comem pode determinar se elas desenvolverão uma doença me...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "800edfddb663",
+          "chamada": "Negócio do Tricolor pelo atacante envolveria um empréstimo com opção de compra ao final de 2027",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
           "gancho": ""
         }
       ],
@@ -162,28 +162,28 @@
           "gancho": ""
         },
         {
+          "id": "cc5d73010283",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "1647a30e3275",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "fffcf62a96e6",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
           "id": "f2c94affb26e",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "4fa11fcdba01",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Notícia rápida",
-          "gancho": ""
-        },
-        {
-          "id": "41487a3f7b92",
-          "chamada": "",
-          "por_que_importa": "",
-          "formato": "Reels",
-          "gancho": ""
-        },
-        {
-          "id": "b7c8e27403f4",
           "chamada": "",
           "por_que_importa": "",
           "formato": "Notícia rápida",
@@ -196,19 +196,19 @@
         "tema": "Medicina de emergência",
         "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "89172dda1436",
-          "a36ff26beb57",
-          "5de5168ea957",
-          "69639f922b84"
+          "750314fc9c2f",
+          "1ca7cab2a31c",
+          "69639f922b84",
+          "bb90dfe8e05a"
         ],
         "ideias": [
           {
-            "formato": "Notícia rápida",
-            "ideia": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano"
+            "formato": "Carrossel",
+            "ideia": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde"
           },
           {
-            "formato": "Reels",
-            "ideia": "Longevidade: os melhores conselhos recentes para aplicar em 2027"
+            "formato": "Notícia rápida",
+            "ideia": "Corpo do goleiro Diógenes, morto em acidente com lancha, foi localizado preso a redes de pesca em Búzios (RJ)"
           }
         ],
         "especialidade": "emergencia"
@@ -217,19 +217,19 @@
         "tema": "Pediatria",
         "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "89172dda1436",
-          "a36ff26beb57",
+          "750314fc9c2f",
+          "1ca7cab2a31c",
           "69639f922b84",
           "522b08c5893a"
         ],
         "ideias": [
           {
-            "formato": "Notícia rápida",
-            "ideia": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano"
+            "formato": "Carrossel",
+            "ideia": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde"
           },
           {
-            "formato": "Reels",
-            "ideia": "Longevidade: os melhores conselhos recentes para aplicar em 2027"
+            "formato": "Notícia rápida",
+            "ideia": "Corpo do goleiro Diógenes, morto em acidente com lancha, foi localizado preso a redes de pesca em Búzios (RJ)"
           }
         ],
         "especialidade": "pediatria"
@@ -238,19 +238,19 @@
         "tema": "Clínica médica",
         "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
         "ids": [
-          "89172dda1436",
-          "a36ff26beb57",
-          "5de5168ea957",
-          "045b6a7030ef"
+          "750314fc9c2f",
+          "fa38e6640e6e",
+          "e4423aa9d8fa",
+          "b257824f3438"
         ],
         "ideias": [
           {
-            "formato": "Notícia rápida",
-            "ideia": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano"
+            "formato": "Carrossel",
+            "ideia": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde"
           },
           {
             "formato": "Reels",
-            "ideia": "Longevidade: os melhores conselhos recentes para aplicar em 2027"
+            "ideia": "Entrar na água fria com o corpo quente pode provocar choque térmico; saiba como se proteger"
           }
         ],
         "especialidade": "clinica"
@@ -260,9 +260,9 @@
         "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
         "ids": [
           "62dd13339091",
-          "f2c94affb26e",
-          "a0cd875a557d",
-          "4fa11fcdba01"
+          "cc5d73010283",
+          "1647a30e3275",
+          "fffcf62a96e6"
         ],
         "ideias": [
           {
@@ -271,7 +271,7 @@
           },
           {
             "formato": "Notícia rápida",
-            "ideia": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI"
+            "ideia": "Após teto de UTI desabar no antigo Pronto-Socorro de Cuiabá e secretária anuncia reforma"
           }
         ],
         "especialidade": "intensiva"
@@ -280,69 +280,47 @@
   },
   "noticias": [
     {
-      "id": "89172dda1436",
-      "titulo": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano",
-      "resumo": "O dia 1º de janeiro tem suas próprias tradições. Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações da noite anterior. Dores de cabeça, náuseas, sede e fadiga são sintomas comuns, às vezes acompanhados pela busca de remédios para voltar ao normal o mais rápido possível. Exagerou na virada e acordou cansado? Veja os alimentos que podem dar...",
-      "link": "https://oglobo.globo.com/saude/noticia/2027/01/01/1o-de-janeiro-6-erros-que-podem-piorar-a-ressaca-no-primeiro-dia-do-ano.ghtml",
-      "fonte": "O Globo",
+      "id": "750314fc9c2f",
+      "titulo": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
+      "resumo": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro, também são analisados. Segundo o estudo, a média diária de unidades c...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-queda-de-energia-durante-ondas-de-calor-traz-riscos-a-saude",
+      "fonte": "Agência Brasil · Saúde",
       "fontes": [
-        "O Globo"
+        "Agência Brasil · Saúde"
       ],
-      "nivel": 2,
+      "nivel": 1,
       "pais": "BR",
-      "data": "2027-01-01T14:47:58.0000000+00:00",
+      "data": "2027-01-01T17:14:00.0000000+00:00",
       "tags": [
         "emergencia",
         "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 104.9,
-      "coletada": "2027-01-01T16:53:04.2919339+00:00"
-    },
-    {
-      "id": "a36ff26beb57",
-      "titulo": "Longevidade: os melhores conselhos recentes para aplicar em 2027",
-      "resumo": "As melhores recomendações respaldadas pela ciência que ouvimos em 2026 para aumentar a expectativa de vida ou viver com mais saúde são coisas que você pode fazer com relativa facilidade — e muitas delas são gratuitas. Morre António Damásio, aos 82 anos, um dos maiores especialistas da neurociência Feng shui: veja dicas curiosas da tradição milenar chinesa para ter uma casa com sorte e equilíbrio É claro que nada p...",
-      "link": "https://oglobo.globo.com/saude/noticia/2027/01/01/longevidade-os-melhores-conselhos-recentes-para-aplicar-em-2027.ghtml",
-      "fonte": "O Globo",
-      "fontes": [
-        "O Globo"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2027-01-01T07:30:00.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "pediatria",
-        "clinica",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 101.0,
-      "coletada": "2027-01-01T16:53:04.2919339+00:00"
-    },
-    {
-      "id": "5de5168ea957",
-      "titulo": "Morte de Arthur Sales: entenda por que pancadas na cabeça podem ser fatais",
-      "resumo": "REUTERS/Ibraheem Al Omari O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º), cerca de duas semanas depois de sofrer um choque de cabeça durante um treinamento do Mamelodi Sundowns, clube da África do Sul. Revelado pelo Vasco, o jogador passou por uma cirurgia de emergência e estava internado na Cidade do Cabo. O clube confirmou a morte em nota oficial, mas não detalhou as lesões sofrida...",
-      "link": "https://g1.globo.com/saude/noticia/2027/01/01/arthur-sales-entenda-pancada-na-cabeca.ghtml",
-      "fonte": "G1",
-      "fontes": [
-        "G1"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2027-01-01T15:58:10.0000000+00:00",
-      "tags": [
-        "emergencia",
         "clinica",
         "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 99.4,
-      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+      "pontos": 110.8,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
+    },
+    {
+      "id": "1ca7cab2a31c",
+      "titulo": "Corpo do goleiro Diógenes, morto em acidente com lancha, foi localizado preso a redes de pesca em Búzios (RJ)",
+      "resumo": "Diógenes Vinícius da Silva estava a 15 metros de profundidade no mar; acidente com embarcação também deixou outras três vítimas: seu filho, Miguel Vinícius, de 11 meses, sua mãe, Vilma Maria da Silva, e a babá da criança, Kátia Regina Nunes Pereira",
+      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/corpo-do-goleiro-diogenes-morto-em-acidente-com-lancha-foi-localizado-preso-a-redes-de-pesca-em-buzios-rj/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T19:13:33.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 99.9,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
     },
     {
       "id": "62dd13339091",
@@ -355,7 +333,8 @@
         "Estadão",
         "SBT News",
         "UOL Notícias",
-        "Correio Braziliense"
+        "Correio Braziliense",
+        "R7"
       ],
       "nivel": 2,
       "pais": "BR",
@@ -365,7 +344,7 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 98.9,
+      "pontos": 96.1,
       "coletada": "2026-12-31T21:17:24.9284613+00:00"
     },
     {
@@ -388,8 +367,32 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 98.0,
+      "pontos": 95.2,
       "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "bb90dfe8e05a",
+      "titulo": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
+      "resumo": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar a capacidade de resposta da rede assistencial na capital e na região metropolitana, onde as altas temperaturas vêm impactando, sobretudo, idosos e a população em situação de maior vulnerabilidade. Em nota, a pasta informou que vai enviar in...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde",
+        "Agência Brasil",
+        "Estadão",
+        "SBT News",
+        "Band"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2026-12-30T13:48:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 94.9,
+      "coletada": "2026-12-30T16:26:46.9699880+00:00"
     },
     {
       "id": "522b08c5893a",
@@ -409,29 +412,49 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 97.7,
+      "pontos": 94.9,
       "coletada": "2027-01-01T16:53:04.2919339+00:00"
     },
     {
-      "id": "045b6a7030ef",
-      "titulo": "Não é impressão sua: amigos e familiares tóxicos realmente aceleram o envelhecimento",
-      "resumo": "Cada pessoa tóxica em sua vida pode acrescentar 5,7 meses à sua idade biológica BBC/ Emmanuel Lafont Pense nas pessoas do seu círculo social. Provavelmente você conseguirá dividi-las em três grandes grupos. Há aquelas que só trazem alegria e com quem você sempre se sente melhor quando as encontra. Outras são tão desagradáveis que você sempre faz questão de evitar a companhia delas. Mas entre esses dois extremos es...",
-      "link": "https://g1.globo.com/saude/noticia/2027/01/01/nao-e-impressao-sua-amigos-e-familiares-toxicos-realmente-aceleram-o-envelhecimento.ghtml",
-      "fonte": "G1",
+      "id": "cc5d73010283",
+      "titulo": "Após teto de UTI desabar no antigo Pronto-Socorro de Cuiabá e secretária anuncia reforma",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTGFJM1ZmYnE0a3FPQzRRNlN4ZVppUVBrQU5uaG5EdHJDdVppVXhBYWIzSm04V0thOHF5ZEV5TjNLeWgxbWY4azdGYk04SWxiSGFHNmdDNjRtM2hyV2VLTTU1S3ptbnhxa21lU2FCLWQxN2VlRWpoYURYRmlaYkVnOFN0UE1CQ3ViMk9yejlVYkdKTnJUU01uZm5pR0lwbGUtWjdaOTVqZGVGODYtSkZSY1dSVHpyZW9Qak8ySlRqdkR0V3oxZHJ4dG5CODk1SXpMc0czQmREZEQ?oc=5",
+      "fonte": "Estadão MT",
       "fontes": [
-        "G1"
+        "Estadão MT"
       ],
       "nivel": 2,
       "pais": "BR",
-      "data": "2027-01-01T07:00:01.0000000+00:00",
+      "data": "2027-01-01T19:54:00.0000000+00:00",
       "tags": [
         "emergencia",
-        "clinica",
+        "intensiva",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 94.4,
-      "coletada": "2027-01-01T16:53:04.2919339+00:00"
+      "pontos": 94.9,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
+    },
+    {
+      "id": "4b65ff2cc3cb",
+      "titulo": "Clubes brasileiros lamentam morte de Arthur Sales, do Mamelodi Sundowns",
+      "resumo": "Jogador brasileiro havia passado por cirurgia de emergência após lesão na cabeça em treino",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/clubes-brasileiros-lamentam-morte-de-arthur-sales-do-mamelodi-sundowns/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T18:18:36.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 93.3,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
     },
     {
       "id": "fa38e6640e6e",
@@ -451,8 +474,29 @@
         "geral"
       ],
       "formato": "Reels",
-      "pontos": 94.4,
+      "pontos": 91.7,
       "coletada": "2027-01-01T16:53:04.2919339+00:00"
+    },
+    {
+      "id": "1647a30e3275",
+      "titulo": "Nilton Pinto, da dupla com Tom Carvalho, está em estado grave na UTI em Goiânia",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xYW1LUV8za25VaG9laG1pemRfNmtuWHRnOXppbk8xbUprTXlaLTBvdDhmMTJUVmE2blZadUZFUGlOMFJyeHk4V3NlUUgzd0VDeFBUT1BJTWhSY0dxaGpTLUFZTQ?oc=5",
+      "fonte": "Espaço do Povo",
+      "fontes": [
+        "Espaço do Povo",
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T21:09:14.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 91.4,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
     },
     {
       "id": "e4423aa9d8fa",
@@ -472,29 +516,90 @@
         "geral"
       ],
       "formato": "Carrossel",
-      "pontos": 93.8,
+      "pontos": 91.0,
       "coletada": "2027-01-01T16:53:04.2919339+00:00"
     },
     {
-      "id": "3ba1f1adeeed",
-      "titulo": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
-      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) autorizou nesta quinta-feira (31) a comercialização, a distribuição e o uso de lava-louças (detergentes) e desinfetantes da marca Ypê produzidos a partir de janeiro de 2025. Os produtos haviam sido suspensos em maio . Em nota, a Anvisa informou que a liberação foi adotada após a apresentação, por parte do fabricante, de laudos satisfatórios para todos os lotes de...",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
-      "fonte": "Agência Brasil · Saúde",
+      "id": "b257824f3438",
+      "titulo": "A alimentação pode enfraquecer ou fortalecer a saúde mental?",
+      "resumo": "A doença mental pode estar relacionada à forma como nosso corpo produz energia a partir dos alimentos? O que as pessoas comem pode determinar se elas desenvolverão uma doença mental ou se conseguirão se recuperar dela? Essas questões vêm recebendo muita atenção da comunidade Make America Healthy Again. Em fevereiro, o secretário da Saúde dos Estados Unidos , Robert F. Kennedy Jr. , principal porta-voz do movimento...",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2027/01/a-alimentacao-pode-enfraquecer-ou-fortalecer-a-saude-mental.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
       "fontes": [
-        "Agência Brasil · Saúde",
-        "G1",
-        "O Globo"
+        "Folha · Equilíbrio e Saúde"
       ],
-      "nivel": 1,
+      "nivel": 2,
       "pais": "BR",
-      "data": "2026-12-31T16:24:00.0000000+00:00",
+      "data": "2027-01-01T21:00:00.0000000+00:00",
       "tags": [
+        "clinica",
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 90.7,
+      "pontos": 89.4,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
+    },
+    {
+      "id": "800edfddb663",
+      "titulo": "Adson é reprovado em exames médicos e negociação entre São Paulo e Vasco é cancelada",
+      "resumo": "Negócio do Tricolor pelo atacante envolveria um empréstimo com opção de compra ao final de 2027",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/adson-e-reprovado-em-exames-medicos-e-negociacao-entre-sao-paulo-e-vasco-e-cancelada/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T20:01:19.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 88.9,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
+    },
+    {
+      "id": "e1b54e02a427",
+      "titulo": "Como realizar a reanimação cardiopulmonar (RCP) em uma pessoa que está se afogando? Especialistas explicam",
+      "resumo": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiração boca a boca e compressões torácicas para indivíduos que sofrem parada cardíaca após afogamento, assim que forem retirados da água. As diretrizes também foram publicadas nos periódicos Pediatrics e Circulation. Réveillon 2027: quais cores...",
+      "link": "https://oglobo.globo.com/saude/noticia/2026/12/31/como-realizar-a-reanimacao-cardiopulmonar-rcp-em-uma-pessoa-que-esta-se-afogando-especialistas-explicam.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T12:10:34.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 87.7,
       "coletada": "2026-12-31T16:40:26.8623294+00:00"
+    },
+    {
+      "id": "fffcf62a96e6",
+      "titulo": "Dr. Furlan afirma que Amapá 'está na UTI' e anuncia ação judicial por relatórios da transição",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZkhTNWN5bVBUNS1xYzNFTEJLN053cGg1b09pelZJckFkc19oVHVXdUVaRkdyZVBhQUJrN0M4Q3pvYXVWVUFJN01CQ3dNSEh6NWNVVjM1Sm5xSWFSR2p3ZDJfeHJRVzBCTkJKaVRXUVdxSTI5dEtTV1VBNWtCaDQ2bU12RHlLY244Q0U1cFF4OS00VzRyYy03ekx6SGdlell1RVlYN1RyWU5ZYlN1OXhtV2p0MEgyRmFRd3lpRFAtY0h4WUV6LVpjMVQ3TlVLOTFQMGZPeTVfV051OUk2N1HSAewBQVVfeXFMUFgtM2o2M0VhbGlNTWNxZEtaVndRYnZTR29RaHRtdzdPN3RMWEEyemZPektHVVVoSEtEUmMtdlRwcHVYRDVRTmViM29UWEtSYVc5TGk5LTlsamJHT1Z2V19XSi1aeS16cHpNRWp0MHVBMmxwOS1xZ3dPaHpvelUyZGx5UHFzVjNETnZZbW9BN0xaVG1aV3BrejQ3djZhZUQ4ZlFGblVBRkZlLWRrLVV2MmE2UWlkaVFWVDhCVE5EN1RMTEFvRG5BSzVGb0JJN0xjS1JiZ2J4TEgybDg2b01wclNsWUpKRDk2VHRIaUQ?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T21:08:09.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 85.4,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
     },
     {
       "id": "f2c94affb26e",
@@ -515,91 +620,8 @@
         "geral"
       ],
       "formato": "Notícia rápida",
-      "pontos": 87.6,
+      "pontos": 85.3,
       "coletada": "2026-12-31T16:40:26.8623294+00:00"
-    },
-    {
-      "id": "a0cd875a557d",
-      "titulo": "Motorista com CNH cassada causa acidente na BR-376; bebê está na UTI",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkNXbEJKWk9GVUJNMzNiXzBEZEFYRmxSSlJQdnY1R3pCS01EU3l6ZGM4LXl6dXZWWjREejYwVFEwODRDWU1LN2lRWFZnZ2dDMldNWGx5WTRwOG9GbU01UUhtQnE4dVc4VHRqUlV6YV90MDl0MXhHS1Y4cWxxOXFpSnpsU1VGVV9HQldKcXhfOWNGUG9hdkx4c3VJSUFNR3FFSnVMQTVn?oc=5",
-      "fonte": "Band",
-      "fontes": [
-        "Band"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-31T12:54:38.0000000+00:00",
-      "tags": [
-        "emergencia",
-        "pediatria",
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 86.4,
-      "coletada": "2026-12-31T16:40:26.8623294+00:00"
-    },
-    {
-      "id": "4fa11fcdba01",
-      "titulo": "Furlan diz que Amapá está \"na UTI\" e aponta dívida de R$ 12,6 bilhões",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeDFHWlZhY1lva1pxeElFYkFXLTMzQ1ViMWFfMVZCUlZSM25aYUJCR19QaXdKVDZqNmRxT3BJWmR3bFg4czlhVjNXTkNqeHBNd0hsMWVLV1pQRjNDVmpFR1IxRWxjSHNlcWxnSmlOeVlUTWlnMWM2R3pBU05LZjRjTk12aUxfTDF1Sko0M2M0dElVQTBtV0lCd1JucVRVZXNj?oc=5",
-      "fonte": "Metrópoles",
-      "fontes": [
-        "Metrópoles"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2027-01-01T16:34:00.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 86.0,
-      "coletada": "2027-01-01T16:53:04.2919339+00:00"
-    },
-    {
-      "id": "41487a3f7b92",
-      "titulo": "Criança de 11 anos morre esfaqueada ao tentar defender a mãe de agressão, no Sertão de Pernambuco",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONWRWVk9mT1JqWndZV2ttcktxYl9PeGY4S3p0SEtYOGJhblNpS3lHQU5nUDZPb01tc2hlQ01FUG04NUF0MnNhVC1UWmNPcWJJREwwTjhydnhQTm5QcWZrRHNFVFlidUlqNHVDeE4xaUhqemxtQlA4cGZUNUVGMmJPNVplT2tZRndpYWJWbEQzM3V4eW4waE1YOWY1OTRpTlc2aWE5NTBMQXF5WFFLS1RWcXdYdzYyODVoX2F4VmtpdGpuVUUxaGxwR210NDV3WXZRNkJ1R25IcGNqQmU3eVdfdElwazV5cWZOcXJickI5VzNlX3pCdlc4UkN2QTRGZFkwU0lfUW1rOA?oc=5",
-      "fonte": "Terra",
-      "fontes": [
-        "Terra"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-31T20:28:00.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "pediatria",
-        "geral"
-      ],
-      "formato": "Reels",
-      "pontos": 80.9,
-      "coletada": "2026-12-31T21:17:24.9284613+00:00"
-    },
-    {
-      "id": "b7c8e27403f4",
-      "titulo": "José Sarney deixa UTI e apresenta quadro de saúde estável",
-      "resumo": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQazBtbmIwdFFVYnpqRTh1Mkt3cXR3b0Z3MXhVWE1DT3NzeWlJcC1XZDl5LTU3d0h2bjFTRld6ZFpUSDFud2JOWVlJU09MSDNsdVNiT05rbHRzRjJuTmZhZHdkSzJ1T2xlWnBOMUt6Q3pwdDZ0RXhDR0s5VUxwVllTVGlpT0xkQ0VxS2E1OU4wYTZpV0QzSWt4T2lMT0xqOXQyemhBSy16b3ZQcVRJUmtqM1FsT3l6eXVCYTVIbzB1SnhaRTVGbXpud1FRRErSAdsBQVVfeXFMTTJZMEpOeTJKTlNUa1lKVzVuZzQwWHdQVXFldnJlNVFndE0wZVZqNjRqTnNhcEpwcVlTNzJQcmhpVy1hbkVyUzdPdzY5V3dpMXFBa2h4QlpJNFZuRWhmTGxFVi1DTWNvT1EwRW1pYk5RVmxxNXgtQUtGS01FV1dyS3puZ3RXSTVPWS1QZFl1MFB3OEpVZGNsaTd1MzNEZDhkQTBBS2FnRFNXRlJINUxWa0RBUVF3amRCZXpzOGhYT25WajFWS0txYS1aSE5JZzhZc0R1S1VfMUQ4eWFj?oc=5",
-      "fonte": "G1",
-      "fontes": [
-        "G1"
-      ],
-      "nivel": 2,
-      "pais": "BR",
-      "data": "2026-12-31T22:29:24.0000000+00:00",
-      "tags": [
-        "intensiva",
-        "geral"
-      ],
-      "formato": "Notícia rápida",
-      "pontos": 76.0,
-      "coletada": "2027-01-01T16:53:04.2919339+00:00"
     }
   ]
 }
