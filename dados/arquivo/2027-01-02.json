@@ -1,0 +1,642 @@
+{
+  "pauta": {
+    "data": "2027-01-02",
+    "atualizado": "2027-01-02T15:41:58.9101054+00:00",
+    "curadoria": "regras",
+    "curadoria_especialidades": "regras",
+    "destaques": [
+      {
+        "id": "ef2ed702ff30",
+        "chamada": "O humorista Nilton Pinto, que se tornou referência no resgate da identidade do homem do campo no humor, está internado em estado grave em Goiânia, de acordo com informações do g...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "bf66d15f4752",
+        "chamada": "Estudos mostram que o calor extremo pode afetar tanto a quantidade quanto a qualidade do sono, afirmou Chad Milando, pesquisador do Centro para Clima e Saúde da Escola de Saúde...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "bd4875f27f0e",
+        "chamada": "Beber muita água de uma vez, beliscar comidas gordurosas, tomar algumas aspirinas ou até recorrer à \"saideira\" são alguns remédios conhecidos que você talvez já tenha experiment...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "cd686e2eac6a",
+        "chamada": "Médicos brasileiros identificam nova estrutura na articulação e firmam parceria internacional de pesquisa",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "62dd13339091",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      }
+    ],
+    "por_especialidade": {
+      "emergencia": [
+        {
+          "id": "ef2ed702ff30",
+          "chamada": "O humorista Nilton Pinto, que se tornou referência no resgate da identidade do homem do campo no humor, está internado em estado grave em Goiânia, de acordo com informações do g...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "bf66d15f4752",
+          "chamada": "Estudos mostram que o calor extremo pode afetar tanto a quantidade quanto a qualidade do sono, afirmou Chad Milando, pesquisador do Centro para Clima e Saúde da Escola de Saúde...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "c6e39235d94c",
+          "chamada": "Ministros das Relações Exteriores do bloco discutem resposta sobre o conflito para este domingo (3)",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "750314fc9c2f",
+          "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "b1a405aab95b",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "pediatria": [
+        {
+          "id": "bf66d15f4752",
+          "chamada": "Estudos mostram que o calor extremo pode afetar tanto a quantidade quanto a qualidade do sono, afirmou Chad Milando, pesquisador do Centro para Clima e Saúde da Escola de Saúde...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "8ad16872054a",
+          "chamada": "“Em janeiro começo a dieta”. Essa é a frase que acompanhou muita gente durante as festas de dezembro, quando a mesa estava farta de pratos deliciosos. Agora, com a chegada do an...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "b1a405aab95b",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        },
+        {
+          "id": "bd4875f27f0e",
+          "chamada": "Beber muita água de uma vez, beliscar comidas gordurosas, tomar algumas aspirinas ou até recorrer à \"saideira\" são alguns remédios conhecidos que você talvez já tenha experiment...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "1ca7cab2a31c",
+          "chamada": "Diógenes Vinícius da Silva estava a 15 metros de profundidade no mar; acidente com embarcação também deixou outras três vítimas: seu filho, Miguel Vinícius, de 11 meses, sua mãe...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ],
+      "clinica": [
+        {
+          "id": "ef2ed702ff30",
+          "chamada": "O humorista Nilton Pinto, que se tornou referência no resgate da identidade do homem do campo no humor, está internado em estado grave em Goiânia, de acordo com informações do g...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "bf66d15f4752",
+          "chamada": "Estudos mostram que o calor extremo pode afetar tanto a quantidade quanto a qualidade do sono, afirmou Chad Milando, pesquisador do Centro para Clima e Saúde da Escola de Saúde...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "750314fc9c2f",
+          "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "cd686e2eac6a",
+          "chamada": "Médicos brasileiros identificam nova estrutura na articulação e firmam parceria internacional de pesquisa",
+          "por_que_importa": "",
+          "formato": "Carrossel",
+          "gancho": ""
+        },
+        {
+          "id": "5ee62e93b62d",
+          "chamada": "A menopausa costuma ser associada ao envelhecimento, mas nem sempre chega por causa do tempo. Cirurgias e tratamentos médicos podem interromper o funcionamento dos ovários antes...",
+          "por_que_importa": "",
+          "formato": "Reels",
+          "gancho": ""
+        }
+      ],
+      "intensiva": [
+        {
+          "id": "ef2ed702ff30",
+          "chamada": "O humorista Nilton Pinto, que se tornou referência no resgate da identidade do homem do campo no humor, está internado em estado grave em Goiânia, de acordo com informações do g...",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "62dd13339091",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "188eca13f04d",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "cc5d73010283",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        },
+        {
+          "id": "0fbdb889f681",
+          "chamada": "",
+          "por_que_importa": "",
+          "formato": "Notícia rápida",
+          "gancho": ""
+        }
+      ]
+    },
+    "temas_semana": [
+      {
+        "tema": "Medicina de emergência",
+        "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "ef2ed702ff30",
+          "bf66d15f4752",
+          "8ad16872054a",
+          "82bcafe1eafa"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Doença de Chagas: entenda doença que deixou o humorista Nilton Pinto em estado grave"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Onda de calor: veja estratégias para dormir melhor, segundo especialistas"
+          }
+        ],
+        "especialidade": "emergencia"
+      },
+      {
+        "tema": "Pediatria",
+        "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "bf66d15f4752",
+          "8ad16872054a",
+          "237a567ef153",
+          "b1a405aab95b"
+        ],
+        "ideias": [
+          {
+            "formato": "Carrossel",
+            "ideia": "Onda de calor: veja estratégias para dormir melhor, segundo especialistas"
+          },
+          {
+            "formato": "Reels",
+            "ideia": "'Compensar' festas com dietas severas pode causar fadiga, dores de cabeça e desidratação, alertam nutricionistas"
+          }
+        ],
+        "especialidade": "pediatria"
+      },
+      {
+        "tema": "Clínica médica",
+        "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "ef2ed702ff30",
+          "bf66d15f4752",
+          "8ad16872054a",
+          "82bcafe1eafa"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Doença de Chagas: entenda doença que deixou o humorista Nilton Pinto em estado grave"
+          },
+          {
+            "formato": "Carrossel",
+            "ideia": "Onda de calor: veja estratégias para dormir melhor, segundo especialistas"
+          }
+        ],
+        "especialidade": "clinica"
+      },
+      {
+        "tema": "Medicina intensiva",
+        "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
+        "ids": [
+          "ef2ed702ff30",
+          "1feab7dce2c0",
+          "62dd13339091",
+          "188eca13f04d"
+        ],
+        "ideias": [
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Doença de Chagas: entenda doença que deixou o humorista Nilton Pinto em estado grave"
+          },
+          {
+            "formato": "Notícia rápida",
+            "ideia": "Humorista Nilton Pinto está internado em estado grave na UTI"
+          }
+        ],
+        "especialidade": "intensiva"
+      }
+    ]
+  },
+  "noticias": [
+    {
+      "id": "ef2ed702ff30",
+      "titulo": "Doença de Chagas: entenda doença que deixou o humorista Nilton Pinto em estado grave",
+      "resumo": "O humorista Nilton Pinto, que se tornou referência no resgate da identidade do homem do campo no humor, está internado em estado grave em Goiânia, de acordo com informações do g1. O humorista está na Unidade de Terapia Intensiva (UTI) do Hospital do Coração devido a problemas de saúde que começaram há 35 anos com a doença de Chagas, segundo a assessoria. Posso recongelar a comida? Se o cheiro está normal, tudo bem...",
+      "link": "https://oglobo.globo.com/saude/noticia/2027/01/02/doenca-de-chagas-entenda-doenca-que-deixou-o-humorista-nilton-pinto-em-estado-grave.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T14:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 106.9,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "bf66d15f4752",
+      "titulo": "Onda de calor: veja estratégias para dormir melhor, segundo especialistas",
+      "resumo": "Estudos mostram que o calor extremo pode afetar tanto a quantidade quanto a qualidade do sono, afirmou Chad Milando, pesquisador do Centro para Clima e Saúde da Escola de Saúde Pública da Universidade de Boston, nos EUA. Ele e outros especialistas disseram que as pessoas mais vulneráveis ​​a dormir mal durante uma onda de calor são famílias de baixa renda que não têm ar-condicionado em casa, além de idosos ou pess...",
+      "link": "https://oglobo.globo.com/saude/noticia/2027/01/02/onda-de-calor-veja-estrategias-para-dormir-melhor-segundo-especialistas.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T12:00:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 103.8,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "8ad16872054a",
+      "titulo": "'Compensar' festas com dietas severas pode causar fadiga, dores de cabeça e desidratação, alertam nutricionistas",
+      "resumo": "“Em janeiro começo a dieta”. Essa é a frase que acompanhou muita gente durante as festas de dezembro, quando a mesa estava farta de pratos deliciosos. Agora, com a chegada do ano novo, é hora de cumprir as promessas de comer melhor. No entanto, especialistas em nutrição alertam para os riscos de tomar decisões drásticas, como iniciar uma dieta extremamente rigorosa, eliminar grupos alimentares inteiros ou ficar lo...",
+      "link": "https://oglobo.globo.com/saude/noticia/2027/01/02/compensar-festas-com-dietas-severas-pode-causar-fadiga-dores-de-cabeca-e-desidratacao-alertam-nutricionistas.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T06:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 101.0,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "82bcafe1eafa",
+      "titulo": "Posso recongelar a comida? Se o cheiro está normal, tudo bem? 5 mitos sobre conservação de alimentos desvendados",
+      "resumo": "Nesta época do ano, a maioria das geladeiras está abastecida com comidas e bebidas para compartilhar com a família e os amigos. Vamos evitar que nós e nossos convidados fiquemos doentes por causa de erros no preparo e no serviço dos alimentos. Passou as festas na casa dos pais ou com amigos e não sabe como ter o 1º sexo do ano? Saiba o que deve fazer sem passar vergonha E se dormir brigado com o parceiro fosse a c...",
+      "link": "https://oglobo.globo.com/saude/noticia/2027/01/02/posso-recongelar-a-comida-se-o-cheiro-esta-normal-tudo-bem-5-mitos-sobre-conservacao-de-alimentos-desvendados.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T07:30:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 95.6,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "c6e39235d94c",
+      "titulo": "União Europeia convoca reunião de emergência para tratar sobre guerra no Irã",
+      "resumo": "Ministros das Relações Exteriores do bloco discutem resposta sobre o conflito para este domingo (3)",
+      "link": "https://www.cnnbrasil.com.br/internacional/uniao-europeia-convoca-reuniao-de-emergencia-para-tratar-sobre-guerra-no-ira/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T15:24:49.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 95.0,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "750314fc9c2f",
+      "titulo": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
+      "resumo": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro, também são analisados. Segundo o estudo, a média diária de unidades c...",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-queda-de-energia-durante-ondas-de-calor-traz-riscos-a-saude",
+      "fonte": "Agência Brasil · Saúde",
+      "fontes": [
+        "Agência Brasil · Saúde"
+      ],
+      "nivel": 1,
+      "pais": "BR",
+      "data": "2027-01-01T17:14:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 94.8,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
+    },
+    {
+      "id": "237a567ef153",
+      "titulo": "Que horas você toma café? A ciência revela por que você deve evitar bebê-lo depois das 15h (motivos vão além do sono)",
+      "resumo": "Tomar um café depois do almoço ou no meio da tarde para recuperar as energias é um hábito comum entre aqueles que buscam combater a fadiga. No entanto, essa xícara pode se tornar uma inimiga silenciosa. Posso recongelar a comida? Se o cheiro está normal, tudo bem? 5 mitos sobre conservação de alimentos desvendados Saiba o que deve fazer sem passar vergonha: Passou as festas na casa dos pais ou com amigos e não sab...",
+      "link": "https://oglobo.globo.com/saude/noticia/2027/01/02/que-horas-voce-toma-cafe-a-ciencia-revela-por-que-voce-deve-evitar-bebe-lo-depois-das-15h-motivos-vao-alem-do-sono.ghtml",
+      "fonte": "O Globo",
+      "fontes": [
+        "O Globo"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T13:00:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 94.3,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "b1a405aab95b",
+      "titulo": "Criança de 4 anos morre ao cair do quinto andar em Juiz de Fora",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbmtyWE52cHhMSm1rY3kzOHdzeWdYeTdjMV9OX1JxbjdhMEs4ZlhpdUFVaFVFc3ZaaExqM014SDJCQTF6MlZOR1prR3c4Z3o5bmt4ZmM3dnZIWU0tSWdqTUxTVkVfUzNaUzJzemlaaWJuY2liaVRDRXhLdzJWS0pwX2hzY2gyckZPTl9YQm1EMnlacHpKMWtYcEdBT1d1SVFZRVlSWGlNNklsMmtMSE5wZTdZenl4Zm1mWTc5R1lYSHFWdUHSAdIBQVVfeXFMTXZqcHBzZ1BpZUtiQkswS3g0Y3V2TGZiWjQ1cnlFOHV6T2l2T3pxbGh3Mlk1blo0OWRlQ1VORV9BbjM1SWFsVTZBU0VtM0gwWm1MQjItdFpOUXM4TllwanV5QUhwX1FsYVdXU29GY2VwTnMtbHFhcGw1VHVvQkRCd1hsQzFtSWRTSXNxUW1TR2FPVnROSTNKY1VRaFlhT3dTdmxsRU9sc3VpVEs2dU54V2owUmdpWjlpOFNOSEhOajZ5ZkxpZGhLUkFyWnJ3Q0JzcTdn?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T14:50:08.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 93.4,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "bd4875f27f0e",
+      "titulo": "Algum suplemento para ressaca realmente funciona?",
+      "resumo": "Beber muita água de uma vez, beliscar comidas gordurosas, tomar algumas aspirinas ou até recorrer à \"saideira\" são alguns remédios conhecidos que você talvez já tenha experimentado depois de beber álcool em excesso . Mas você já tomou algum suplemento para ressaca? Leia mais (01/02/2027 - 12h00)",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2027/01/algum-suplemento-para-ressaca-realmente-funciona.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T15:00:00.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 90.4,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "1ca7cab2a31c",
+      "titulo": "Corpo do goleiro Diógenes, morto em acidente com lancha, foi localizado preso a redes de pesca em Búzios (RJ)",
+      "resumo": "Diógenes Vinícius da Silva estava a 15 metros de profundidade no mar; acidente com embarcação também deixou outras três vítimas: seu filho, Miguel Vinícius, de 11 meses, sua mãe, Vilma Maria da Silva, e a babá da criança, Kátia Regina Nunes Pereira",
+      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/corpo-do-goleiro-diogenes-morto-em-acidente-com-lancha-foi-localizado-preso-a-redes-de-pesca-em-buzios-rj/",
+      "fonte": "CNN Brasil",
+      "fontes": [
+        "CNN Brasil"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T19:13:33.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "pediatria",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 89.9,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
+    },
+    {
+      "id": "1feab7dce2c0",
+      "titulo": "Humorista Nilton Pinto está internado em estado grave na UTI",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHFkb3FqbFBpMnJaNDhSY0k2MGttcjYzc0VkZDhjbV8wMVFMQVhlbGNma1MxbVNMTjVjcVNrZlZEQWFHZjFZVVRFY21nRmo0WXJDZl9oR2tzY3RBNGRIaGtSMURtRmktZ3l2Ym9XcXFRbzB0b28teU9pYk5JSVFIUk5OOG5NLVNrTnhFZGFFVGhXWVZmUXlDODZZU0NPcEJfakx6SHVUeE5HOVhuUzRrTGN30gG3AUFVX3lxTE1UR3F0cm1ZWHVsS0lCVVZreWtRN2poWlNFYnNTNVRsVWIxdzBCcmgzZS1FMlpCQTc5c0JsaDlZVklUNHJDWmxRVm1DSjdkanY2cmpyTVpRXzhVTjJDb09DNHE2Zi11bWp5RFR4cU96SFoxYVh0LXBQNWJtVHU3dFJ4c3pDN2VRUC1jWVNhTUloY2JtMEFhdFZNa2FMSF9uOG9FbUFCUnNma21falJhT3FDNnhFQU9VWQ?oc=5",
+      "fonte": "Estado de Minas",
+      "fontes": [
+        "Estado de Minas",
+        "Metrópoles"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T11:23:00.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 89.8,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "cd686e2eac6a",
+      "titulo": "Ligamento brasileiro: estudos sobre nova parte do corpo humano avançam",
+      "resumo": "Médicos brasileiros identificam nova estrutura na articulação e firmam parceria internacional de pesquisa",
+      "link": "https://saude.abril.com.br/medicina/ligamento-brasileiro-estudos-sobre-nova-parte-do-corpo-humano-avancam/",
+      "fonte": "Veja Saúde",
+      "fontes": [
+        "Veja Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T10:00:09.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Carrossel",
+      "pontos": 86.7,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "62dd13339091",
+      "titulo": "Ex-presidente José Sarney tem alta da UTI do Sírio-Libanês",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQU0dMNEtacWlFTXMxaG1fS0l2TUMyOEhBVF9nMmVKbVQzdExya2tXTmx3Qy0xeVNCUDByeHk5Y3BhZmpraFlKX09WZVR5MWhZbl9vTXJ1ZC1tb2l2MHpxQ2lOejhHNElHUnFoU1cyOW9ydm1VRHpfc1hxR1VBcHk2QTE4MTJtTTdxeUdHaFJoemlxdTdNSlB1NzMwWFlIRzdtel82SlY3TC13NGhGc2ZjZ1lTcG55VEUxa0pQb1BUMzczSDh3dnBVd09nbTdMbUtpLUd5NjRqdjMyTHZFMEdn?oc=5",
+      "fonte": "GZH",
+      "fontes": [
+        "GZH",
+        "Estadão",
+        "SBT News",
+        "UOL Notícias",
+        "Correio Braziliense",
+        "R7"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2026-12-31T20:53:36.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 86.1,
+      "coletada": "2026-12-31T21:17:24.9284613+00:00"
+    },
+    {
+      "id": "188eca13f04d",
+      "titulo": "Homem é internado na UTI após ser baleado durante briga envolvendo estacionamento de moto na Bahia",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2RrcURaT3ExRHpHemdyRjlOejBKYUNpb3czTXowTHRQUkhDbWc5cFp1bE15TEw4QTRqQkVHbnFtcXl5UWhEUlZLd0pCOFlRQzhVaUo0VGsycGh6T2Fkc2c2TTZxdHRCTmlLYlZvTFZuRnIzN09sbTFIaGp1d1Y1LUhqNnpjTFROS3BBSEs0U0RFUHpYWnE0TkpPZXNpenRnNHZhOWN2dlhsTVJpZFJzcTRlUl9YVlI4OFl4UE0zUDNjeXB5a0wzcXFR0gHYAUFVX3lxTFBtaFlGLWcyU0hOcFB3WEpzOHZZWHhCX21UWmY4N2o2YW5VRnNmWU9CLU9oWFVvcG9OQm9JOGkzNXp3cGFTaHFmQk5MajhGU05BWGhiNzlmR3lzZmNMRFNCYzFfT3VGZDVkbTZsanFqOXZtWS1KREM2T01vR3VjeFUxdmhfWVFNX3ptdVBZVGljOFFzLS1IaUNoeHRhdUNCM0l6c2RuSnFja0N3Y1lEejZoSWNvNlFtclpMX0JLbjFJLUFtWGN4dmZZdmN1b0FHV0VHSEZhbVhBRg?oc=5",
+      "fonte": "G1",
+      "fontes": [
+        "G1"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T14:46:57.0000000+00:00",
+      "tags": [
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 85.4,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "5ee62e93b62d",
+      "titulo": "Menopausa induzida: quando tratamentos fazem os ovários desligarem",
+      "resumo": "A menopausa costuma ser associada ao envelhecimento, mas nem sempre chega por causa do tempo. Cirurgias e tratamentos médicos podem interromper o funcionamento dos ovários antes da hora, provocando uma queda acentuada na produção de hormônios sexuais, especialmente o estrogênio. O resultado pode ser o aparecimento repentino de ondas de calor , noites mal dormidas e alterações de humor em questão de dias ou semanas...",
+      "link": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2027/01/menopausa-induzida-quando-tratamentos-fazem-os-ovarios-desligarem.shtml",
+      "fonte": "Folha · Equilíbrio e Saúde",
+      "fontes": [
+        "Folha · Equilíbrio e Saúde"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T07:00:00.0000000+00:00",
+      "tags": [
+        "clinica",
+        "geral"
+      ],
+      "formato": "Reels",
+      "pontos": 85.0,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    },
+    {
+      "id": "cc5d73010283",
+      "titulo": "Após teto de UTI desabar no antigo Pronto-Socorro de Cuiabá e secretária anuncia reforma",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTGFJM1ZmYnE0a3FPQzRRNlN4ZVppUVBrQU5uaG5EdHJDdVppVXhBYWIzSm04V0thOHF5ZEV5TjNLeWgxbWY4azdGYk04SWxiSGFHNmdDNjRtM2hyV2VLTTU1S3ptbnhxa21lU2FCLWQxN2VlRWpoYURYRmlaYkVnOFN0UE1CQ3ViMk9yejlVYkdKTnJUU01uZm5pR0lwbGUtWjdaOTVqZGVGODYtSkZSY1dSVHpyZW9Qak8ySlRqdkR0V3oxZHJ4dG5CODk1SXpMc0czQmREZEQ?oc=5",
+      "fonte": "Estadão MT",
+      "fontes": [
+        "Estadão MT"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-01T19:54:00.0000000+00:00",
+      "tags": [
+        "emergencia",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.9,
+      "coletada": "2027-01-01T21:39:16.2661920+00:00"
+    },
+    {
+      "id": "0fbdb889f681",
+      "titulo": "Bebê acorda após mais de um mês na uti #ReportagensDE #shorts",
+      "resumo": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3VNQUprVHZiTmtPQ0hQUEhVQUNzQnJfSFVSN2E2N1pnWTVlR2J2N0hya3JjVTBMQk5TZzlVaW9OMDZKR0N0bkJfb3p1X2xvSXBFRWJ4eDVVdGJTQ19vQ3FNUU5WRHpmeFpHbHhDM2I2dllrNkx1NHBfd25FTDZJUXdJNkdHM1hTVDVweGs2MHNNbzhuV1VmN2lBRGhodkpBUTBEMU10YzVzM2FQeWJxbw?oc=5",
+      "fonte": "R7",
+      "fontes": [
+        "R7"
+      ],
+      "nivel": 2,
+      "pais": "BR",
+      "data": "2027-01-02T02:07:01.0000000+00:00",
+      "tags": [
+        "pediatria",
+        "intensiva",
+        "geral"
+      ],
+      "formato": "Notícia rápida",
+      "pontos": 84.2,
+      "coletada": "2027-01-02T15:41:58.9101054+00:00"
+    }
+  ]
+}

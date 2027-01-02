@@ -1,21 +1,35 @@
 {
-  "data": "2027-01-01",
-  "atualizado": "2027-01-01T21:39:16.2661920+00:00",
+  "data": "2027-01-02",
+  "atualizado": "2027-01-02T15:41:58.9101054+00:00",
   "curadoria": "regras",
   "curadoria_especialidades": "regras",
   "destaques": [
     {
-      "id": "750314fc9c2f",
-      "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
+      "id": "ef2ed702ff30",
+      "chamada": "O humorista Nilton Pinto, que se tornou referência no resgate da identidade do homem do campo no humor, está internado em estado grave em Goiânia, de acordo com informações do g...",
+      "por_que_importa": "",
+      "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "bf66d15f4752",
+      "chamada": "Estudos mostram que o calor extremo pode afetar tanto a quantidade quanto a qualidade do sono, afirmou Chad Milando, pesquisador do Centro para Clima e Saúde da Escola de Saúde...",
       "por_que_importa": "",
       "formato": "Carrossel",
       "gancho": ""
     },
     {
-      "id": "1ca7cab2a31c",
-      "chamada": "Diógenes Vinícius da Silva estava a 15 metros de profundidade no mar; acidente com embarcação também deixou outras três vítimas: seu filho, Miguel Vinícius, de 11 meses, sua mãe...",
+      "id": "bd4875f27f0e",
+      "chamada": "Beber muita água de uma vez, beliscar comidas gordurosas, tomar algumas aspirinas ou até recorrer à \"saideira\" são alguns remédios conhecidos que você talvez já tenha experiment...",
       "por_que_importa": "",
       "formato": "Notícia rápida",
+      "gancho": ""
+    },
+    {
+      "id": "cd686e2eac6a",
+      "chamada": "Médicos brasileiros identificam nova estrutura na articulação e firmam parceria internacional de pesquisa",
+      "por_que_importa": "",
+      "formato": "Carrossel",
       "gancho": ""
     },
     {
@@ -24,24 +38,31 @@
       "por_que_importa": "",
       "formato": "Notícia rápida",
       "gancho": ""
-    },
-    {
-      "id": "1647a30e3275",
-      "chamada": "",
-      "por_que_importa": "",
-      "formato": "Notícia rápida",
-      "gancho": ""
-    },
-    {
-      "id": "e4423aa9d8fa",
-      "chamada": "Se você tem arrependimentos de 2026, não fique se torturando por causa deles. Escolha apenas um e crie um plano para que, no fim de 2027, ele não seja mais motivo de arrependime...",
-      "por_que_importa": "",
-      "formato": "Carrossel",
-      "gancho": ""
     }
   ],
   "por_especialidade": {
     "emergencia": [
+      {
+        "id": "ef2ed702ff30",
+        "chamada": "O humorista Nilton Pinto, que se tornou referência no resgate da identidade do homem do campo no humor, está internado em estado grave em Goiânia, de acordo com informações do g...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
+        "id": "bf66d15f4752",
+        "chamada": "Estudos mostram que o calor extremo pode afetar tanto a quantidade quanto a qualidade do sono, afirmou Chad Milando, pesquisador do Centro para Clima e Saúde da Escola de Saúde...",
+        "por_que_importa": "",
+        "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "c6e39235d94c",
+        "chamada": "Ministros das Relações Exteriores do bloco discutem resposta sobre o conflito para este domingo (3)",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
       {
         "id": "750314fc9c2f",
         "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
@@ -50,29 +71,8 @@
         "gancho": ""
       },
       {
-        "id": "1ca7cab2a31c",
-        "chamada": "Diógenes Vinícius da Silva estava a 15 metros de profundidade no mar; acidente com embarcação também deixou outras três vítimas: seu filho, Miguel Vinícius, de 11 meses, sua mãe...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "69639f922b84",
-        "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "cc5d73010283",
+        "id": "b1a405aab95b",
         "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "4b65ff2cc3cb",
-        "chamada": "Jogador brasileiro havia passado por cirurgia de emergência após lesão na cabeça em treino",
         "por_que_importa": "",
         "formato": "Reels",
         "gancho": ""
@@ -80,10 +80,31 @@
     ],
     "pediatria": [
       {
-        "id": "750314fc9c2f",
-        "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
+        "id": "bf66d15f4752",
+        "chamada": "Estudos mostram que o calor extremo pode afetar tanto a quantidade quanto a qualidade do sono, afirmou Chad Milando, pesquisador do Centro para Clima e Saúde da Escola de Saúde...",
         "por_que_importa": "",
         "formato": "Carrossel",
+        "gancho": ""
+      },
+      {
+        "id": "8ad16872054a",
+        "chamada": "“Em janeiro começo a dieta”. Essa é a frase que acompanhou muita gente durante as festas de dezembro, quando a mesa estava farta de pratos deliciosos. Agora, com a chegada do an...",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "b1a405aab95b",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Reels",
+        "gancho": ""
+      },
+      {
+        "id": "bd4875f27f0e",
+        "chamada": "Beber muita água de uma vez, beliscar comidas gordurosas, tomar algumas aspirinas ou até recorrer à \"saideira\" são alguns remédios conhecidos que você talvez já tenha experiment...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
         "gancho": ""
       },
       {
@@ -92,30 +113,23 @@
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
-      },
+      }
+    ],
+    "clinica": [
       {
-        "id": "69639f922b84",
-        "chamada": "O que comer antes (e depois) para evitar a ressaca Getty/ BBC Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a be...",
+        "id": "ef2ed702ff30",
+        "chamada": "O humorista Nilton Pinto, que se tornou referência no resgate da identidade do homem do campo no humor, está internado em estado grave em Goiânia, de acordo com informações do g...",
         "por_que_importa": "",
         "formato": "Notícia rápida",
         "gancho": ""
       },
       {
-        "id": "e4423aa9d8fa",
-        "chamada": "Se você tem arrependimentos de 2026, não fique se torturando por causa deles. Escolha apenas um e crie um plano para que, no fim de 2027, ele não seja mais motivo de arrependime...",
+        "id": "bf66d15f4752",
+        "chamada": "Estudos mostram que o calor extremo pode afetar tanto a quantidade quanto a qualidade do sono, afirmou Chad Milando, pesquisador do Centro para Clima e Saúde da Escola de Saúde...",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
-      {
-        "id": "e1b54e02a427",
-        "chamada": "A Academia Americana de Pediatria (AAP) e a Associação Americana do Coração (AHA) publicaram diretrizes atualizadas recomendando ressuscitação cardiopulmonar (RCP) com respiraçã...",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      }
-    ],
-    "clinica": [
       {
         "id": "750314fc9c2f",
         "chamada": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabaste...",
@@ -124,35 +138,28 @@
         "gancho": ""
       },
       {
-        "id": "fa38e6640e6e",
-        "chamada": "Diante da onda de calor que atinge várias cidades, a busca por se refrescar no mar, na piscina ou em um chuveirão aumenta durante todo o verão . Mas entrar na água gelada em dia...",
-        "por_que_importa": "",
-        "formato": "Reels",
-        "gancho": ""
-      },
-      {
-        "id": "e4423aa9d8fa",
-        "chamada": "Se você tem arrependimentos de 2026, não fique se torturando por causa deles. Escolha apenas um e crie um plano para que, no fim de 2027, ele não seja mais motivo de arrependime...",
+        "id": "cd686e2eac6a",
+        "chamada": "Médicos brasileiros identificam nova estrutura na articulação e firmam parceria internacional de pesquisa",
         "por_que_importa": "",
         "formato": "Carrossel",
         "gancho": ""
       },
       {
-        "id": "b257824f3438",
-        "chamada": "A doença mental pode estar relacionada à forma como nosso corpo produz energia a partir dos alimentos? O que as pessoas comem pode determinar se elas desenvolverão uma doença me...",
+        "id": "5ee62e93b62d",
+        "chamada": "A menopausa costuma ser associada ao envelhecimento, mas nem sempre chega por causa do tempo. Cirurgias e tratamentos médicos podem interromper o funcionamento dos ovários antes...",
         "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "800edfddb663",
-        "chamada": "Negócio do Tricolor pelo atacante envolveria um empréstimo com opção de compra ao final de 2027",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
+        "formato": "Reels",
         "gancho": ""
       }
     ],
     "intensiva": [
+      {
+        "id": "ef2ed702ff30",
+        "chamada": "O humorista Nilton Pinto, que se tornou referência no resgate da identidade do homem do campo no humor, está internado em estado grave em Goiânia, de acordo com informações do g...",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
       {
         "id": "62dd13339091",
         "chamada": "",
@@ -161,6 +168,13 @@
         "gancho": ""
       },
       {
+        "id": "188eca13f04d",
+        "chamada": "",
+        "por_que_importa": "",
+        "formato": "Notícia rápida",
+        "gancho": ""
+      },
+      {
         "id": "cc5d73010283",
         "chamada": "",
         "por_que_importa": "",
@@ -168,21 +182,7 @@
         "gancho": ""
       },
       {
-        "id": "1647a30e3275",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "fffcf62a96e6",
-        "chamada": "",
-        "por_que_importa": "",
-        "formato": "Notícia rápida",
-        "gancho": ""
-      },
-      {
-        "id": "f2c94affb26e",
+        "id": "0fbdb889f681",
         "chamada": "",
         "por_que_importa": "",
         "formato": "Notícia rápida",
@@ -195,19 +195,19 @@
       "tema": "Medicina de emergência",
       "resumo": "As notícias de medicina de emergência que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "750314fc9c2f",
-        "1ca7cab2a31c",
-        "69639f922b84",
-        "bb90dfe8e05a"
+        "ef2ed702ff30",
+        "bf66d15f4752",
+        "8ad16872054a",
+        "82bcafe1eafa"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde"
+          "formato": "Notícia rápida",
+          "ideia": "Doença de Chagas: entenda doença que deixou o humorista Nilton Pinto em estado grave"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Corpo do goleiro Diógenes, morto em acidente com lancha, foi localizado preso a redes de pesca em Búzios (RJ)"
+          "formato": "Carrossel",
+          "ideia": "Onda de calor: veja estratégias para dormir melhor, segundo especialistas"
         }
       ],
       "especialidade": "emergencia"
@@ -216,19 +216,19 @@
       "tema": "Pediatria",
       "resumo": "As notícias de pediatria que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "750314fc9c2f",
-        "1ca7cab2a31c",
-        "69639f922b84",
-        "522b08c5893a"
+        "bf66d15f4752",
+        "8ad16872054a",
+        "237a567ef153",
+        "b1a405aab95b"
       ],
       "ideias": [
         {
           "formato": "Carrossel",
-          "ideia": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde"
+          "ideia": "Onda de calor: veja estratégias para dormir melhor, segundo especialistas"
         },
         {
-          "formato": "Notícia rápida",
-          "ideia": "Corpo do goleiro Diógenes, morto em acidente com lancha, foi localizado preso a redes de pesca em Búzios (RJ)"
+          "formato": "Reels",
+          "ideia": "'Compensar' festas com dietas severas pode causar fadiga, dores de cabeça e desidratação, alertam nutricionistas"
         }
       ],
       "especialidade": "pediatria"
@@ -237,19 +237,19 @@
       "tema": "Clínica médica",
       "resumo": "As notícias de clínica médica que mais apareceram nas fontes nesta semana.",
       "ids": [
-        "750314fc9c2f",
-        "fa38e6640e6e",
-        "e4423aa9d8fa",
-        "b257824f3438"
+        "ef2ed702ff30",
+        "bf66d15f4752",
+        "8ad16872054a",
+        "82bcafe1eafa"
       ],
       "ideias": [
         {
-          "formato": "Carrossel",
-          "ideia": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde"
+          "formato": "Notícia rápida",
+          "ideia": "Doença de Chagas: entenda doença que deixou o humorista Nilton Pinto em estado grave"
         },
         {
-          "formato": "Reels",
-          "ideia": "Entrar na água fria com o corpo quente pode provocar choque térmico; saiba como se proteger"
+          "formato": "Carrossel",
+          "ideia": "Onda de calor: veja estratégias para dormir melhor, segundo especialistas"
         }
       ],
       "especialidade": "clinica"
@@ -258,19 +258,19 @@
       "tema": "Medicina intensiva",
       "resumo": "As notícias de medicina intensiva que mais apareceram nas fontes nesta semana.",
       "ids": [
+        "ef2ed702ff30",
+        "1feab7dce2c0",
         "62dd13339091",
-        "cc5d73010283",
-        "1647a30e3275",
-        "fffcf62a96e6"
+        "188eca13f04d"
       ],
       "ideias": [
         {
           "formato": "Notícia rápida",
-          "ideia": "Ex-presidente José Sarney tem alta da UTI do Sírio-Libanês"
+          "ideia": "Doença de Chagas: entenda doença que deixou o humorista Nilton Pinto em estado grave"
         },
         {
           "formato": "Notícia rápida",
-          "ideia": "Após teto de UTI desabar no antigo Pronto-Socorro de Cuiabá e secretária anuncia reforma"
+          "ideia": "Humorista Nilton Pinto está internado em estado grave na UTI"
         }
       ],
       "especialidade": "intensiva"
